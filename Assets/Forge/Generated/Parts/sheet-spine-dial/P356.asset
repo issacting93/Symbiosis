@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P356
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-spine-dial.json
+  dataVersion: 1
+  data:
+    id: P356
+    sheet: sheet-spine-dial
+    side: center
+    name: Spine dial dial 09
+    feature: dial
+    n: 9
+    hidden: 
+    drawing: P356
+    same: 
+    w: 22.3
+    h: 24
+    ox: 200
+    oy: 200
+    tw: 22.3
+    bw: 22.3
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - dial
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -11.21
+      - -12.04
+      - 11.08
+      - -12.04
+      - 11.08
+      - 12.07
+      - -11.21
+      - 12.07
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: '#5fd38d'
+      pts:
+      - -5.8
+      - -5.5
+      - 5.29
+      - -5.5
+      - 5.29
+      - 6.16
+      - -5.8
+      - 6.16
+    - closed: 1
+      stroke: '#14171d'
+      fill: 
+      pts:
+      - -3.02
+      - -2.73
+      - 2.53
+      - -2.73
+      - 2.53
+      - 3.39
+      - -3.02
+      - 3.39
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -2.7
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 3.4
+      angle: 90
+      auto: 1

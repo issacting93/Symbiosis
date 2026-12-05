@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P120
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-dragon-winged-stub-worm.json
+  dataVersion: 1
+  data:
+    id: P120
+    sheet: sheet-dragon-winged-stub-worm
+    side: left
+    name: Stub drake blade 02
+    feature: blade
+    n: 2
+    hidden: 
+    drawing: P120
+    same: 
+    w: 27.1
+    h: 18.1
+    ox: 161.9
+    oy: 198.6
+    tw: 19.2
+    bw: 5.4
+    swap: P675
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 7.7
+      - 5
+      - 7.5
+      - 9
+      - 2.1
+      - 8.2
+      - -1.7
+      - 4.4
+      - -2.2
+      - 0.7
+      - -2
+      - 0.1
+      - -2.2
+      - -0.1
+      - -8.7
+      - 0.2
+      - -11.5
+      - 2.6
+      - -13.5
+      - 1
+      - -9.9
+      - -5.8
+      - -8.8
+      - -6
+      - -6.1
+      - -8.6
+      - -5.3
+      - -8.6
+      - -2
+      - -5.5
+      - -0.3
+      - -4.8
+      - 2.5
+      - -4.6
+      - 2.6
+      - -3.9
+      - 3.1
+      - -3.7
+      - 3.3
+      - -4.9
+      - 5.1
+      - -6.1
+      - 6.4
+      - -7.8
+      - 8.1
+      - -7.8
+      - 11.4
+      - -9.1
+      - 11.6
+      - -8.5
+      - 11.7
+      - -8.1
+      - 12.6
+      - -8
+      - 12.9
+      - -7.3
+      - 13.6
+      - -6.9
+      - 13
+      - -6.9
+      - 11
+      - -6.2
+      - 9.1
+      - -4.5
+      - 7.5
+      - -2.5
+      - 7
+      - 2.3
+      - 6.5
+      - 2.6
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -13.5
+      y: 1
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 13.6
+      y: -6.9
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 13.6
+      y: -6.9
+      angle: 0
+      auto: 1

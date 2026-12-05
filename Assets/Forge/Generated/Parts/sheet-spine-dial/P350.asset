@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P350
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-spine-dial.json
+  dataVersion: 1
+  data:
+    id: P350
+    sheet: sheet-spine-dial
+    side: left
+    name: Spine dial dial 03
+    feature: dial
+    n: 3
+    hidden: 
+    drawing: P350
+    same: 
+    w: 38.5
+    h: 40
+    ox: 200
+    oy: 200
+    tw: 38.5
+    bw: 38.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - dial
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: '#5fd38d'
+      pts:
+      - 11.82
+      - 16.5
+      - 7.02
+      - 16.5
+      - -3.39
+      - 9.68
+      - -4.9
+      - 4.48
+      - -15.87
+      - -2.07
+      - -15.87
+      - -14.64
+      - -14.84
+      - -15.93
+      - -14.84
+      - -16.75
+      - -16
+      - -16.75
+      - -16
+      - -1.87
+      - -4.99
+      - 4.71
+      - -3.48
+      - 9.91
+      - 6.99
+      - 16.77
+      - 11.82
+      - 16.77
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: '#5fd38d'
+      pts:
+      - 15.93
+      - 16.91
+      - 19.23
+      - 16.91
+      - 19.23
+      - 16.36
+      - 15.93
+      - 16.36
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 15.93
+      - 16.91
+      - 19.23
+      - 16.91
+      - 19.23
+      - 16.36
+      - 15.93
+      - 16.36
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 13.87
+      - 17.87
+      - 14.7
+      - 17.87
+      - 14.7
+      - 15.41
+      - 13.87
+      - 15.41
+    outer: 00000000010000000200000003000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: -3.4
+      y: 9.7
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -16
+      y: -16.7
+      angle: -116
+      auto: 1

@@ -1,0 +1,16 @@
+{
+    "name": "Forge.Motion",
+    "rootNamespace": "Forge.Motion",
+    "references": [
+        "Forge.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

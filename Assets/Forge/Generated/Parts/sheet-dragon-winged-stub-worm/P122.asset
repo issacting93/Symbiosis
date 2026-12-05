@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P122
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-dragon-winged-stub-worm.json
+  dataVersion: 1
+  data:
+    id: P122
+    sheet: sheet-dragon-winged-stub-worm
+    side: left
+    name: Stub drake fleck 01
+    feature: fleck
+    n: 1
+    hidden: 
+    drawing: P122
+    same: 
+    w: 9.8
+    h: 11.9
+    ox: 184.7
+    oy: 182.4
+    tw: 5.4
+    bw: 3.2
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 4.3
+      - -2.1
+      - 1.2
+      - -5.6
+      - -0.8
+      - -5.9
+      - -2.7
+      - -5.2
+      - -3.6
+      - -2.4
+      - -4.2
+      - -2.5
+      - -4.9
+      - -0.8
+      - -3.7
+      - 3
+      - -1.9
+      - 3.6
+      - -1.6
+      - 6
+      - -0.1
+      - 5.2
+      - -0.1
+      - 3.8
+      - 3.1
+      - 2.1
+      - 4.9
+      - -1
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 1.1
+      - -3.8
+      - 1.5
+      - -1.6
+      - 0.4
+      - 0.6
+      - -1.7
+      - 1
+      - -2.5
+      - 0.5
+      - -2.3
+      - -3.7
+      - 1.1
+      - -4.2
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 4.1
+      - -1.5
+      - 4.3
+      - -0.6
+      - 3.7
+      - 0
+      - 3.2
+      - -1.7
+      - 4.1
+      - -1.6
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 4.9
+      y: -1
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -4.9
+      y: -0.8
+      angle: 179
+      auto: 1

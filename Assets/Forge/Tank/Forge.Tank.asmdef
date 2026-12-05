@@ -1,0 +1,30 @@
+{
+    "name": "Forge.Tank",
+    "rootNamespace": "Forge.Tank",
+    "references": [
+        "Forge.Core",
+        "Forge.Sim",
+        "Forge.Kit",
+        "Forge.Kit.Bake",
+        "Forge.Render",
+        "Forge.Specimen",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "FORGE_INPUT_SYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}

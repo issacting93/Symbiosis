@@ -1,0 +1,21 @@
+{
+    "name": "Forge.Specimen",
+    "rootNamespace": "Forge.Specimen",
+    "references": [
+        "Forge.Core",
+        "Forge.Kit",
+        "Forge.Kit.Bake",
+        "Forge.Render",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

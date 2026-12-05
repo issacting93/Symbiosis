@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P023
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-blade-puffer.json
+  dataVersion: 1
+  data:
+    id: P023
+    sheet: sheet-blade-puffer
+    side: center
+    name: Blade puffer halo 02
+    feature: halo
+    n: 2
+    hidden: 
+    drawing: P022
+    same: 
+    w: 188.8
+    h: 188.7
+    ox: 200
+    oy: 178.8
+    tw: 134.2
+    bw: 134.2
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - halo
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 94
+      - 0
+      - 92.1
+      - 18.3
+      - 86.7
+      - 36
+      - 78
+      - 52.3
+      - 66.3
+      - 66.7
+      - 52.1
+      - 78.4
+      - 35.6
+      - 87.1
+      - 18
+      - 92.5
+      - -0.4
+      - 94.3
+      - -18.8
+      - 92.5
+      - -36.6
+      - 87.1
+      - -52.9
+      - 78.4
+      - -67.1
+      - 66.7
+      - -78.8
+      - 52.3
+      - -87.7
+      - 36
+      - -92.9
+      - 18.3
+      - -94.8
+      - 0
+      - -92.9
+      - -18.5
+      - -87.7
+      - -36.2
+      - -78.8
+      - -52.5
+      - -67.1
+      - -66.7
+      - -52.9
+      - -78.6
+      - -36.6
+      - -87.3
+      - -18.8
+      - -92.6
+      - -0.4
+      - -94.4
+      - 18
+      - -92.6
+      - 35.6
+      - -87.3
+      - 52.1
+      - -78.6
+      - 66.3
+      - -66.7
+      - 78
+      - -52.5
+      - 86.7
+      - -36.2
+      - 92.1
+      - -18.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -94.4
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 94.3
+      angle: 90
+      auto: 1

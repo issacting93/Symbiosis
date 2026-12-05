@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P699
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-new-c.json
+  dataVersion: 1
+  data:
+    id: P699
+    sheet: sheet-new-c
+    side: left
+    name: Ring-heart drake fin 01
+    feature: fin
+    n: 1
+    hidden: 
+    drawing: P495
+    same: 
+    w: 17
+    h: 16.4
+    ox: 187.3
+    oy: 142.9
+    tw: 0.1
+    bw: 4.1
+    swap: 
+    from: new-creature-2026-11-19-c-parts.svg#hip-claw
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -8.3
+      - 8.2
+      - -8.5
+      - 8.2
+      - -8.4
+      - 7.3
+      - -6.6
+      - 5.8
+      - -5.4
+      - 5.1
+      - -4.8
+      - 4.1
+      - -4.9
+      - 3.2
+      - -5.7
+      - 3.7
+      - -6.3
+      - 3.4
+      - -7
+      - 2.2
+      - -7.2
+      - 0.8
+      - -6.6
+      - 0.1
+      - -4.8
+      - -0.9
+      - -3.4
+      - -1.3
+      - -2.6
+      - -1.9
+      - -1.2
+      - -2.2
+      - -0.4
+      - -2.7
+      - 2.9
+      - -3.8
+      - 6.1
+      - -5.3
+      - 8.4
+      - -8.2
+      - 8.5
+      - -7.7
+      - 8
+      - -5.1
+      - 6.2
+      - -3.3
+      - 1.4
+      - -0.5
+      - -0.5
+      - 1.3
+      - -0.3
+      - 2.1
+      - -1.1
+      - 2.7
+      - -2.6
+      - 2.3
+      - -2.9
+      - 3.4
+      - -1.6
+      - 3.7
+      - -2.9
+      - 6.1
+      - -4.4
+      - 6.5
+      - -6
+      - 7.8
+      - -8.1
+      - 8.2
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 8.5
+      y: -7.7
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -8.5
+      y: 8.2
+      angle: 137
+      auto: 1

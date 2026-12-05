@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P457
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-clawed-hundred-worm.json
+  dataVersion: 1
+  data:
+    id: P457
+    sheet: pearl-clawed-hundred-worm
+    side: center
+    name: Clawed centiwyrm lantern 01
+    feature: lantern
+    n: 1
+    hidden: 
+    drawing: P124
+    same: 
+    w: 25.9
+    h: 30.8
+    ox: 200
+    oy: 60.4
+    tw: 3.6
+    bw: 22.3
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -14.1
+      - 2.9
+      - -12.9
+      - 1.5
+      - -12.9
+      - 0.1
+      - -11.7
+      - 0.1
+      - -11.5
+      - -1
+      - -2.6
+      - -7
+      - -3
+      - -12.4
+      - -1.8
+      - -13.9
+      - -1.8
+      - -15.4
+      - -0.7
+      - -15.4
+      - 0.6
+      - -11.3
+      - 0
+      - -7
+      - 6.6
+      - -3.6
+      - 11.8
+      - 2.7
+      - 10.4
+      - 4.8
+      - 9.8
+      - 12.7
+      - 7
+      - 15.4
+      - 5.7
+      - 13.6
+      - 8
+      - 9.1
+      - 8
+      - 4.7
+      - 6.7
+      - 1.5
+      - 3
+      - -2.1
+      - 0.2
+      - -3.6
+      - -3
+      - -3.4
+      - -9.2
+      - 1.7
+      - -10.5
+      - 4.7
+      - -10.5
+      - 9.6
+      - -8
+      - 13.9
+      - -9.6
+      - 14.9
+      - -10.7
+      - 13.7
+      - -12.4
+      - 13.6
+      - -12.4
+      - 8.3
+      - -14.1
+      - 3
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -7
+      - -4.9
+      - -5.6
+      - -5.5
+      - -4.9
+      - -7.1
+      - -5.6
+      - -8.6
+      - -7
+      - -9.2
+      - -8.6
+      - -8.6
+      - -9.2
+      - -7.1
+      - -8.6
+      - -5.5
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 4.6
+      - -4.9
+      - 6.2
+      - -5.5
+      - 6.8
+      - -7.1
+      - 6.2
+      - -8.6
+      - 4.6
+      - -9.2
+      - 3.2
+      - -8.6
+      - 2.6
+      - -7.1
+      - 3.2
+      - -5.5
+    outer: 000000000100000002000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -15.4
+      angle: -90
+      auto: 1

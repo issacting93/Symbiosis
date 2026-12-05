@@ -1,0 +1,298 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P707
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-eye-plate.json
+  dataVersion: 1
+  data:
+    id: P707
+    sheet: sheet-eye-plate
+    side: center
+    name: Thorn warden eye
+    feature: lantern
+    n: 2
+    hidden: 
+    drawing: P707
+    same: 
+    w: 70
+    h: 78.2
+    ox: 200
+    oy: 223.2
+    tw: 36
+    bw: 37.2
+    swap: 
+    from: eye-plate-2026-11-20-parts.svg#eye
+    added: 0
+    masked: 0
+    roles:
+    - lamp
+    strokes:
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 19.6
+      - -29.8
+      - 19.9
+      - -27.3
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -19.3
+      - -29.4
+      - -19.6
+      - -26.7
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 19.9
+      - -27.3
+      - 18.6
+      - -26
+      - 16.9
+      - -25.2
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 19.9
+      - -27.3
+      - 21.2
+      - -26.7
+      - 30.3
+      - -17.6
+      - 34.4
+      - -7.3
+      - 34.8
+      - -4.3
+      - 35
+      - 7.8
+      - 34.7
+      - 11.2
+      - 29.8
+      - 20.6
+      - 21.9
+      - 26.9
+      - 20.1
+      - 27.6
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -19.6
+      - -26.7
+      - -21.6
+      - -25.9
+      - -28.9
+      - -19.7
+      - -33.1
+      - -12.1
+      - -34.7
+      - -7.7
+      - -35
+      - 3.3
+      - -34.9
+      - 8.8
+      - -30.9
+      - 19
+      - -21.8
+      - 27.5
+      - -20.6
+      - 28.1
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -19.6
+      - -26.7
+      - -18.5
+      - -25.8
+      - -17
+      - -25.1
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 16.9
+      - -25.2
+      - 16.3
+      - -25.8
+      - 16.4
+      - -31.4
+      - 13.3
+      - -34.7
+      - 6.2
+      - -38.7
+      - 4.9
+      - -39.1
+      - -5.2
+      - -39.1
+      - -7.9
+      - -37.5
+      - -16.4
+      - -30.2
+      - -16.6
+      - -29.5
+      - -16.4
+      - -25.7
+      - -17
+      - -25.1
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 16.9
+      - -25.2
+      - 16.1
+      - -22.6
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -17
+      - -25.1
+      - -16.3
+      - -22.7
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -16.6
+      - 23.4
+      - -17.5
+      - 26.3
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 16.7
+      - 23.7
+      - 17.5
+      - 26.5
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -17.5
+      - 26.3
+      - -20.6
+      - 28.1
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -17.5
+      - 26.3
+      - -17.1
+      - 26.7
+      - -17.3
+      - 31.4
+      - -16.8
+      - 32.3
+      - -14.3
+      - 34.7
+      - -6.4
+      - 38.8
+      - -5.1
+      - 39.1
+      - 5.7
+      - 39.1
+      - 6.9
+      - 38.7
+      - 16.7
+      - 30.8
+      - 17.1
+      - 29.8
+      - 17
+      - 27.4
+      - 17.5
+      - 26.5
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 17.5
+      - 26.5
+      - 20.1
+      - 27.6
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 20.1
+      - 27.6
+      - 19.8
+      - 29.4
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -20.6
+      - 28.1
+      - -20.1
+      - 30.7
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -3.7
+      - 13.6
+      - -4.8
+      - 12.9
+      - -11.9
+      - 3.9
+      - -12
+      - 1.7
+      - -9.9
+      - -7.2
+      - -7.1
+      - -11.7
+      - -5.6
+      - -12.8
+      - 0.6
+      - -14.7
+      - 2.1
+      - -13.9
+      - 3.5
+      - -13.7
+      - 5
+      - -12.5
+      - 11.5
+      - -4
+      - 11.9
+      - -2
+      - 10.9
+      - 3.6
+      - 9.7
+      - 7.7
+      - 6.5
+      - 12.5
+      - 0.1
+      - 14.8
+      - -0.8
+      - 14.8
+      - -2.2
+      - 14
+    outer: 10000000i
+    inner: 
+    lines: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000i
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -39.1
+      angle: -90
+      auto: 1

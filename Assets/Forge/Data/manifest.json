@@ -1,0 +1,504 @@
+{
+ "version": 1,
+ "kind": "manifest",
+ "source": "tools/unity-export/export.mjs",
+ "generated": "2026-12-03T19:51:02.920Z",
+ "totalBytes": 9564311,
+ "files": [
+  {
+   "path": "kit/parts/sheet-angler-tailed-jelly.json",
+   "kind": "kit-parts",
+   "bytes": 15400
+  },
+  {
+   "path": "kit/parts/sheet-bell-jelly.json",
+   "kind": "kit-parts",
+   "bytes": 71802
+  },
+  {
+   "path": "kit/parts/sheet-blade-hunter.json",
+   "kind": "kit-parts",
+   "bytes": 428790
+  },
+  {
+   "path": "kit/parts/sheet-blade-puffer.json",
+   "kind": "kit-parts",
+   "bytes": 46755
+  },
+  {
+   "path": "kit/parts/sheet-butterfly-worm.json",
+   "kind": "kit-parts",
+   "bytes": 192835
+  },
+  {
+   "path": "kit/parts/sheet-carapace-strider.json",
+   "kind": "kit-parts",
+   "bytes": 675445
+  },
+  {
+   "path": "kit/parts/sheet-chain-colony.json",
+   "kind": "kit-parts",
+   "bytes": 117116
+  },
+  {
+   "path": "kit/parts/sheet-comb-drifter.json",
+   "kind": "kit-parts",
+   "bytes": 19632
+  },
+  {
+   "path": "kit/parts/sheet-crown-moth.json",
+   "kind": "kit-parts",
+   "bytes": 22604
+  },
+  {
+   "path": "kit/parts/sheet-dragon-winged-stub-worm.json",
+   "kind": "kit-parts",
+   "bytes": 26728
+  },
+  {
+   "path": "kit/parts/sheet-dragon-winged-worm.json",
+   "kind": "kit-parts",
+   "bytes": 24791
+  },
+  {
+   "path": "kit/parts/sheet-drape-vampire.json",
+   "kind": "kit-parts",
+   "bytes": 4974
+  },
+  {
+   "path": "kit/parts/sheet-eye-wing.json",
+   "kind": "kit-parts",
+   "bytes": 66297
+  },
+  {
+   "path": "kit/parts/sheet-fin-puffer.json",
+   "kind": "kit-parts",
+   "bytes": 72067
+  },
+  {
+   "path": "kit/parts/sheet-black-monarch.json",
+   "kind": "kit-parts",
+   "bytes": 73222
+  },
+  {
+   "path": "kit/parts/replaced_sheet-black-monarch.json",
+   "kind": "kit-parts",
+   "bytes": 39243
+  },
+  {
+   "path": "kit/parts/sheet-glass-manta.json",
+   "kind": "kit-parts",
+   "bytes": 171594
+  },
+  {
+   "path": "kit/parts/sheet-glass-star.json",
+   "kind": "kit-parts",
+   "bytes": 396301
+  },
+  {
+   "path": "kit/parts/sheet-koi.json",
+   "kind": "kit-parts",
+   "bytes": 59134
+  },
+  {
+   "path": "kit/parts/sheet-koi-winged-dragon.json",
+   "kind": "kit-parts",
+   "bytes": 24291
+  },
+  {
+   "path": "kit/parts/sheet-lantern-angler.json",
+   "kind": "kit-parts",
+   "bytes": 80136
+  },
+  {
+   "path": "kit/parts/sheet-lantern-wisp.json",
+   "kind": "kit-parts",
+   "bytes": 19186
+  },
+  {
+   "path": "kit/parts/sheet-pincer-crawler.json",
+   "kind": "kit-parts",
+   "bytes": 24906
+  },
+  {
+   "path": "kit/parts/sheet-plated-scavenger.json",
+   "kind": "kit-parts",
+   "bytes": 18241
+  },
+  {
+   "path": "kit/parts/sheet-puffer-plated-angler.json",
+   "kind": "kit-parts",
+   "bytes": 14340
+  },
+  {
+   "path": "kit/parts/sheet-serpent.json",
+   "kind": "kit-parts",
+   "bytes": 45491
+  },
+  {
+   "path": "kit/parts/sheet-sickle-swift.json",
+   "kind": "kit-parts",
+   "bytes": 126276
+  },
+  {
+   "path": "kit/parts/sheet-studded-leech.json",
+   "kind": "kit-parts",
+   "bytes": 298390
+  },
+  {
+   "path": "kit/parts/sheet-winged-dragon.json",
+   "kind": "kit-parts",
+   "bytes": 289684
+  },
+  {
+   "path": "kit/parts/sheet-unnamed-no-30.json",
+   "kind": "kit-parts",
+   "bytes": 92805
+  },
+  {
+   "path": "kit/parts/sheet-spine-dial.json",
+   "kind": "kit-parts",
+   "bytes": 561276
+  },
+  {
+   "path": "kit/parts/sheet-xenoglyph.json",
+   "kind": "kit-parts",
+   "bytes": 24771
+  },
+  {
+   "path": "kit/parts/pearl-chasing-centiwyrm.json",
+   "kind": "kit-parts",
+   "bytes": 37205
+  },
+  {
+   "path": "kit/parts/pearl-clawed-hundred-worm.json",
+   "kind": "kit-parts",
+   "bytes": 36868
+  },
+  {
+   "path": "kit/parts/ophan-halo-monarch.json",
+   "kind": "kit-parts",
+   "bytes": 59238
+  },
+  {
+   "path": "kit/parts/halo-eyed-seraph.json",
+   "kind": "kit-parts",
+   "bytes": 72443
+  },
+  {
+   "path": "kit/parts/ringed-lance-monarch.json",
+   "kind": "kit-parts",
+   "bytes": 67739
+  },
+  {
+   "path": "kit/parts/crowned-sickle-lancer.json",
+   "kind": "kit-parts",
+   "bytes": 42447
+  },
+  {
+   "path": "kit/parts/abyssal-lance-swift.json",
+   "kind": "kit-parts",
+   "bytes": 45730
+  },
+  {
+   "path": "kit/parts/ringed-lance-swift.json",
+   "kind": "kit-parts",
+   "bytes": 52059
+  },
+  {
+   "path": "kit/parts/ringed-lance-swift-mk-ii.json",
+   "kind": "kit-parts",
+   "bytes": 43124
+  },
+  {
+   "path": "kit/parts/sheet-new-ornaments.json",
+   "kind": "kit-parts",
+   "bytes": 110880
+  },
+  {
+   "path": "kit/parts/sheet-drape-vampire-ii.json",
+   "kind": "kit-parts",
+   "bytes": 115810
+  },
+  {
+   "path": "kit/parts/sheet-new-a.json",
+   "kind": "kit-parts",
+   "bytes": 81638
+  },
+  {
+   "path": "kit/parts/sheet-new-b.json",
+   "kind": "kit-parts",
+   "bytes": 62588
+  },
+  {
+   "path": "kit/parts/sheet-new-c.json",
+   "kind": "kit-parts",
+   "bytes": 84555
+  },
+  {
+   "path": "kit/parts/sheet-eye-plate.json",
+   "kind": "kit-parts",
+   "bytes": 44115
+  },
+  {
+   "path": "kit/parts/sheet-blender-qilin.json",
+   "kind": "kit-parts",
+   "bytes": 217288
+  },
+  {
+   "path": "kit/kit-creatures.json",
+   "kind": "kit-creatures",
+   "bytes": 7719
+  },
+  {
+   "path": "kit/kit-plants.json",
+   "kind": "kit-plants",
+   "bytes": 50423
+  },
+  {
+   "path": "kit/mech-slots.json",
+   "kind": "mech-slots",
+   "bytes": 613
+  },
+  {
+   "path": "species/koi.json",
+   "kind": "species",
+   "bytes": 76254
+  },
+  {
+   "path": "species/worm.json",
+   "kind": "species",
+   "bytes": 138984
+  },
+  {
+   "path": "species/manta.json",
+   "kind": "species",
+   "bytes": 155919
+  },
+  {
+   "path": "species/hunter.json",
+   "kind": "species",
+   "bytes": 88060
+  },
+  {
+   "path": "species/angler.json",
+   "kind": "species",
+   "bytes": 72868
+  },
+  {
+   "path": "species/rogue.json",
+   "kind": "species",
+   "bytes": 64923
+  },
+  {
+   "path": "species/serpent.json",
+   "kind": "species",
+   "bytes": 41082
+  },
+  {
+   "path": "species/eel.json",
+   "kind": "species",
+   "bytes": 101046
+  },
+  {
+   "path": "species/jelly.json",
+   "kind": "species",
+   "bytes": 150451
+  },
+  {
+   "path": "species/puffer.json",
+   "kind": "species",
+   "bytes": 290713
+  },
+  {
+   "path": "species/dragon.json",
+   "kind": "species",
+   "bytes": 272076
+  },
+  {
+   "path": "species/siphon.json",
+   "kind": "species",
+   "bytes": 74661
+  },
+  {
+   "path": "species/moth.json",
+   "kind": "species",
+   "bytes": 75349
+  },
+  {
+   "path": "species/pincer.json",
+   "kind": "species",
+   "bytes": 47501
+  },
+  {
+   "path": "species/leech.json",
+   "kind": "species",
+   "bytes": 36093
+  },
+  {
+   "path": "species/swift.json",
+   "kind": "species",
+   "bytes": 39637
+  },
+  {
+   "path": "species/wisp.json",
+   "kind": "species",
+   "bytes": 28752
+  },
+  {
+   "path": "species/carapace-strider.json",
+   "kind": "species",
+   "bytes": 316054
+  },
+  {
+   "path": "species/strike-lance.json",
+   "kind": "species",
+   "bytes": 144165
+  },
+  {
+   "path": "species/glass-star.json",
+   "kind": "species",
+   "bytes": 178586
+  },
+  {
+   "path": "species/comb-drifter.json",
+   "kind": "species",
+   "bytes": 15173
+  },
+  {
+   "path": "species/plated-scavenger.json",
+   "kind": "species",
+   "bytes": 23090
+  },
+  {
+   "path": "species/frond-serpent.json",
+   "kind": "species",
+   "bytes": 39762
+  },
+  {
+   "path": "species/chain-colony.json",
+   "kind": "species",
+   "bytes": 71462
+  },
+  {
+   "path": "species/angler-tailed-jelly-af60.json",
+   "kind": "species",
+   "bytes": 76936
+  },
+  {
+   "path": "species/dragon-winged-stub-worm-7390.json",
+   "kind": "species",
+   "bytes": 149867
+  },
+  {
+   "path": "species/dragon-winged-worm-ed95.json",
+   "kind": "species",
+   "bytes": 119733
+  },
+  {
+   "path": "species/koi-winged-dragon-6cce.json",
+   "kind": "species",
+   "bytes": 191323
+  },
+  {
+   "path": "species/puffer-plated-angler-25d9.json",
+   "kind": "species",
+   "bytes": 99695
+  },
+  {
+   "path": "species/eye-wing.json",
+   "kind": "species",
+   "bytes": 38814
+  },
+  {
+   "path": "species/black-monarch.json",
+   "kind": "species",
+   "bytes": 70432
+  },
+  {
+   "path": "species/fin-puffer.json",
+   "kind": "species",
+   "bytes": 29439
+  },
+  {
+   "path": "species/pearl-chasing-centiwyrm.json",
+   "kind": "species",
+   "bytes": 59352
+  },
+  {
+   "path": "species/pearl-clawed-hundred-worm.json",
+   "kind": "species",
+   "bytes": 57708
+  },
+  {
+   "path": "species/ophan-halo-monarch.json",
+   "kind": "species",
+   "bytes": 82443
+  },
+  {
+   "path": "species/halo-eyed-seraph.json",
+   "kind": "species",
+   "bytes": 107950
+  },
+  {
+   "path": "species/ringed-lance-monarch.json",
+   "kind": "species",
+   "bytes": 116086
+  },
+  {
+   "path": "species/crowned-sickle-lancer.json",
+   "kind": "species",
+   "bytes": 77080
+  },
+  {
+   "path": "species/abyssal-lance-swift.json",
+   "kind": "species",
+   "bytes": 66389
+  },
+  {
+   "path": "species/ringed-lance-swift-mk2.json",
+   "kind": "species",
+   "bytes": 61017
+  },
+  {
+   "path": "species/ringed-lance-swift.json",
+   "kind": "species",
+   "bytes": 48011
+  },
+  {
+   "path": "species/drape-vampire.json",
+   "kind": "species",
+   "bytes": 37538
+  },
+  {
+   "path": "species/koi-longfin-showa.json",
+   "kind": "species",
+   "bytes": 80373
+  },
+  {
+   "path": "looks.json",
+   "kind": "looks",
+   "bytes": 28691
+  },
+  {
+   "path": "shapes.json",
+   "kind": "shapes",
+   "bytes": 268
+  },
+  {
+   "path": "taxonomy.json",
+   "kind": "taxonomy",
+   "bytes": 7760
+  },
+  {
+   "path": "catalog.json",
+   "kind": "catalog",
+   "bytes": 28652
+  },
+  {
+   "path": "ecology/foodweb.json",
+   "kind": "foodweb",
+   "bytes": 9088
+  }
+ ]
+}

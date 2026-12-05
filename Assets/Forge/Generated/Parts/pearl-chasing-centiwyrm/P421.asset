@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P421
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-chasing-centiwyrm.json
+  dataVersion: 1
+  data:
+    id: P421
+    sheet: pearl-chasing-centiwyrm
+    side: center
+    name: Pearl centiwyrm plate 03
+    feature: plate
+    n: 3
+    hidden: 
+    drawing: P124
+    same: 
+    w: 16
+    h: 18.9
+    ox: 200
+    oy: 307.1
+    tw: 2.3
+    bw: 13.9
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -8.7
+      - 1.7
+      - -8
+      - 0.9
+      - -8
+      - 0
+      - -7.2
+      - 0
+      - -7.1
+      - -0.7
+      - -1.6
+      - -4.4
+      - -1.9
+      - -7.7
+      - -1.1
+      - -8.6
+      - -1.1
+      - -9.5
+      - -0.5
+      - -9.5
+      - 0.4
+      - -7.1
+      - 0
+      - -4.4
+      - 4
+      - -2.3
+      - 7.3
+      - 1.6
+      - 6.4
+      - 2.9
+      - 6.1
+      - 7.8
+      - 4.3
+      - 9.4
+      - 3.5
+      - 8.3
+      - 4.9
+      - 5.5
+      - 4.9
+      - 2.8
+      - 4.1
+      - 0.9
+      - 1.9
+      - -1.4
+      - 0.1
+      - -2.3
+      - -1.9
+      - -2.2
+      - -5.7
+      - 1
+      - -6.5
+      - 2.8
+      - -6.5
+      - 5.8
+      - -5
+      - 8.5
+      - -5.9
+      - 9.1
+      - -6.6
+      - 8.4
+      - -7.7
+      - 8.3
+      - -7.7
+      - 5.1
+      - -8.7
+      - 1.8
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -4.4
+      - -3.1
+      - -3.5
+      - -3.5
+      - -3
+      - -4.4
+      - -3.5
+      - -5.3
+      - -4.4
+      - -5.7
+      - -5.3
+      - -5.3
+      - -5.7
+      - -4.4
+      - -5.3
+      - -3.5
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 2.8
+      - -3.1
+      - 3.8
+      - -3.5
+      - 4.2
+      - -4.4
+      - 3.8
+      - -5.3
+      - 2.8
+      - -5.7
+      - 1.9
+      - -5.3
+      - 1.6
+      - -4.4
+      - 1.9
+      - -3.5
+    outer: 000000000100000002000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -9.5
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: -1.4
+      angle: 90
+      auto: 1

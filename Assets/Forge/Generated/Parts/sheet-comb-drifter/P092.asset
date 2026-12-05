@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P092
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-comb-drifter.json
+  dataVersion: 1
+  data:
+    id: P092
+    sheet: sheet-comb-drifter
+    side: left
+    name: Comb drifter blade 01
+    feature: blade
+    n: 1
+    hidden: 
+    drawing: P017
+    same: 
+    w: 71.1
+    h: 48.2
+    ox: 138.9
+    oy: 152.4
+    tw: 71.1
+    bw: 71.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 34.4
+      - 24.1
+      - 26.6
+      - 24.1
+      - 20
+      - 20.7
+      - 14.4
+      - 19.9
+      - 8.2
+      - 12.3
+      - 12.7
+      - 10.5
+      - 10.8
+      - 6.7
+      - 5.6
+      - 8.9
+      - 2.5
+      - 7.4
+      - 2.5
+      - 4.4
+      - -5.3
+      - -0.9
+      - -24.4
+      - -8
+      - -31.9
+      - -13.3
+      - -35.5
+      - -22.2
+      - -35.3
+      - -24.1
+      - -25
+      - -15.2
+      - -12.9
+      - -11.9
+      - -0.1
+      - -10.1
+      - 2.9
+      - -8.7
+      - 8.1
+      - -8.5
+      - 11.5
+      - -6.7
+      - 16.7
+      - -6.4
+      - 23.9
+      - -3.9
+      - 26.3
+      - -2
+      - 26.4
+      - 3.4
+      - 25
+      - 8.4
+      - 22.8
+      - 9.7
+      - 19.8
+      - 8.2
+      - 19.8
+      - 11.9
+      - 22.8
+      - 14.8
+      - 27.5
+      - 16.6
+      - 34.8
+      - 21
+      - 35.6
+      - 24.1
+      - 35
+      - 24.1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -31.9
+      y: -13.3
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 26.3
+      y: -2
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 35.6
+      y: 24.1
+      angle: 0
+      auto: 1

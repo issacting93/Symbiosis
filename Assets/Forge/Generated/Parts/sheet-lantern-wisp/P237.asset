@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P237
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-lantern-wisp.json
+  dataVersion: 1
+  data:
+    id: P237
+    sheet: sheet-lantern-wisp
+    side: center
+    name: Lantern wisp plate 02
+    feature: plate
+    n: 2
+    hidden: 
+    drawing: P237
+    same: 
+    w: 14.4
+    h: 11.3
+    ox: 200
+    oy: 83.6
+    tw: 8.2
+    bw: 0.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 7.2
+      - 2.6
+      - 6.7
+      - -1.6
+      - 3.7
+      - -4.6
+      - 2.2
+      - -3.8
+      - -0.3
+      - -5.7
+      - -2.1
+      - -4
+      - -4.1
+      - -4.2
+      - -5.9
+      - -2.4
+      - -6.7
+      - -1.1
+      - -7.2
+      - 2.3
+      - 0.3
+      - 5.6
+      - 6.4
+      - 2.8
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -5.7
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 5.6
+      angle: 90
+      auto: 1

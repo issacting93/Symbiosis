@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P466
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ophan-halo-monarch.json
+  dataVersion: 1
+  data:
+    id: P466
+    sheet: ophan-halo-monarch
+    side: left
+    name: Ophan monarch wing 02
+    feature: wing
+    n: 2
+    hidden: 
+    drawing: P466
+    same: 
+    w: 97.9
+    h: 45.8
+    ox: 115
+    oy: 184
+    tw: 11.5
+    bw: 32.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - blade
+    - buttress
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 47.3
+      - 21.3
+      - 37.8
+      - 22.9
+      - 28.7
+      - 20.2
+      - 21.9
+      - 20.3
+      - 12.5
+      - 12.4
+      - 17.7
+      - 9.2
+      - 14.5
+      - 5
+      - 8.6
+      - 8.7
+      - 4.4
+      - 7.5
+      - 3.9
+      - 3.8
+      - -7
+      - -0.9
+      - -32.1
+      - -5.4
+      - -42.4
+      - -10.4
+      - -48.7
+      - -20.5
+      - -49
+      - -22.9
+      - -34.4
+      - -14.2
+      - -18.7
+      - -12.8
+      - -2.5
+      - -13.3
+      - 1.4
+      - -12.2
+      - 8
+      - -13.3
+      - 12.4
+      - -11.8
+      - 18.8
+      - -12.3
+      - 28.4
+      - -11
+      - 31.9
+      - -9.1
+      - 33.2
+      - -2.5
+      - 32.3
+      - 3.9
+      - 30
+      - 6
+      - 25.9
+      - 4.9
+      - 26.7
+      - 9.4
+      - 31
+      - 12.3
+      - 37.2
+      - 13.4
+      - 47.2
+      - 17.4
+      - 48.9
+      - 21
+      - 48
+      - 21.1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 48.9
+      y: 21
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -49
+      y: -22.9
+      angle: -156
+      auto: 1

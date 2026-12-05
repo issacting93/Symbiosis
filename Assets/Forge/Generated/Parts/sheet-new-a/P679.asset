@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P679
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-new-a.json
+  dataVersion: 1
+  data:
+    id: P679
+    sheet: sheet-new-a
+    side: left
+    name: Wishbone drake blade 05
+    feature: blade
+    n: 5
+    hidden: 
+    drawing: P663
+    same: 
+    w: 15.8
+    h: 24.3
+    ox: 185.6
+    oy: 151.2
+    tw: 0.3
+    bw: 2.9
+    swap: 
+    from: new-creature-2026-11-19-a-parts.svg#fang
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -6.9
+      - 12
+      - -7.1
+      - 12.1
+      - -7.3
+      - 11.1
+      - -5.7
+      - 8.7
+      - -4.5
+      - 7.5
+      - -4
+      - 6.2
+      - -4.6
+      - 5.2
+      - -5.3
+      - 6
+      - -6.1
+      - 5.9
+      - -7.3
+      - 4.6
+      - -7.9
+      - 3
+      - -7.5
+      - 2.1
+      - -5.6
+      - 0.4
+      - -4.2
+      - -0.5
+      - -3.4
+      - -1.5
+      - -1.9
+      - -2.3
+      - -1.1
+      - -3.1
+      - 2.4
+      - -5.4
+      - 5.6
+      - -8.2
+      - 7.4
+      - -12.2
+      - 7.7
+      - -11.7
+      - 7.9
+      - -8.5
+      - 6.4
+      - -5.9
+      - 1.7
+      - -1.1
+      - 0
+      - 1.6
+      - 0.5
+      - 2.5
+      - -0.2
+      - 3.3
+      - -2.1
+      - 3.4
+      - -2.1
+      - 4.8
+      - -0.5
+      - 4.7
+      - -1.4
+      - 7.9
+      - -2.9
+      - 8.9
+      - -4.4
+      - 10.8
+      - -6.7
+      - 11.9
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 7.9
+      y: -8.5
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -7.1
+      y: 12.1
+      angle: 126
+      auto: 1

@@ -1,0 +1,250 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P147
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-dragon-winged-worm.json
+  dataVersion: 1
+  data:
+    id: P147
+    sheet: sheet-dragon-winged-worm
+    side: center
+    name: Gryphon worm segment 06
+    feature: segment
+    n: 6
+    hidden: 
+    drawing: P147
+    same: 
+    w: 33.7
+    h: 56.6
+    ox: 200
+    oy: 149.3
+    tw: 5.7
+    bw: 11.2
+    swap: 
+    from: new-shapes.svg#N05
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -1.81
+      - -28.16
+      - -1.42
+      - -28.3
+      - 0
+      - -27.87
+      - 1.42
+      - -28.3
+      - 1.81
+      - -28.16
+      - 1.8
+      - -28.14
+      - 1.61
+      - -24.07
+      - 2.83
+      - -19.94
+      - 2.68
+      - -20.26
+      - 1.01
+      - -20.26
+      - -1.01
+      - -20.26
+      - -2.68
+      - -20.26
+      - -2.83
+      - -19.94
+      - -1.61
+      - -24.07
+      - -1.8
+      - -28.14
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 3.42
+      - -17.38
+      - 3.19
+      - -18.75
+      - 3.45
+      - -17.86
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -3.45
+      - -17.86
+      - -3.19
+      - -18.75
+      - -3.42
+      - -17.38
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -6.55
+      - -10.69
+      - -3.71
+      - -15.68
+      - -3.74
+      - -15.51
+      - -1.8
+      - -11.05
+      - -1.61
+      - -6.98
+      - -3.45
+      - -0.78
+      - -3.35
+      - 0.77
+      - -4.01
+      - 1.93
+      - -5.2
+      - 0.36
+      - -6.55
+      - -3.52
+      - -7.13
+      - -8.36
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 3.74
+      - -15.51
+      - 3.71
+      - -15.68
+      - 6.55
+      - -10.69
+      - 7.13
+      - -8.36
+      - 6.55
+      - -3.52
+      - 5.2
+      - 0.36
+      - 4.01
+      - 1.93
+      - 3.35
+      - 0.77
+      - 3.45
+      - -0.78
+      - 1.61
+      - -6.98
+      - 1.8
+      - -11.05
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -13.8
+      - -0.17
+      - -13.53
+      - -0.22
+      - -12.08
+      - 0.55
+      - -6.6
+      - 6.6
+      - -7.13
+      - 8.72
+      - -6.55
+      - 13.57
+      - -5.2
+      - 17.45
+      - -2.29
+      - 21.32
+      - 0
+      - 22.35
+      - 2.29
+      - 21.32
+      - 5.2
+      - 17.45
+      - 6.55
+      - 13.57
+      - 7.13
+      - 8.72
+      - 6.6
+      - 6.6
+      - 12.08
+      - 0.55
+      - 13.53
+      - -0.22
+      - 13.8
+      - -0.17
+      - 16.05
+      - 8.82
+      - 15.47
+      - 10.95
+      - 16.63
+      - 11.82
+      - 16.83
+      - 13.47
+      - 15.66
+      - 17.25
+      - 13.53
+      - 16.86
+      - 12.08
+      - 17.64
+      - 5.58
+      - 24.81
+      - 1.03
+      - 28.3
+      - 0.93
+      - 27.04
+      - 0.79
+      - 27.12
+      - 0.81
+      - 27.52
+      - 0
+      - 27.4
+      - -0.81
+      - 27.52
+      - -0.79
+      - 27.12
+      - -0.93
+      - 27.04
+      - -1.03
+      - 28.3
+      - -5.58
+      - 24.81
+      - -12.08
+      - 17.64
+      - -13.53
+      - 16.86
+      - -15.66
+      - 17.25
+      - -16.83
+      - 13.47
+      - -16.63
+      - 11.82
+      - -15.47
+      - 10.95
+      - -16.05
+      - 8.82
+    outer: 000000000100000002000000030000000400000005000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -28.3
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 28.3
+      angle: 90
+      auto: 1

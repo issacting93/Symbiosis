@@ -1,0 +1,31 @@
+{
+    "name": "Forge.Maw",
+    "rootNamespace": "Forge.Maw",
+    "references": [
+        "Forge.Core",
+        "Forge.Motion",
+        "Forge.Maw.Logic",
+        "Forge.Kit",
+        "Forge.Kit.Bake",
+        "Forge.Render",
+        "Forge.Walkers",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "FORGE_INPUT_SYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}

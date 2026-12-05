@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P419
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-chasing-centiwyrm.json
+  dataVersion: 1
+  data:
+    id: P419
+    sheet: pearl-chasing-centiwyrm
+    side: center
+    name: Pearl centiwyrm segment (repeat)
+    feature: segment
+    n: 0
+    hidden: repeat
+    drawing: P129
+    same: P416
+    w: 31.3
+    h: 52.9
+    ox: 200
+    oy: 239.7
+    tw: 4.5
+    bw: 4.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -0.3
+      - -24.7
+      - -0.3
+      - -26.5
+      - -1.7
+      - -26.5
+      - -1.7
+      - -24.7
+      - -3.3
+      - -21.7
+      - -2.5
+      - -20.9
+      - -2.1
+      - -18.6
+      - -2.5
+      - -16.5
+      - -10.4
+      - -12.4
+      - -13.8
+      - -8.6
+      - -14.5
+      - -8.6
+      - -14.5
+      - -7.7
+      - -16.7
+      - -4.5
+      - -15
+      - -1.4
+      - -16.7
+      - 4.4
+      - -15.2
+      - 6
+      - -15.2
+      - 7.8
+      - -14.1
+      - 7.8
+      - -13.7
+      - 9
+      - -6.4
+      - 13.2
+      - -2.5
+      - 16.4
+      - -3.3
+      - 23.1
+      - -1.7
+      - 24.6
+      - -1.7
+      - 26.4
+      - -0.3
+      - 26.4
+      - -0.3
+      - 24.6
+      - 1.2
+      - 21.6
+      - 0.5
+      - 20.9
+      - 0
+      - 18.5
+      - 0.5
+      - 16.4
+      - 8.3
+      - 12.3
+      - 11.7
+      - 8.5
+      - 12.4
+      - 8.5
+      - 12.4
+      - 7.6
+      - 14.6
+      - 4.4
+      - 12.9
+      - 1.3
+      - 14.6
+      - -4.5
+      - 13.2
+      - -6
+      - 13.2
+      - -7.9
+      - 11.8
+      - -8
+      - 11.6
+      - -9
+      - 4.3
+      - -13.2
+      - 0.5
+      - -16.5
+      - 1.2
+      - -23.2
+      - 0.6
+      - -23.9
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.8
+      - -12.4
+      - 8.3
+      - -6.4
+      - 9.7
+      - -3.6
+      - 10.4
+      - 0
+      - 9.7
+      - 4.2
+      - 6.4
+      - 8.5
+      - 2.4
+      - 11.7
+      - -1
+      - 12.6
+      - -2.8
+      - 12.3
+      - -10.3
+      - 6.3
+      - -11.8
+      - 3.4
+      - -12.4
+      - 0
+      - -11.6
+      - -4.2
+      - -8.4
+      - -8.6
+      - -4.4
+      - -11.8
+      - -0.9
+      - -12.7
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.8
+      - -3.4
+      - -0.6
+      - -4.1
+      - -2.2
+      - -4.1
+      - -4.7
+      - -0.8
+      - -4.7
+      - 1.4
+      - -2.8
+      - 4.1
+      - -0.7
+      - 4.9
+      - 2
+      - 3
+      - 2.7
+      - -0.8
+      - 2.1
+      - -2.3
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -26.5
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 26.4
+      angle: 90
+      auto: 1

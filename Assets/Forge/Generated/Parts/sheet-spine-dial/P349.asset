@@ -1,0 +1,191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P349
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-spine-dial.json
+  dataVersion: 1
+  data:
+    id: P349
+    sheet: sheet-spine-dial
+    side: center
+    name: Spine dial dial 02
+    feature: dial
+    n: 2
+    hidden: 
+    drawing: P349
+    same: 
+    w: 72
+    h: 29.7
+    ox: 200
+    oy: 200
+    tw: 72
+    bw: 72
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - dial
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: '#5fd38d'
+      pts:
+      - -12.97
+      - 12.22
+      - -16.53
+      - 12.22
+      - -24.24
+      - 7.17
+      - -25.37
+      - 3.31
+      - -33.5
+      - -1.55
+      - -33.5
+      - -10.87
+      - -32.74
+      - -11.82
+      - -32.74
+      - -12.43
+      - -33.6
+      - -12.43
+      - -33.6
+      - -1.4
+      - -25.44
+      - 3.48
+      - -24.31
+      - 7.34
+      - -16.55
+      - 12.43
+      - -12.97
+      - 12.43
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: '#5fd38d'
+      pts:
+      - -9.92
+      - 12.53
+      - -7.47
+      - 12.53
+      - -7.47
+      - 12.12
+      - -9.92
+      - 12.12
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -9.92
+      - 12.53
+      - -7.47
+      - 12.53
+      - -7.47
+      - 12.12
+      - -9.92
+      - 12.12
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -11.44
+      - 13.24
+      - -10.83
+      - 13.24
+      - -10.83
+      - 11.41
+      - -11.44
+      - 11.41
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: '#5fd38d'
+      pts:
+      - 12.97
+      - 12.24
+      - 16.53
+      - 12.24
+      - 24.24
+      - 7.19
+      - 25.37
+      - 3.33
+      - 33.5
+      - -1.53
+      - 33.5
+      - -10.85
+      - 32.74
+      - -11.8
+      - 32.74
+      - -12.41
+      - 33.6
+      - -12.41
+      - 33.6
+      - -1.38
+      - 25.44
+      - 3.5
+      - 24.31
+      - 7.36
+      - 16.55
+      - 12.45
+      - 12.97
+      - 12.45
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: '#5fd38d'
+      pts:
+      - 9.91
+      - 12.55
+      - 7.47
+      - 12.55
+      - 7.47
+      - 12.14
+      - 9.91
+      - 12.14
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 9.91
+      - 12.55
+      - 7.47
+      - 12.55
+      - 7.47
+      - 12.14
+      - 9.91
+      - 12.14
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 11.44
+      - 13.26
+      - 10.83
+      - 13.26
+      - 10.83
+      - 11.44
+      - 11.44
+      - 11.44
+    outer: 0000000001000000020000000300000004000000050000000600000007000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: 12.1
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 12.6
+      angle: 90
+      auto: 1

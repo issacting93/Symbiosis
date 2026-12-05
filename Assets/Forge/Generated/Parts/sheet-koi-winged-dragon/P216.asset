@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P216
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-koi-winged-dragon.json
+  dataVersion: 1
+  data:
+    id: P216
+    sheet: sheet-koi-winged-dragon
+    side: center
+    name: Fin dragon segment 01
+    feature: segment
+    n: 1
+    hidden: 
+    drawing: P055
+    same: 
+    w: 24.6
+    h: 62.5
+    ox: 200
+    oy: 210.1
+    tw: 9.6
+    bw: 11.4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    - lamp
+    - spire
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.5
+      - 31.2
+      - 2.1
+      - 27.3
+      - 5.7
+      - 23.7
+      - 12.8
+      - 12.2
+      - 8.9
+      - 2.6
+      - 7.7
+      - -10.1
+      - 6.7
+      - -11.1
+      - 9.1
+      - -16.1
+      - 4.8
+      - -23.6
+      - 1.6
+      - -30.9
+      - 1.2
+      - -31.3
+      - -0.6
+      - -30.9
+      - -3.8
+      - -23.6
+      - -8.1
+      - -16.1
+      - -5.7
+      - -11.1
+      - -6.7
+      - -10.1
+      - -7.9
+      - 2.6
+      - -11.8
+      - 12.2
+      - -4.7
+      - 23.7
+      - -1.1
+      - 27.3
+      - -0.5
+      - 29.7
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.5
+      - 27.9
+      - 0.4
+      - 24
+      - -3.8
+      - 16
+      - -3.5
+      - 12.5
+      - -1.5
+      - 9.4
+      - 0.7
+      - 8.6
+      - 3
+      - 9.4
+      - 4.7
+      - 12.5
+      - 4.8
+      - 16
+      - 0.6
+      - 24
+      - 0.5
+      - 25.8
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.5
+      - 13.7
+      - 2.6
+      - 12.9
+      - 3.5
+      - 10.7
+      - 2.6
+      - 8.6
+      - 0.5
+      - 7.7
+      - -1.7
+      - 8.6
+      - -2.5
+      - 10.7
+      - -1.7
+      - 12.9
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -31.3
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 31.2
+      angle: 90
+      auto: 1

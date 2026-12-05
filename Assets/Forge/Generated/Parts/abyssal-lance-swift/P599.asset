@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P599
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/abyssal-lance-swift.json
+  dataVersion: 1
+  data:
+    id: P599
+    sheet: abyssal-lance-swift
+    side: center
+    name: Abyssal lance swift ring 02
+    feature: ring
+    n: 2
+    hidden: 
+    drawing: P022
+    same: 
+    w: 23.5
+    h: 23.6
+    ox: 200
+    oy: 54.1
+    tw: 16.6
+    bw: 16.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -11.8
+      - 0.1
+      - -10.8
+      - 4.7
+      - -7.6
+      - 9
+      - -4
+      - 11.1
+      - 0.1
+      - 11.8
+      - 4.3
+      - 11
+      - 7.9
+      - 8.8
+      - 10.5
+      - 5.5
+      - 11.7
+      - 0.3
+      - 10.9
+      - -4.5
+      - 8.6
+      - -8
+      - 4.7
+      - -10.7
+      - 0.6
+      - -11.8
+      - -3.6
+      - -11.2
+      - -8.2
+      - -8.5
+      - -10.7
+      - -5
+      - -11.8
+      - -0.4
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -11.8
+      angle: -90
+      auto: 1

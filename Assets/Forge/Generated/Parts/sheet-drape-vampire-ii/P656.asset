@@ -1,0 +1,201 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P656
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-drape-vampire-ii.json
+  dataVersion: 1
+  data:
+    id: P656
+    sheet: sheet-drape-vampire-ii
+    side: left
+    name: Horned vampire blade 01
+    feature: blade
+    n: 1
+    hidden: 
+    drawing: P152
+    same: 
+    w: 54.7
+    h: 68.3
+    ox: 162.2
+    oy: 74.2
+    tw: 7.1
+    bw: 15.4
+    swap: 
+    from: drape-vampire-parts.svg#horn
+    added: 0
+    masked: 0
+    roles:
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -27.3
+      - -34.2
+      - -21.6
+      - -31.6
+      - -20.2
+      - -31.4
+      - -12.7
+      - -25.9
+      - -7.8
+      - -25.1
+      - -7.8
+      - -23.5
+      - -8.7
+      - -21
+      - -8.7
+      - -17.6
+      - -6.7
+      - -12.1
+      - -4.1
+      - -8.1
+      - -0.6
+      - -5.2
+      - 2.8
+      - -3.2
+      - 7
+      - -2.6
+      - 8.5
+      - -1.3
+      - 11.2
+      - 0
+      - 16.9
+      - 3.9
+      - 19.5
+      - 7.5
+      - 23.2
+      - 9.4
+      - 25.2
+      - 12.2
+      - 26.3
+      - 14.8
+      - 27.4
+      - 19.7
+      - 27.4
+      - 21.7
+      - 23.4
+      - 27.4
+      - 22.6
+      - 29.5
+      - 22.6
+      - 31
+      - 20.6
+      - 34.1
+      - 18.5
+      - 33.7
+      - 17.5
+      - 31.5
+      - 17.5
+      - 30
+      - 18.1
+      - 26
+      - 22.6
+      - 22.6
+      - 21.4
+      - 20.9
+      - 18.9
+      - 20.9
+      - 16.5
+      - 23.7
+      - 13.9
+      - 25.2
+      - 10
+      - 24.3
+      - 9.1
+      - 24.7
+      - 8
+      - 26.4
+      - 4.5
+      - 23.7
+      - 3.1
+      - 19.1
+      - 6.2
+      - 16.5
+      - 5.9
+      - 12.8
+      - 8.8
+      - 8.8
+      - 10.8
+      - 8
+      - 11.8
+      - 8.5
+      - 10.6
+      - 9.1
+      - 8.5
+      - 11.4
+      - 8.2
+      - 15.4
+      - 8.5
+      - 16.9
+      - 10
+      - 18.6
+      - 12
+      - 19.1
+      - 14.5
+      - 18.3
+      - 15.4
+      - 17.1
+      - 16.9
+      - 14
+      - 17.5
+      - 11.1
+      - 16.3
+      - 9.4
+      - 4.9
+      - 2.2
+      - -3
+      - -0.6
+      - -5.8
+      - -2.6
+      - -7.2
+      - -4.4
+      - -9.3
+      - -4.6
+      - -10.7
+      - -3.2
+      - -12.1
+      - -3.8
+      - -13.1
+      - -6.3
+      - -12.7
+      - -9.9
+      - -13.3
+      - -12.6
+      - -15.3
+      - -17.2
+      - -19.6
+      - -24.5
+      - -25.1
+      - -29
+      - -26.5
+      - -30.8
+      - -27.3
+      - -34
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 27.4
+      y: 19.7
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -27.3
+      y: -34.2
+      angle: -135
+      auto: 1

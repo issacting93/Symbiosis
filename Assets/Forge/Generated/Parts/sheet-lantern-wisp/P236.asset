@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P236
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-lantern-wisp.json
+  dataVersion: 1
+  data:
+    id: P236
+    sheet: sheet-lantern-wisp
+    side: left
+    name: Lantern wisp fleck 01
+    feature: fleck
+    n: 1
+    hidden: 
+    drawing: P236
+    same: 
+    w: 12
+    h: 10.4
+    ox: 187.6
+    oy: 100
+    tw: 11.6
+    bw: 7.2
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 3.6
+      - 5.2
+      - 4.3
+      - 2.8
+      - 6
+      - 0.9
+      - 5.8
+      - -3.2
+      - 5.4
+      - -3.7
+      - 2.2
+      - -4
+      - 1.4
+      - -5.2
+      - -2.8
+      - -2.5
+      - -6
+      - 2.4
+      - -1.6
+      - 4.3
+      - 2.6
+      - 5.1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 6
+      y: 0.9
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -6
+      y: 2.4
+      angle: 173
+      auto: 1

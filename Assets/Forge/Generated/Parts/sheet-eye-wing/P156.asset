@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P156
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-eye-wing.json
+  dataVersion: 1
+  data:
+    id: P156
+    sheet: sheet-eye-wing
+    side: center
+    name: Eye-wing body 01
+    feature: body
+    n: 1
+    hidden: 
+    drawing: P156
+    same: 
+    w: 400
+    h: 400
+    ox: 200
+    oy: 200
+    tw: 400
+    bw: 400
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#2a2e38'
+      fill: '#14171d'
+      pts:
+      - -192.4
+      - -200
+      - 192.4
+      - -200
+      - 193.63
+      - -199.9
+      - 194.8
+      - -199.61
+      - 195.89
+      - -199.15
+      - 196.89
+      - -198.53
+      - 197.78
+      - -197.77
+      - 198.53
+      - -196.89
+      - 199.15
+      - -195.89
+      - 199.61
+      - -194.8
+      - 199.9
+      - -193.63
+      - 200
+      - -192.4
+      - 200
+      - -192.4
+      - 200
+      - 192.4
+      - 199.9
+      - 193.63
+      - 199.61
+      - 194.8
+      - 199.15
+      - 195.89
+      - 198.53
+      - 196.89
+      - 197.78
+      - 197.78
+      - 196.89
+      - 198.53
+      - 195.89
+      - 199.15
+      - 194.8
+      - 199.61
+      - 193.63
+      - 199.9
+      - 192.4
+      - 200
+      - 192.4
+      - 200
+      - -192.4
+      - 200
+      - -193.63
+      - 199.9
+      - -194.8
+      - 199.61
+      - -195.89
+      - 199.15
+      - -196.89
+      - 198.53
+      - -197.77
+      - 197.78
+      - -198.53
+      - 196.89
+      - -199.15
+      - 195.89
+      - -199.61
+      - 194.8
+      - -199.9
+      - 193.63
+      - -200
+      - 192.4
+      - -200
+      - 192.4
+      - -200
+      - -192.4
+      - -199.9
+      - -193.63
+      - -199.61
+      - -194.8
+      - -199.15
+      - -195.89
+      - -198.53
+      - -196.89
+      - -197.77
+      - -197.77
+      - -196.89
+      - -198.53
+      - -195.89
+      - -199.15
+      - -194.8
+      - -199.61
+      - -193.63
+      - -199.9
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -200
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 200
+      angle: 90
+      auto: 1

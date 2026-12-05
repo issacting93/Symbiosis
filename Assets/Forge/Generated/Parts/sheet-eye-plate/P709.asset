@@ -1,0 +1,349 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P709
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-eye-plate.json
+  dataVersion: 1
+  data:
+    id: P709
+    sheet: sheet-eye-plate
+    side: center
+    name: Thorn warden brow
+    feature: frond
+    n: 1
+    hidden: 
+    drawing: P709
+    same: 
+    w: 53.6
+    h: 29.7
+    ox: 200
+    oy: 157.9
+    tw: 35.2
+    bw: 13.4
+    swap: 
+    from: eye-plate-2026-11-20-parts.svg#brow
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    strokes:
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -17.6
+      - -14.8
+      - -16.6
+      - -12.2
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -16.6
+      - -12.2
+      - -17.2
+      - -11.8
+      - -18.1
+      - -7
+      - -20
+      - -5.5
+      - -20.7
+      - -3.9
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -16.6
+      - -12.2
+      - -15
+      - -11.9
+      - -14.5
+      - -11.4
+      - -15.7
+      - -5.2
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -15.7
+      - -5.2
+      - -13.7
+      - -4.5
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -15.7
+      - -5.2
+      - -16.1
+      - -4.4
+      - -18.6
+      - -3.4
+      - -20.2
+      - -3.4
+      - -20.7
+      - -3.9
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -26.8
+      - -4.3
+      - -25.2
+      - -3.7
+      - -20.7
+      - -3.9
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -2.3
+      - -13.6
+      - -5.1
+      - -13.6
+      - -7.2
+      - -12.5
+      - -9.5
+      - -10.1
+      - -9.9
+      - -8.8
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -5.9
+      - 10.8
+      - -5.8
+      - 7.6
+      - -6.1
+      - 2.4
+      - -7.1
+      - 1.9
+      - -11.2
+      - 2.3
+      - -10.9
+      - 4.5
+      - -9.1
+      - 7.2
+      - -8.9
+      - 9.7
+      - -7.7
+      - 10.4
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -5.9
+      - 10.8
+      - -5.8
+      - 12.8
+      - -6.7
+      - 14.9
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 17.6
+      - -14.8
+      - 16.6
+      - -12.2
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 16.6
+      - -12.2
+      - 17.2
+      - -11.8
+      - 18.1
+      - -7
+      - 20
+      - -5.5
+      - 20.7
+      - -3.9
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 16.6
+      - -12.2
+      - 15
+      - -11.9
+      - 14.5
+      - -11.4
+      - 15.7
+      - -5.2
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 15.7
+      - -5.2
+      - 13.7
+      - -4.5
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 15.7
+      - -5.2
+      - 16.1
+      - -4.4
+      - 18.6
+      - -3.4
+      - 20.2
+      - -3.4
+      - 20.7
+      - -3.9
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 26.8
+      - -4.3
+      - 25.2
+      - -3.7
+      - 20.7
+      - -3.9
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 2.3
+      - -13.6
+      - 5.1
+      - -13.6
+      - 7.2
+      - -12.5
+      - 9.5
+      - -10.1
+      - 9.9
+      - -8.8
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 5.9
+      - 10.8
+      - 5.8
+      - 7.6
+      - 6.1
+      - 2.4
+      - 7.1
+      - 1.9
+      - 11.2
+      - 2.3
+      - 10.9
+      - 4.5
+      - 9.1
+      - 7.2
+      - 8.9
+      - 9.7
+      - 7.7
+      - 10.4
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 5.9
+      - 10.8
+      - 5.8
+      - 12.8
+      - 6.7
+      - 14.9
+    outer: 0700000010000000i
+    inner: 
+    lines: 0500000006000000080000000e0000000f00000011000000i
+    joined:
+    - role: lines
+      closed: 0
+      pts:
+      - -17.6
+      - -14.8
+      - -16.6
+      - -12.2
+      - -16.6
+      - -12.2
+      - -17.2
+      - -11.8
+      - -18.1
+      - -7
+      - -20
+      - -5.5
+      - -20.7
+      - -3.9
+      - -20.7
+      - -3.9
+      - -20.2
+      - -3.4
+      - -18.6
+      - -3.4
+      - -16.1
+      - -4.4
+      - -15.7
+      - -5.2
+      - -15.7
+      - -5.2
+      - -14.5
+      - -11.4
+      - -15
+      - -11.9
+      - -16.6
+      - -12.2
+    - role: lines
+      closed: 0
+      pts:
+      - 17.6
+      - -14.8
+      - 16.6
+      - -12.2
+      - 16.6
+      - -12.2
+      - 17.2
+      - -11.8
+      - 18.1
+      - -7
+      - 20
+      - -5.5
+      - 20.7
+      - -3.9
+      - 20.7
+      - -3.9
+      - 20.2
+      - -3.4
+      - 18.6
+      - -3.4
+      - 16.1
+      - -4.4
+      - 15.7
+      - -5.2
+      - 15.7
+      - -5.2
+      - 14.5
+      - -11.4
+      - 15
+      - -11.9
+      - 16.6
+      - -12.2
+    sockets:
+    - kind: rim
+      x: -26.8
+      y: -4.3
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 26.8
+      y: -4.3
+      angle: 0
+      auto: 1

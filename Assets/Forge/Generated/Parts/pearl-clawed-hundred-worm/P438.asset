@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P438
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-clawed-hundred-worm.json
+  dataVersion: 1
+  data:
+    id: P438
+    sheet: pearl-clawed-hundred-worm
+    side: left
+    name: Clawed centiwyrm blade 10
+    feature: blade
+    n: 10
+    hidden: 
+    drawing: P434
+    same: 
+    w: 28.2
+    h: 39.5
+    ox: 167.8
+    oy: 254.9
+    tw: 14.4
+    bw: 2.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 12.7
+      - -19.7
+      - 6.7
+      - -18.7
+      - 1.3
+      - -16.2
+      - -1.9
+      - -11.7
+      - -1.2
+      - -9.1
+      - -2.5
+      - -7.3
+      - -5.7
+      - -8.1
+      - -6.5
+      - -10.2
+      - -5.9
+      - -11.8
+      - -9.2
+      - -11.9
+      - -11
+      - -9.7
+      - -11.8
+      - -8.2
+      - -9.5
+      - -6.3
+      - -9.3
+      - -3.5
+      - -13.3
+      - 3.4
+      - -14.1
+      - 12.3
+      - -13.1
+      - 19.8
+      - -10.5
+      - 11.3
+      - -7.5
+      - 6.4
+      - -2.3
+      - 2.4
+      - 2.2
+      - 1.4
+      - 5.9
+      - -2.8
+      - 3.6
+      - -5.9
+      - 4.6
+      - -8.1
+      - 3.8
+      - -11.9
+      - 5
+      - -13.6
+      - 6.6
+      - -13.3
+      - 8.8
+      - -10.6
+      - 10.4
+      - -10
+      - 14.1
+      - -12.4
+      - 13.2
+      - -19.7
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 14.1
+      y: -12.4
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -13.1
+      y: 19.8
+      angle: 130
+      auto: 1

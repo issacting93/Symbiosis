@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P269
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-puffer-plated-angler.json
+  dataVersion: 1
+  data:
+    id: P269
+    sheet: sheet-puffer-plated-angler
+    side: center
+    name: Halo angler halo 01
+    feature: halo
+    n: 1
+    hidden: 
+    drawing: P022
+    same: 
+    w: 131.9
+    h: 131.8
+    ox: 200
+    oy: 93.5
+    tw: 93.4
+    bw: 93.4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - halo
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 65.8
+      - 0
+      - 64.4
+      - 12.8
+      - 60.7
+      - 25.2
+      - 54.6
+      - 36.5
+      - 46.4
+      - 46.6
+      - 36.5
+      - 54.8
+      - 25
+      - 60.8
+      - 12.7
+      - 64.6
+      - -0.2
+      - 65.9
+      - -13
+      - 64.6
+      - -25.4
+      - 60.8
+      - -36.8
+      - 54.8
+      - -46.7
+      - 46.6
+      - -54.9
+      - 36.5
+      - -61.1
+      - 25.2
+      - -64.8
+      - 12.8
+      - -66.1
+      - 0
+      - -64.8
+      - -12.9
+      - -61.1
+      - -25.3
+      - -54.9
+      - -36.6
+      - -46.7
+      - -46.6
+      - -36.8
+      - -54.9
+      - -25.4
+      - -60.9
+      - -13
+      - -64.7
+      - -0.2
+      - -65.9
+      - 12.7
+      - -64.7
+      - 25
+      - -60.9
+      - 36.5
+      - -54.9
+      - 46.4
+      - -46.6
+      - 54.6
+      - -36.6
+      - 60.7
+      - -25.3
+      - 64.4
+      - -12.9
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -65.9
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 65.9
+      angle: 90
+      auto: 1

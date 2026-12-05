@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P135
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-dragon-winged-worm.json
+  dataVersion: 1
+  data:
+    id: P135
+    sheet: sheet-dragon-winged-worm
+    side: left
+    name: Gryphon worm blade 01
+    feature: blade
+    n: 1
+    hidden: 
+    drawing: P044
+    same: 
+    w: 27.1
+    h: 18.1
+    ox: 161.9
+    oy: 146.6
+    tw: 27.1
+    bw: 27.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 13.3
+      - -7.6
+      - 9.4
+      - -8.6
+      - 5.4
+      - -8.6
+      - 2.2
+      - -6.8
+      - 1.9
+      - -5.1
+      - 0.6
+      - -4.4
+      - -1.1
+      - -5.8
+      - -1
+      - -7.2
+      - -0.2
+      - -8
+      - -2.2
+      - -9.1
+      - -3.9
+      - -8.3
+      - -4.8
+      - -7.6
+      - -3.9
+      - -5.8
+      - -4.6
+      - -4
+      - -9
+      - -1
+      - -12
+      - 4.3
+      - -13.5
+      - 9
+      - -9.5
+      - 4.7
+      - -6.3
+      - 2.6
+      - -2
+      - 1.6
+      - 1
+      - 2.3
+      - 4.4
+      - 0.7
+      - 3.9
+      - -1.7
+      - 5.1
+      - -2.8
+      - 5.7
+      - -5.4
+      - 6.9
+      - -6
+      - 7.8
+      - -5.5
+      - 8.4
+      - -3.2
+      - 9.2
+      - -2.4
+      - 12.1
+      - -2.8
+      - 13.6
+      - -7.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -12
+      y: 4.3
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 12.1
+      y: -2.8
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 13.6
+      y: -7.5
+      angle: 0
+      auto: 1

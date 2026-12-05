@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P484
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ophan-halo-monarch.json
+  dataVersion: 1
+  data:
+    id: P484
+    sheet: ophan-halo-monarch
+    side: left
+    name: Ophan monarch fleck 01
+    feature: fleck
+    n: 1
+    hidden: 
+    drawing: P010
+    same: 
+    w: 11.2
+    h: 12
+    ox: 179.6
+    oy: 283
+    tw: 4.6
+    bw: 10.2
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.6
+      - -6
+      - -4.6
+      - -1.7
+      - -5.6
+      - 2.2
+      - -5.6
+      - 6
+      - 4.5
+      - 4.5
+      - 5.6
+      - 2.3
+      - 2.6
+      - -1.1
+      - 3
+      - -6
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 5.6
+      y: 2.3
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -5.6
+      y: 6
+      angle: 162
+      auto: 1

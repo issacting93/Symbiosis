@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P312
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-studded-leech.json
+  dataVersion: 1
+  data:
+    id: P312
+    sheet: sheet-studded-leech
+    side: left
+    name: Studded leech fleck 03
+    feature: fleck
+    n: 3
+    hidden: 
+    drawing: P312
+    same: 
+    w: 8.6
+    h: 10.8
+    ox: 183.7
+    oy: 12.8
+    tw: 8.6
+    bw: 8.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 4.3
+      - 5.4
+      - -4.3
+      - -5.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 4.3
+      - 5.4
+      - -4.3
+      - -5.4
+      - 2.2
+      - 1.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 4.3
+      - 5.4
+      - 0.4
+      - 2.9
+      - -3.4
+      - -4.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -4.3
+      - -5.4
+      - 2.2
+      - 1.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0.4
+      - 2.9
+      - -3.4
+      - -4.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0.4
+      - 2.9
+      - -2.7
+      - -2.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0.4
+      - 2.9
+      - -1.9
+      - 0.3
+      - -2.1
+      - -1.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 4.3
+      - 5.4
+      - 0.4
+      - 2.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0.4
+      - 2.9
+      - -1.8
+      - 1.8
+      - -1.9
+      - 0.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 4.3
+      - 5.4
+      - 1.5
+      - 4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0.4
+      - 2.9
+      - -1
+      - 2.8
+      - -1.8
+      - 1.8
+    outer: 010000000200000006000000080000000a000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 4.3
+      y: 5.4
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -4.3
+      y: -5.4
+      angle: -129
+      auto: 1

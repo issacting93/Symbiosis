@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P572
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/crowned-sickle-lancer.json
+  dataVersion: 1
+  data:
+    id: P572
+    sheet: crowned-sickle-lancer
+    side: left
+    name: Crowned lancer blade 06
+    feature: blade
+    n: 6
+    hidden: 
+    drawing: P009
+    same: 
+    w: 20
+    h: 35.2
+    ox: 177.8
+    oy: 65.5
+    tw: 7.4
+    bw: 11.7
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -4
+      - -11.8
+      - -3.4
+      - -7.4
+      - -4.3
+      - -6.6
+      - -4.9
+      - -6.8
+      - -6.3
+      - -5.5
+      - -6.4
+      - -4
+      - -7.9
+      - -2.1
+      - -8.3
+      - 0.3
+      - -9.2
+      - 1.3
+      - -8.7
+      - 2.9
+      - -7.6
+      - 3.4
+      - -4.1
+      - 2.2
+      - -4.9
+      - 5.7
+      - -8.4
+      - 8
+      - -9.3
+      - 10.5
+      - -7.2
+      - 9.7
+      - -5.7
+      - 10.1
+      - -4.3
+      - 8.7
+      - -4.3
+      - 10.6
+      - -2.9
+      - 12.5
+      - -2.6
+      - 9.1
+      - -2
+      - 8.8
+      - -1.7
+      - 7
+      - 0.6
+      - 4.6
+      - 1.2
+      - 6.9
+      - 3.1
+      - 7.1
+      - 3.5
+      - 6
+      - 4
+      - 5.9
+      - 5.9
+      - 6.9
+      - 7.7
+      - 7
+      - 10
+      - 1
+      - 8.6
+      - -1.4
+      - 2.3
+      - -4.3
+      - 0.9
+      - -5.6
+      - -1.1
+      - -8.1
+      - -1.8
+      - -8.1
+      - -1.8
+      - -9.1
+      - -2.9
+      - -10.4
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 7.5
+      - 12.4
+      - 2.6
+      - 13.7
+      - 4.1
+      - 16.1
+      - 6.5
+      - 17.6
+      - 6.7
+      - 17
+      - 8.4
+      - 16.9
+      - 8.7
+      - 14.7
+      - 7.8
+      - 13.7
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -2.9
+      - -17.6
+      - -3.7
+      - -15.7
+      - -4
+      - -12.8
+      - -2.6
+      - -14.6
+      - -2.6
+      - -17
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -8.7
+      - -16.9
+      - -9.3
+      - -16.3
+      - -10
+      - -14.2
+      - -8.6
+      - -15.5
+      - -8.5
+      - -16.6
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -8.3
+      - -6.2
+      - -9.8
+      - -5.2
+      - -10
+      - -4.6
+      - -9.3
+      - -4.1
+      - -8
+      - -5.4
+      - -8
+      - -6.2
+    outer: 0000000001000000020000000300000004000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 10
+      y: 1
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -9.3
+      y: -16.3
+      angle: -138
+      auto: 1

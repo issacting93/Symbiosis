@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P414
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-chasing-centiwyrm.json
+  dataVersion: 1
+  data:
+    id: P414
+    sheet: pearl-chasing-centiwyrm
+    side: center
+    name: Pearl centiwyrm plate 02
+    feature: plate
+    n: 2
+    hidden: 
+    drawing: P413
+    same: 
+    w: 28.3
+    h: 8
+    ox: 200
+    oy: 352.3
+    tw: 7.5
+    bw: 9.4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 24.5
+      - 2.9
+      - 22.3
+      - 3.8
+      - 19
+      - 4
+      - 15
+      - 2.7
+      - 16
+      - 1.6
+      - 14.8
+      - 0.7
+      - 13.6
+      - 2
+      - 12
+      - 1.1
+      - 1.2
+      - 0.8
+      - -3.6
+      - -2.5
+      - 2.8
+      - -1.2
+      - 16.8
+      - -4
+      - 17.9
+      - -3.7
+      - 18.7
+      - -2.1
+      - 19.2
+      - -0.5
+      - 17.7
+      - 0.1
+      - 18.2
+      - 1.1
+      - 24.2
+      - 1.9
+      - 24.7
+      - 2.9
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -1.2
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 0.8
+      angle: 90
+      auto: 1

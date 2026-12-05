@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P528
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ringed-lance-monarch.json
+  dataVersion: 1
+  data:
+    id: P528
+    sheet: ringed-lance-monarch
+    side: left
+    name: Lance monarch blade 01
+    feature: blade
+    n: 1
+    hidden: 
+    drawing: P528
+    same: 
+    w: 35
+    h: 40.8
+    ox: 182.3
+    oy: 214.6
+    tw: 3.1
+    bw: 25.7
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -4.6
+      - -5.8
+      - 1.1
+      - -7.9
+      - 6.8
+      - -5.6
+      - 7.9
+      - -3.4
+      - 3.2
+      - -5.4
+      - -0.8
+      - -4.4
+      - -4.2
+      - -2.1
+      - -4.1
+      - 2.3
+      - -2.3
+      - 4.2
+      - 2.9
+      - 5.1
+      - 8
+      - 3.5
+      - 9.6
+      - -4.7
+      - 12.5
+      - -2.7
+      - 15.1
+      - -0.1
+      - 13.9
+      - 2.3
+      - 12.6
+      - 4.2
+      - 12.1
+      - 7.2
+      - 11.6
+      - 10.2
+      - 6.7
+      - 16
+      - 0.2
+      - 20.4
+      - -8.6
+      - 19.3
+      - -17.4
+      - 18.3
+      - -17.5
+      - 17.7
+      - -15.9
+      - 17.9
+      - -10.8
+      - 12.6
+      - -10.5
+      - 11.8
+      - -7
+      - 13.3
+      - -3.9
+      - 15.6
+      - -2.1
+      - 13.5
+      - -2.6
+      - 10.8
+      - -9.5
+      - 7.4
+      - -11.2
+      - 1.6
+      - -12
+      - 1.4
+      - -11.3
+      - 0.5
+      - -12.6
+      - -0.9
+      - -14
+      - -0.5
+      - -13.2
+      - -3.8
+      - -8.6
+      - -8.3
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 14.4
+      - -19.3
+      - 16.7
+      - -20.4
+      - 17.5
+      - -16.1
+      - 17.5
+      - -11.7
+      - 15.3
+      - -14.2
+    outer: 0000000001000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 17.5
+      y: -16.1
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -17.4
+      y: 18.3
+      angle: 135
+      auto: 1

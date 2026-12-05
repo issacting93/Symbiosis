@@ -1,0 +1,251 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P554
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/crowned-sickle-lancer.json
+  dataVersion: 1
+  data:
+    id: P554
+    sheet: crowned-sickle-lancer
+    side: left
+    name: Crowned lancer blade 01
+    feature: blade
+    n: 1
+    hidden: 
+    drawing: P554
+    same: 
+    w: 75.9
+    h: 22.8
+    ox: 153.4
+    oy: 210.9
+    tw: 8.9
+    bw: 59.9
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -23.8
+      - -11.3
+      - -25.3
+      - -10.6
+      - -26.6
+      - -9.6
+      - -27.4
+      - -8.2
+      - -27.7
+      - -7.3
+      - -24.8
+      - -5.7
+      - -24
+      - -4.7
+      - -23.7
+      - -3.4
+      - -22.8
+      - -3.2
+      - -22.8
+      - -2.9
+      - -23.7
+      - -2.8
+      - -24.7
+      - -1.5
+      - -26.1
+      - -0.7
+      - -28.4
+      - -0.5
+      - -30.3
+      - -0.9
+      - -34
+      - -3.2
+      - -36.2
+      - -3.7
+      - -37.9
+      - -1.6
+      - -37.3
+      - -1.3
+      - -35.9
+      - 2
+      - -36.1
+      - 2.6
+      - -36.7
+      - 2.7
+      - -37.1
+      - 3.2
+      - -37.4
+      - 4.6
+      - -34
+      - 4.5
+      - -31.5
+      - 3.8
+      - -30.2
+      - 3.8
+      - -26.1
+      - 5.2
+      - -24.3
+      - 7.1
+      - -19.1
+      - 9
+      - -15.3
+      - 4.3
+      - -14.8
+      - 4.5
+      - -14.1
+      - 5.5
+      - -13.4
+      - 5.3
+      - -14
+      - 3.5
+      - -13.9
+      - 3
+      - -13.6
+      - 2.8
+      - -13
+      - 2.9
+      - -11.6
+      - 4.7
+      - -10.5
+      - 4
+      - -10.7
+      - 2.4
+      - -9.8
+      - 1.9
+      - -9.5
+      - 1.9
+      - -8.9
+      - 2.7
+      - -5
+      - 1.8
+      - 0
+      - 2
+      - 11.8
+      - 3.5
+      - 13.2
+      - 4.4
+      - 17.4
+      - 5.3
+      - 22.3
+      - 7.1
+      - 29.6
+      - 11.1
+      - 32.2
+      - 11.4
+      - 35.5
+      - 11.1
+      - 38
+      - 10.5
+      - 37.9
+      - 10.2
+      - 35
+      - 10
+      - 32.1
+      - 9.1
+      - 29.9
+      - 7.8
+      - 28.4
+      - 6.5
+      - 16.8
+      - 0.7
+      - 15.4
+      - 1.3
+      - 14.5
+      - 1.1
+      - 13.7
+      - 0.5
+      - 13.8
+      - 0.2
+      - 14.9
+      - -0.4
+      - 14.7
+      - -0.7
+      - 7.9
+      - -4.8
+      - 5.5
+      - -5.9
+      - 2.6
+      - -6.6
+      - -0.1
+      - -5.4
+      - -2.7
+      - -4.9
+      - -7.9
+      - -5.1
+      - -18.2
+      - -7.7
+      - -19
+      - -8.3
+      - -19.9
+      - -9.7
+      - -20.6
+      - -10.4
+      - -23.7
+      - -11.4
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -33.8
+      - 2.2
+      - -34.1
+      - 2.8
+      - -34.7
+      - 2.6
+      - -35.2
+      - 1.4
+      - -34.9
+      - 0.9
+      - -34.6
+      - 0.9
+      - -33.9
+      - 2
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -24.4
+      - -8.9
+      - -23.8
+      - -7.7
+      - -24.2
+      - -7.3
+      - -24.9
+      - -8.3
+      - -24.7
+      - -8.9
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -37.9
+      y: -1.6
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 37.9
+      y: 10.2
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 38
+      y: 10.5
+      angle: 0
+      auto: 1

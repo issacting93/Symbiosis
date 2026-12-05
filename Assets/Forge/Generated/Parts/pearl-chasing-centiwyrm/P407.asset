@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P407
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-chasing-centiwyrm.json
+  dataVersion: 1
+  data:
+    id: P407
+    sheet: pearl-chasing-centiwyrm
+    side: left
+    name: Pearl centiwyrm fin 02
+    feature: fin
+    n: 2
+    hidden: 
+    drawing: P407
+    same: 
+    w: 16.3
+    h: 11
+    ox: 180.8
+    oy: 193
+    tw: 5.3
+    bw: 5.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -8.2
+      - -5.5
+      - -3.2
+      - -5.1
+      - -2.8
+      - -3.4
+      - -1.2
+      - -1.7
+      - 6.1
+      - -0.1
+      - 8.1
+      - 2.3
+      - 7.6
+      - 5.5
+      - 6.6
+      - 4.9
+      - 6.8
+      - 2.6
+      - 4.2
+      - 4.8
+      - 3.3
+      - 4.5
+      - 2.6
+      - 3.6
+      - 2.9
+      - 1.2
+      - 3.6
+      - 0.6
+      - 3.5
+      - 2.4
+      - 4.5
+      - 2.9
+      - 5.1
+      - 2.2
+      - 4.8
+      - 0.5
+      - -1.6
+      - -0.7
+      - -2.5
+      - -0.2
+      - -4.2
+      - -2.8
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 8.1
+      y: 2.3
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -8.2
+      y: -5.5
+      angle: -154
+      auto: 1

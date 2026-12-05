@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P287
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-sickle-swift.json
+  dataVersion: 1
+  data:
+    id: P287
+    sheet: sheet-sickle-swift
+    side: center
+    name: Sickle swift ring 01
+    feature: ring
+    n: 1
+    hidden: 
+    drawing: P022
+    same: 
+    w: 23.6
+    h: 23.6
+    ox: 200
+    oy: 55.9
+    tw: 16.4
+    bw: 17
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 11.8
+      - 0
+      - 10.9
+      - 4.9
+      - 8.5
+      - 8.3
+      - 5.8
+      - 10.4
+      - 1
+      - 11.8
+      - -4
+      - 11.1
+      - -8.2
+      - 8.4
+      - -11.1
+      - 4.3
+      - -11.8
+      - 0.1
+      - -11.1
+      - -4
+      - -9.1
+      - -7.6
+      - -4.3
+      - -11
+      - -0.2
+      - -11.8
+      - 4
+      - -11.2
+      - 8.2
+      - -8.6
+      - 11
+      - -4.4
+      - 11.7
+      - -1.1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -11.8
+      angle: -90
+      auto: 1

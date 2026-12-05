@@ -1,0 +1,26 @@
+{
+    "name": "Forge.Compose.Editor",
+    "rootNamespace": "Forge.Compose.EditorTools",
+    "references": [
+        "Forge.Core",
+        "Forge.Kit",
+        "Forge.Kit.Bake",
+        "Forge.Render",
+        "Forge.Specimen",
+        "Forge.Compose.Logic",
+        "Forge.Compose",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

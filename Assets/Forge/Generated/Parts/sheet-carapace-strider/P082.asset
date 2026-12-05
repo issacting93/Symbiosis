@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P082
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-carapace-strider.json
+  dataVersion: 1
+  data:
+    id: P082
+    sheet: sheet-carapace-strider
+    side: left
+    name: Carapace strider fleck 01
+    feature: fleck
+    n: 1
+    hidden: 
+    drawing: P082
+    same: 
+    w: 7.8
+    h: 13.1
+    ox: 152.4
+    oy: 89.7
+    tw: 7.8
+    bw: 4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 3.4
+      - -6.6
+      - -3.9
+      - 2.2
+      - -2.9
+      - 3.2
+      - -2
+      - 6.5
+      - 0.9
+      - 2.4
+      - 3.9
+      - -5.5
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.5
+      - 2.6
+      - -1.5
+      - 5.3
+      - -1.6
+      - 6.5
+      - -0.3
+      - 5.7
+      - 0.7
+      - 2.8
+    outer: 0000000001000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 3.9
+      y: -5.5
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -2
+      y: 6.5
+      angle: 116
+      auto: 1

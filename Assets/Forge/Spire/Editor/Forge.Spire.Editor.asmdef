@@ -1,0 +1,23 @@
+{
+    "name": "Forge.Spire.Editor",
+    "rootNamespace": "Forge.Spire.EditorTools",
+    "references": [
+        "Forge.Core",
+        "Forge.Spire.Logic",
+        "Forge.Spire",
+        "Forge.Render",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

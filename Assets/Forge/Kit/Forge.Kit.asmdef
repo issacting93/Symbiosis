@@ -1,0 +1,17 @@
+{
+    "name": "Forge.Kit",
+    "rootNamespace": "Forge.Kit",
+    "references": [
+        "Forge.Core",
+        "Forge.Kit.Bake"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

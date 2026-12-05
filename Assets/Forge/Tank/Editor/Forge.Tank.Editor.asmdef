@@ -1,0 +1,27 @@
+{
+    "name": "Forge.Tank.Editor",
+    "rootNamespace": "Forge.Tank.EditorTools",
+    "references": [
+        "Forge.Core",
+        "Forge.Sim",
+        "Forge.Kit",
+        "Forge.Kit.Bake",
+        "Forge.Render",
+        "Forge.Specimen",
+        "Forge.Specimen.Editor",
+        "Forge.Tank",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

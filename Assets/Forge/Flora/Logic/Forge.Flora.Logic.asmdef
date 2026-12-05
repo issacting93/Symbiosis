@@ -1,0 +1,16 @@
+{
+    "name": "Forge.Flora.Logic",
+    "rootNamespace": "Forge.Flora",
+    "references": [
+        "Forge.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

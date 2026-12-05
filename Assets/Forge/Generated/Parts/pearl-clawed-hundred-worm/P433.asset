@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P433
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-clawed-hundred-worm.json
+  dataVersion: 1
+  data:
+    id: P433
+    sheet: pearl-clawed-hundred-worm
+    side: left
+    name: Clawed centiwyrm blade 05
+    feature: blade
+    n: 5
+    hidden: 
+    drawing: P433
+    same: 
+    w: 78.9
+    h: 24.3
+    ox: 153.2
+    oy: 145.4
+    tw: 63.2
+    bw: 26.4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 38.3
+      - 9.5
+      - 31.5
+      - 12
+      - 24.3
+      - 11.1
+      - 19.2
+      - 12.2
+      - 11.2
+      - 7.4
+      - 14.6
+      - 4.4
+      - 11.7
+      - 1.6
+      - 7.8
+      - 5.2
+      - 4.5
+      - 4.9
+      - 3.7
+      - 2.2
+      - -5.1
+      - 0.1
+      - -24.5
+      - 0
+      - -32.8
+      - -2.3
+      - -38.9
+      - -9.1
+      - -39.4
+      - -10.8
+      - -27.3
+      - -6.2
+      - -15.4
+      - -7.2
+      - -3.4
+      - -9.8
+      - -0.3
+      - -9.5
+      - 4.4
+      - -11.1
+      - 8
+      - -10.6
+      - 12.6
+      - -11.8
+      - 19.9
+      - -12.1
+      - 22.8
+      - -11.1
+      - 24.6
+      - -6.4
+      - 24.9
+      - -1.5
+      - 23.4
+      - 0.4
+      - 20.2
+      - 0.1
+      - 21.4
+      - 3.4
+      - 25
+      - 4.9
+      - 29.7
+      - 5
+      - 37.7
+      - 6.6
+      - 39.5
+      - 9.1
+      - 38.8
+      - 9.3
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -38.9
+      y: -9.1
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 37.7
+      y: 6.6
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 39.5
+      y: 9.1
+      angle: 0
+      auto: 1

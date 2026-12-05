@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P618
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ringed-lance-swift.json
+  dataVersion: 1
+  data:
+    id: P618
+    sheet: ringed-lance-swift
+    side: center
+    name: Ringed lance swift plate 02
+    feature: plate
+    n: 2
+    hidden: 
+    drawing: P111
+    same: 
+    w: 7.6
+    h: 17
+    ox: 200
+    oy: 287.1
+    tw: 0.3
+    bw: 6.4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0
+      - -8.5
+      - -0.1
+      - -5.2
+      - -3.3
+      - 0.6
+      - -3.9
+      - 3.1
+      - -2.7
+      - 6.9
+      - -0.6
+      - 8.5
+      - 2
+      - 8.1
+      - 3.4
+      - 5.9
+      - 3.7
+      - 2
+      - 0.4
+      - -4.4
+      - 0.1
+      - -7.8
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -8.5
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 8.5
+      angle: 90
+      auto: 1

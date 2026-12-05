@@ -1,0 +1,30 @@
+{
+    "name": "Forge.Combat",
+    "rootNamespace": "Forge.Combat",
+    "references": [
+        "Forge.Core",
+        "Forge.Sim",
+        "Forge.Kit",
+        "Forge.Render",
+        "Forge.Tank",
+        "Forge.Flora.Logic",
+        "Forge.Flora",
+        "Forge.Combat.Logic",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "FORGE_INPUT_SYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}

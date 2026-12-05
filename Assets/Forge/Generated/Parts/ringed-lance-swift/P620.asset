@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P620
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ringed-lance-swift.json
+  dataVersion: 1
+  data:
+    id: P620
+    sheet: ringed-lance-swift
+    side: center
+    name: Ringed lance swift lantern 01
+    feature: lantern
+    n: 1
+    hidden: 
+    drawing: P571
+    same: 
+    w: 78.2
+    h: 46.9
+    ox: 200
+    oy: 113
+    tw: 78.2
+    bw: 40.1
+    swap: 
+    from: new-shapes.svg#N09
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 31.17
+      - -21.61
+      - 37.73
+      - -23.44
+      - 39.1
+      - -23.21
+      - 31.96
+      - -16.6
+      - 28.65
+      - -8.21
+      - 26.3
+      - 0.76
+      - 25.06
+      - 2.73
+      - 24.6
+      - 6.53
+      - 23.06
+      - 8.7
+      - 22.3
+      - 12.3
+      - 20.03
+      - 17.36
+      - 18.42
+      - 18.97
+      - 14.58
+      - 18.62
+      - 11.22
+      - 17.08
+      - 10.44
+      - 15.48
+      - 11.7
+      - 13.41
+      - 9.1
+      - 13.12
+      - 6.81
+      - 15.01
+      - 5.21
+      - 18.24
+      - 1.39
+      - 23.08
+      - 0.81
+      - 23.17
+      - 0.86
+      - 23.44
+      - -0.02
+      - 23.3
+      - -0.86
+      - 23.43
+      - -0.82
+      - 23.17
+      - -1.39
+      - 23.09
+      - -5.21
+      - 18.24
+      - -6.81
+      - 15.02
+      - -9.1
+      - 13.13
+      - -11.7
+      - 13.42
+      - -10.44
+      - 15.49
+      - -11.22
+      - 17.09
+      - -14.58
+      - 18.62
+      - -18.42
+      - 18.98
+      - -20.03
+      - 17.36
+      - -22.3
+      - 12.3
+      - -23.06
+      - 8.71
+      - -24.6
+      - 6.54
+      - -25.06
+      - 2.73
+      - -26.3
+      - 0.77
+      - -28.65
+      - -8.21
+      - -31.96
+      - -16.6
+      - -39.1
+      - -23.21
+      - -37.73
+      - -23.43
+      - -31.17
+      - -21.61
+      - -26.75
+      - -16.76
+      - -20.22
+      - -3.71
+      - -15.87
+      - 1.51
+      - -13.76
+      - 1.19
+      - -12.42
+      - 3.3
+      - -13.5
+      - 7.14
+      - -10.67
+      - 8.22
+      - -9.76
+      - 4.84
+      - -3.9
+      - 8.72
+      - -2.85
+      - 12.47
+      - 0
+      - 16.87
+      - 2.85
+      - 12.47
+      - 3.9
+      - 8.72
+      - 9.76
+      - 4.84
+      - 10.67
+      - 8.21
+      - 13.5
+      - 7.13
+      - 12.42
+      - 3.29
+      - 13.76
+      - 1.18
+      - 15.87
+      - 1.51
+      - 20.22
+      - -3.72
+      - 26.75
+      - -16.77
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -32
+      y: -16.6
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 32
+      y: -16.6
+      angle: 0
+      auto: 1

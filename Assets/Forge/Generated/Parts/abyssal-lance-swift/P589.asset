@@ -1,0 +1,250 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P589
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/abyssal-lance-swift.json
+  dataVersion: 1
+  data:
+    id: P589
+    sheet: abyssal-lance-swift
+    side: center
+    name: Abyssal lance swift segment 03
+    feature: segment
+    n: 3
+    hidden: 
+    drawing: P147
+    same: 
+    w: 33.2
+    h: 55.9
+    ox: 200
+    oy: 257.2
+    tw: 5.6
+    bw: 11
+    swap: 
+    from: new-shapes.svg#N05
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -1.79
+      - -27.81
+      - -1.4
+      - -27.95
+      - 0
+      - -27.52
+      - 1.4
+      - -27.95
+      - 1.79
+      - -27.81
+      - 1.78
+      - -27.79
+      - 1.59
+      - -23.77
+      - 2.8
+      - -19.69
+      - 2.64
+      - -20.01
+      - 0.99
+      - -20.01
+      - -0.99
+      - -20.01
+      - -2.64
+      - -20.01
+      - -2.8
+      - -19.69
+      - -1.59
+      - -23.77
+      - -1.78
+      - -27.79
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 3.38
+      - -17.17
+      - 3.15
+      - -18.51
+      - 3.41
+      - -17.64
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -3.41
+      - -17.64
+      - -3.15
+      - -18.51
+      - -3.38
+      - -17.17
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -6.47
+      - -10.56
+      - -3.67
+      - -15.49
+      - -3.7
+      - -15.32
+      - -1.78
+      - -10.91
+      - -1.59
+      - -6.89
+      - -3.41
+      - -0.77
+      - -3.31
+      - 0.77
+      - -3.96
+      - 1.91
+      - -5.13
+      - 0.35
+      - -6.47
+      - -3.48
+      - -7.05
+      - -8.26
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 3.7
+      - -15.32
+      - 3.67
+      - -15.49
+      - 6.47
+      - -10.56
+      - 7.05
+      - -8.26
+      - 6.47
+      - -3.48
+      - 5.13
+      - 0.35
+      - 3.96
+      - 1.91
+      - 3.31
+      - 0.77
+      - 3.41
+      - -0.77
+      - 1.59
+      - -6.89
+      - 1.78
+      - -10.91
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -13.63
+      - -0.17
+      - -13.36
+      - -0.22
+      - -11.93
+      - 0.54
+      - -6.52
+      - 6.52
+      - -7.05
+      - 8.61
+      - -6.47
+      - 13.4
+      - -5.13
+      - 17.23
+      - -2.26
+      - 21.06
+      - 0
+      - 22.07
+      - 2.26
+      - 21.06
+      - 5.13
+      - 17.23
+      - 6.47
+      - 13.4
+      - 7.05
+      - 8.61
+      - 6.52
+      - 6.52
+      - 11.93
+      - 0.54
+      - 13.36
+      - -0.22
+      - 13.63
+      - -0.17
+      - 15.85
+      - 8.71
+      - 15.28
+      - 10.82
+      - 16.43
+      - 11.68
+      - 16.62
+      - 13.3
+      - 15.47
+      - 17.04
+      - 13.36
+      - 16.65
+      - 11.93
+      - 17.42
+      - 5.51
+      - 24.5
+      - 1.02
+      - 27.95
+      - 0.92
+      - 26.71
+      - 0.78
+      - 26.79
+      - 0.8
+      - 27.18
+      - 0
+      - 27.06
+      - -0.8
+      - 27.18
+      - -0.78
+      - 26.79
+      - -0.92
+      - 26.71
+      - -1.02
+      - 27.95
+      - -5.51
+      - 24.5
+      - -11.93
+      - 17.42
+      - -13.36
+      - 16.65
+      - -15.47
+      - 17.04
+      - -16.62
+      - 13.3
+      - -16.43
+      - 11.68
+      - -15.28
+      - 10.82
+      - -15.85
+      - 8.71
+    outer: 000000000100000002000000030000000400000005000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -27.9
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 27.9
+      angle: 90
+      auto: 1

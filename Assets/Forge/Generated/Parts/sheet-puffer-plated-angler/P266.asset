@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P266
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-puffer-plated-angler.json
+  dataVersion: 1
+  data:
+    id: P266
+    sheet: sheet-puffer-plated-angler
+    side: center
+    name: Halo angler lantern 01
+    feature: lantern
+    n: 1
+    hidden: 
+    drawing: P022
+    same: 
+    w: 31.8
+    h: 31.8
+    ox: 200
+    oy: 200.7
+    tw: 22.6
+    bw: 22.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 15.9
+      - 0
+      - 14.7
+      - 6.1
+      - 11.3
+      - 11.3
+      - 6.1
+      - 14.7
+      - 0
+      - 15.9
+      - -6.1
+      - 14.7
+      - -11.3
+      - 11.3
+      - -14.7
+      - 6.1
+      - -15.9
+      - 0
+      - -14.7
+      - -6.1
+      - -11.3
+      - -11.2
+      - -6.1
+      - -14.7
+      - 0
+      - -15.9
+      - 6.1
+      - -14.7
+      - 11.3
+      - -11.2
+      - 14.7
+      - -6.1
+      - 15.6
+      - -3.1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -15.9
+      angle: -90
+      auto: 1

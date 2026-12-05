@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P162
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-eye-wing.json
+  dataVersion: 1
+  data:
+    id: P162
+    sheet: sheet-eye-wing
+    side: left
+    name: Eye-wing claw 01
+    feature: claw
+    n: 1
+    hidden: 
+    drawing: P162
+    same: 
+    w: 18.9
+    h: 20.9
+    ox: 137.2
+    oy: 141.2
+    tw: 13.7
+    bw: 10.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    strokes:
+    - closed: 1
+      stroke: '#000000'
+      fill: '#61e56a'
+      pts:
+      - -6.8
+      - -10.4
+      - -3.9
+      - -7.2
+      - -0.4
+      - -4.7
+      - 2.7
+      - -3.5
+      - 6.3
+      - -3.1
+      - 6.4
+      - 1.4
+      - 9.5
+      - 2.8
+      - 9.2
+      - 4.9
+      - 7.3
+      - 4.8
+      - 5.3
+      - 6.3
+      - 5.3
+      - 9.1
+      - 1.9
+      - 10.5
+      - -0.1
+      - 10.1
+      - 0.8
+      - 7
+      - -0.2
+      - 5.2
+      - -8.1
+      - 5
+      - -9.4
+      - -1.3
+      - -6.3
+      - -0.6
+      - -6.2
+      - -3.1
+      - -7.4
+      - -4.7
+      - -6.8
+      - -9.9
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 9.5
+      y: 2.8
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -6.8
+      y: -10.4
+      angle: -141
+      auto: 1

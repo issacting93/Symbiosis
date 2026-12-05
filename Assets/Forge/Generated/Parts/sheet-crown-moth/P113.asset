@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P113
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-crown-moth.json
+  dataVersion: 1
+  data:
+    id: P113
+    sheet: sheet-crown-moth
+    side: center
+    name: Crown moth plate 03
+    feature: plate
+    n: 3
+    hidden: 
+    drawing: P111
+    same: 
+    w: 8.2
+    h: 18.3
+    ox: 200
+    oy: 204.7
+    tw: 0.2
+    bw: 5.8
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0
+      - -9.2
+      - -0.1
+      - -5.6
+      - -3.5
+      - 0.6
+      - -4.2
+      - 3.3
+      - -2.9
+      - 7.4
+      - -0.6
+      - 9.1
+      - 2.1
+      - 8.7
+      - 3.7
+      - 6.3
+      - 4
+      - 2.1
+      - 0.4
+      - -4.8
+      - 0.1
+      - -8.4
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -9.2
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 9.1
+      angle: 90
+      auto: 1

@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P662
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-drape-vampire-ii.json
+  dataVersion: 1
+  data:
+    id: P662
+    sheet: sheet-drape-vampire-ii
+    side: left
+    name: Horned vampire blade 03
+    feature: blade
+    n: 3
+    hidden: 
+    drawing: P495
+    same: 
+    w: 25.1
+    h: 24.2
+    ox: 181.2
+    oy: 142
+    tw: 0.2
+    bw: 6
+    swap: 
+    from: drape-vampire-parts.svg#lower-jaw
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -12.2
+      - 12
+      - -12.5
+      - 12.1
+      - -12.4
+      - 10.8
+      - -9.7
+      - 8.5
+      - -8
+      - 7.5
+      - -7
+      - 6.1
+      - -7.3
+      - 4.7
+      - -8.4
+      - 5.5
+      - -9.3
+      - 5.1
+      - -10.3
+      - 3.2
+      - -10.7
+      - 1.1
+      - -9.8
+      - 0.1
+      - -7
+      - -1.4
+      - -5
+      - -1.9
+      - -3.9
+      - -2.8
+      - -1.7
+      - -3.3
+      - -0.6
+      - -4
+      - 4.3
+      - -5.6
+      - 9
+      - -7.8
+      - 12.4
+      - -12.1
+      - 12.6
+      - -11.3
+      - 11.8
+      - -7.5
+      - 9.2
+      - -4.9
+      - 2.1
+      - -0.7
+      - -0.7
+      - 1.9
+      - -0.5
+      - 3.1
+      - -1.6
+      - 3.9
+      - -3.8
+      - 3.4
+      - -4.3
+      - 5.1
+      - -2.4
+      - 5.5
+      - -4.3
+      - 8.9
+      - -6.5
+      - 9.6
+      - -8.9
+      - 11.5
+      - -12
+      - 12
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 12.6
+      y: -11.3
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -12.5
+      y: 12.1
+      angle: 137
+      auto: 1

@@ -1,0 +1,17 @@
+{
+    "name": "Forge.Spire.Logic",
+    "rootNamespace": "Forge.Spire",
+    "references": [
+        "Forge.Core",
+        "Forge.Kit.Bake"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

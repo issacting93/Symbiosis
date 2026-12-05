@@ -1,0 +1,207 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P153
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-drape-vampire.json
+  dataVersion: 1
+  data:
+    id: P153
+    sheet: sheet-drape-vampire
+    side: left
+    name: Drape vampire wing 02
+    feature: wing
+    n: 2
+    hidden: 
+    drawing: P153
+    same: 
+    w: 137.3
+    h: 58.2
+    ox: 96.2
+    oy: 176.5
+    tw: 137.3
+    bw: 24.7
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - buttress
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 67.4
+      - -0.6
+      - 64.2
+      - 3
+      - 57.1
+      - 7.8
+      - 54
+      - 9.4
+      - 44.5
+      - 11.7
+      - 35.8
+      - 16
+      - 32.9
+      - 14.6
+      - 25.8
+      - 15.4
+      - 22.3
+      - 14.1
+      - 19.2
+      - 11.7
+      - 18.4
+      - 8.6
+      - 16
+      - 5.9
+      - 13.6
+      - 5.1
+      - 8.9
+      - 5.9
+      - 6.5
+      - 8.6
+      - 5.3
+      - 12.2
+      - 5.3
+      - 14.6
+      - 7.3
+      - 19.3
+      - 8.9
+      - 20.9
+      - 12.4
+      - 21.7
+      - 6.8
+      - 28
+      - 3.7
+      - 29.1
+      - -2.5
+      - 28.3
+      - -6.9
+      - 26.8
+      - -6.9
+      - 17.3
+      - -11.7
+      - 11.7
+      - -20.8
+      - 8.1
+      - -25.6
+      - 7
+      - -33.8
+      - 6.7
+      - -45.4
+      - -2.5
+      - -56.9
+      - -12.8
+      - -66.7
+      - -25.4
+      - -68.6
+      - -28.6
+      - -68
+      - -29.1
+      - -60.7
+      - -24.6
+      - -46.5
+      - -17.2
+      - -39.8
+      - -14.7
+      - -31.6
+      - -13.1
+      - -21.6
+      - -13.1
+      - -10.9
+      - -14.7
+      - -5.5
+      - -17.5
+      - -1.4
+      - -20.2
+      - 0.2
+      - -22.3
+      - 1.3
+      - -22.6
+      - 8.4
+      - -22.6
+      - 12.4
+      - -21.8
+      - 14.9
+      - -22.3
+      - 18.4
+      - -21.5
+      - 19.2
+      - -20.2
+      - 19.2
+      - -19.1
+      - 18.4
+      - -18.3
+      - 18.4
+      - -14.7
+      - 19.5
+      - -11.2
+      - 21.1
+      - -9.3
+      - 24.7
+      - -8.5
+      - 27.9
+      - -6.9
+      - 29.8
+      - -3.6
+      - 30.2
+      - -0.1
+      - 31.8
+      - 1.5
+      - 35.3
+      - 3
+      - 37.7
+      - 3
+      - 41
+      - 1.5
+      - 41.6
+      - -3.3
+      - 40.2
+      - -9.3
+      - 41
+      - -12.8
+      - 42.9
+      - -15.9
+      - 45.6
+      - -18
+      - 49.2
+      - -17.2
+      - 52.7
+      - -18.3
+      - 55.1
+      - -18.3
+      - 57.1
+      - -17.2
+      - 61.4
+      - -9.6
+      - 68.7
+      - -1.4
+      - 67.9
+      - -0.6
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 68.7
+      y: -1.4
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -68.6
+      y: -28.6
+      angle: -169
+      auto: 1

@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P573
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/crowned-sickle-lancer.json
+  dataVersion: 1
+  data:
+    id: P573
+    sheet: crowned-sickle-lancer
+    side: left
+    name: Crowned lancer fin 01
+    feature: fin
+    n: 1
+    hidden: 
+    drawing: P008
+    same: 
+    w: 16.9
+    h: 11.3
+    ox: 185.1
+    oy: 39.6
+    tw: 9.6
+    bw: 14.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 5
+      - -5.6
+      - 2.1
+      - -5.4
+      - 0.2
+      - -4.7
+      - -5.9
+      - -1
+      - -8.4
+      - 1.5
+      - -8.1
+      - 3.3
+      - -7
+      - 5.7
+      - -1
+      - 1.3
+      - 1.1
+      - 1.7
+      - 1
+      - 4.1
+      - 1.5
+      - 4.7
+      - 4.9
+      - 5.2
+      - 6.9
+      - 3.9
+      - 7.9
+      - 2.7
+      - 7.9
+      - -0.6
+      - 7.2
+      - -4.1
+      - 8.5
+      - -5.4
+      - 5.4
+      - -5.6
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 8.5
+      y: -5.4
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -7
+      y: 5.7
+      angle: 144
+      auto: 1

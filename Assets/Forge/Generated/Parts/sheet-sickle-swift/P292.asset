@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P292
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-sickle-swift.json
+  dataVersion: 1
+  data:
+    id: P292
+    sheet: sheet-sickle-swift
+    side: center
+    name: Sickle swift lantern 02
+    feature: lantern
+    n: 2
+    hidden: 
+    drawing: P110
+    same: 
+    w: 41.6
+    h: 101
+    ox: 200
+    oy: 155.3
+    tw: 17.4
+    bw: 9
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -0.1
+      - -50.5
+      - 1.2
+      - -49.6
+      - 2.9
+      - -44.2
+      - 8.7
+      - -38.5
+      - 20.8
+      - -20.2
+      - 14.6
+      - -5.5
+      - 12.8
+      - 13.7
+      - 10.5
+      - 17.9
+      - 14.6
+      - 25.8
+      - 1.2
+      - 50.5
+      - -1.9
+      - 49.8
+      - -4.5
+      - 43.1
+      - -14.5
+      - 26.4
+      - -14.3
+      - 25
+      - -10.5
+      - 17.8
+      - -12.7
+      - 14.4
+      - -14.6
+      - -5.5
+      - -20.8
+      - -19.5
+      - -8.2
+      - -39.2
+      - -2.8
+      - -44.3
+      - -0.6
+      - -50.3
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -50.5
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 50.5
+      angle: 90
+      auto: 1

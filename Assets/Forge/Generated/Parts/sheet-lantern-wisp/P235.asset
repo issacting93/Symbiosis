@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P235
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-lantern-wisp.json
+  dataVersion: 1
+  data:
+    id: P235
+    sheet: sheet-lantern-wisp
+    side: center
+    name: Lantern wisp plate 01
+    feature: plate
+    n: 1
+    hidden: 
+    drawing: P235
+    same: 
+    w: 15.6
+    h: 18.3
+    ox: 200
+    oy: 164.1
+    tw: 7.4
+    bw: 6.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 2.4
+      - 9.1
+      - -1.1
+      - 9
+      - -3.3
+      - 7.8
+      - -5.8
+      - 5.7
+      - -7.1
+      - 3.6
+      - -7.7
+      - 2.1
+      - -7.6
+      - -1.3
+      - -5.8
+      - -5.9
+      - -3.3
+      - -8.2
+      - -1.1
+      - -9.2
+      - 0.6
+      - -9.2
+      - 3.7
+      - -7.9
+      - 6
+      - -5.4
+      - 7.9
+      - -1.7
+      - 7.9
+      - 1.5
+      - 5.6
+      - 6
+      - 3.1
+      - 8.4
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -9.2
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 9
+      angle: 90
+      auto: 1

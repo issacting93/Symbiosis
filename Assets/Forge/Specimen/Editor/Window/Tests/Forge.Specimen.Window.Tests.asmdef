@@ -1,0 +1,27 @@
+{
+    "name": "Forge.Specimen.Window.Tests",
+    "rootNamespace": "Forge.Specimen.Tests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Forge.Core",
+        "Forge.Kit",
+        "Forge.Kit.Bake",
+        "Forge.Specimen"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P245
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-pincer-crawler.json
+  dataVersion: 1
+  data:
+    id: P245
+    sheet: sheet-pincer-crawler
+    side: left
+    name: Pincer crawler rib 01
+    feature: rib
+    n: 1
+    hidden: 
+    drawing: P245
+    same: 
+    w: 20.6
+    h: 58.4
+    ox: 186.8
+    oy: 40.6
+    tw: 20.6
+    bw: 15.8
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - rib
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.1
+      - 27.9
+      - 6
+      - 29.2
+      - 1.3
+      - 25.6
+      - -5.4
+      - 18.2
+      - -6.9
+      - 17.4
+      - -9.1
+      - 17.8
+      - -10.3
+      - 13.9
+      - -10.1
+      - 12.2
+      - -8.9
+      - 11.3
+      - -9.5
+      - 9.1
+      - -4.4
+      - -11.3
+      - -4.5
+      - -13.3
+      - -1.7
+      - -14.8
+      - -2.5
+      - -18.1
+      - 0.4
+      - -26.8
+      - 0.8
+      - -27.5
+      - 5.6
+      - -29.2
+      - 7.9
+      - -28.5
+      - 10.3
+      - -26.2
+      - 10.3
+      - -25.5
+      - 8.1
+      - -20.9
+      - 4.3
+      - -20.9
+      - 3.9
+      - -20.1
+      - 3.2
+      - -16
+      - 5.2
+      - -11.4
+      - 5.4
+      - -7.2
+      - 3.5
+      - -0.8
+      - 3.6
+      - 0.8
+      - 0.3
+      - 6.6
+      - -0.3
+      - 9
+      - 0.3
+      - 14
+      - 1.7
+      - 18
+      - 4.7
+      - 22
+      - 7.6
+      - 23.3
+      - 7.9
+      - 28.4
+      - 6.6
+      - 28.2
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 10.3
+      y: -26.2
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: 6
+      y: 29.2
+      angle: 94
+      auto: 1

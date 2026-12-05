@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P248
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-pincer-crawler.json
+  dataVersion: 1
+  data:
+    id: P248
+    sheet: sheet-pincer-crawler
+    side: center
+    name: Pincer crawler fleck 02
+    feature: fleck
+    n: 2
+    hidden: 
+    drawing: P022
+    same: 
+    w: 12.9
+    h: 12.9
+    ox: 200
+    oy: 155.8
+    tw: 9
+    bw: 9.2
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.4
+      - 0
+      - 5.9
+      - 2.5
+      - 4.6
+      - 4.5
+      - 2.5
+      - 5.9
+      - 0.1
+      - 6.4
+      - -2.4
+      - 6
+      - -4.5
+      - 4.7
+      - -5.9
+      - 2.5
+      - -6.5
+      - 0.1
+      - -5.9
+      - -2.3
+      - -4.6
+      - -4.4
+      - -2.6
+      - -5.9
+      - -0.2
+      - -6.5
+      - 2.3
+      - -6
+      - 4.5
+      - -4.7
+      - 6.3
+      - -1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -6.5
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 6.4
+      angle: 90
+      auto: 1

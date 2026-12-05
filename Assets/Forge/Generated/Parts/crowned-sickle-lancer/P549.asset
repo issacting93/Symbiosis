@@ -1,0 +1,187 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P549
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/crowned-sickle-lancer.json
+  dataVersion: 1
+  data:
+    id: P549
+    sheet: crowned-sickle-lancer
+    side: left
+    name: Crowned lancer wing 01
+    feature: wing
+    n: 1
+    hidden: 
+    drawing: P549
+    same: 
+    w: 163.1
+    h: 58.1
+    ox: 115
+    oy: 115.2
+    tw: 53.1
+    bw: 124.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - buttress
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 79.7
+      - -24.9
+      - 65.9
+      - -29
+      - 61.2
+      - -26.9
+      - 55.3
+      - -25.7
+      - 43.7
+      - -27.8
+      - 39.4
+      - -27.2
+      - 33.9
+      - -24.7
+      - 24.6
+      - -17.2
+      - 24.5
+      - -16.4
+      - 26.7
+      - -17
+      - 29
+      - -16.2
+      - 30.4
+      - -13.1
+      - 30.6
+      - -10.5
+      - 29.9
+      - -7.1
+      - 27.6
+      - -4.7
+      - 25.9
+      - -4.2
+      - 23.5
+      - -4.8
+      - 22.2
+      - -6
+      - 21.8
+      - -8.5
+      - 20.8
+      - -9.8
+      - 16.9
+      - -11.6
+      - 13.5
+      - -11.7
+      - 10.4
+      - -10.6
+      - 6.8
+      - -4
+      - -4.5
+      - 0
+      - -14.5
+      - 1.7
+      - -44.3
+      - 3.6
+      - -55.3
+      - 5.6
+      - -65.5
+      - 9.6
+      - -73.1
+      - 15.2
+      - -77.4
+      - 20.4
+      - -81.6
+      - 26.9
+      - -81.6
+      - 28.6
+      - -81
+      - 29.1
+      - -72.1
+      - 22.9
+      - -66.6
+      - 20.4
+      - -61
+      - 18.5
+      - -50
+      - 16.9
+      - -34.8
+      - 17.4
+      - -7.6
+      - 21.4
+      - -3.9
+      - 19.7
+      - 11.9
+      - 23.4
+      - 13.5
+      - 22.9
+      - 14.9
+      - 21
+      - 21.2
+      - 23.1
+      - 30.6
+      - 22.8
+      - 34.8
+      - 23.5
+      - 37.3
+      - 23
+      - 45
+      - 19.4
+      - 49.7
+      - 8.4
+      - 50.7
+      - 4.3
+      - 50.8
+      - 0.1
+      - 48.7
+      - -3.5
+      - 46.2
+      - -4.3
+      - 41.5
+      - -2.7
+      - 41
+      - -5.1
+      - 42.7
+      - -8.1
+      - 46.5
+      - -11.5
+      - 51.2
+      - -13.5
+      - 57.2
+      - -13.6
+      - 76.2
+      - -18
+      - 79.6
+      - -20.5
+      - 81.5
+      - -23.4
+      - 80.7
+      - -24.7
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 81.5
+      y: -23.4
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -81.6
+      y: 28.6
+      angle: 162
+      auto: 1

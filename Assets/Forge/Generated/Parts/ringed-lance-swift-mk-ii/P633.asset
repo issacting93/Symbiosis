@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P633
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ringed-lance-swift-mk-ii.json
+  dataVersion: 1
+  data:
+    id: P633
+    sheet: ringed-lance-swift-mk-ii
+    side: left
+    name: Twin-ring lance swift blade 03
+    feature: blade
+    n: 3
+    hidden: 
+    drawing: P003
+    same: 
+    w: 22.3
+    h: 26.5
+    ox: 171.9
+    oy: 243.6
+    tw: 19.4
+    bw: 11.3
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 8.1
+      - -10.3
+      - 5.8
+      - -10.3
+      - 3.1
+      - -11.7
+      - 2.7
+      - -12.4
+      - 0.3
+      - -13.3
+      - -2.6
+      - -13.3
+      - -7.3
+      - -11.3
+      - -10.9
+      - -7.6
+      - -9.7
+      - -0.8
+      - -9.9
+      - -0.2
+      - -11.1
+      - -0.2
+      - -10.7
+      - 4
+      - -8.8
+      - 4.5
+      - -7.7
+      - 6.3
+      - -3.8
+      - 10
+      - -2.5
+      - 9.1
+      - -0.8
+      - 9
+      - -0.8
+      - 9.9
+      - 0.8
+      - 9
+      - 1.2
+      - 9.6
+      - 0.9
+      - 10.3
+      - 4.3
+      - 13.2
+      - 6.7
+      - 9.6
+      - 5.1
+      - 6.9
+      - 10.5
+      - -0.3
+      - 9.6
+      - -3.4
+      - 9.8
+      - -4.3
+      - 11.2
+      - -5.6
+      - 10.9
+      - -9
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -0.8
+      - -9.6
+      - 2.5
+      - -5.7
+      - 3.1
+      - -3.6
+      - 2.6
+      - 0
+      - -1.6
+      - 3.5
+      - -3.8
+      - 3.9
+      - -8.4
+      - -5
+      - -5.4
+      - -8.2
+      - -1.4
+      - -10.3
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 8.6
+      - -9.1
+      - 10
+      - -7.3
+      - 9.3
+      - -5.5
+      - 6.5
+      - -8.2
+      - 7.2
+      - -8.9
+      - 8.4
+      - -9.2
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 11.2
+      y: -5.6
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -10.7
+      y: 4
+      angle: 156
+      auto: 1

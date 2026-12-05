@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P271
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-puffer-plated-angler.json
+  dataVersion: 1
+  data:
+    id: P271
+    sheet: sheet-puffer-plated-angler
+    side: left
+    name: Halo angler fleck 01
+    feature: fleck
+    n: 1
+    hidden: 
+    drawing: P271
+    same: 
+    w: 11.1
+    h: 7.2
+    ox: 183.4
+    oy: 140.2
+    tw: 11.1
+    bw: 11.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 5.5
+      - -3.2
+      - 2.2
+      - -3.6
+      - 0.3
+      - -1.9
+      - -0.4
+      - -2.5
+      - 0
+      - -3.4
+      - -1.5
+      - -3.5
+      - -1.8
+      - -1.7
+      - -3.6
+      - -0.5
+      - -5.5
+      - 3.6
+      - -2.6
+      - 1
+      - 1.9
+      - 0.2
+      - 1.7
+      - -0.8
+      - 2.9
+      - -2.6
+      - 3.8
+      - -1.1
+      - 5
+      - -1.2
+      - 5.6
+      - -3.2
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 5.6
+      y: -3.2
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -5.5
+      y: 3.6
+      angle: 149
+      auto: 1

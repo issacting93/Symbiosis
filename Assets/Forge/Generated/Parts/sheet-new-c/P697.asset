@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P697
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-new-c.json
+  dataVersion: 1
+  data:
+    id: P697
+    sheet: sheet-new-c
+    side: left
+    name: Ring-heart drake blade 01
+    feature: blade
+    n: 1
+    hidden: 
+    drawing: P120
+    same: 
+    w: 23.8
+    h: 16
+    ox: 171.2
+    oy: 127.8
+    tw: 16.9
+    bw: 4.7
+    swap: 
+    from: new-creature-2026-11-19-c-parts.svg#shoulder-hook
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.7
+      - 4.4
+      - 6.5
+      - 8
+      - 1.8
+      - 7.2
+      - -1.6
+      - 3.9
+      - -2
+      - 0.6
+      - -1.8
+      - 0.1
+      - -2
+      - -0.1
+      - -7.7
+      - 0.2
+      - -10.2
+      - 2.3
+      - -11.9
+      - 0.9
+      - -8.8
+      - -5.1
+      - -7.8
+      - -5.3
+      - -5.5
+      - -7.6
+      - -4.8
+      - -7.6
+      - -1.8
+      - -4.8
+      - -0.3
+      - -4.2
+      - 2.1
+      - -4
+      - 2.2
+      - -3.4
+      - 2.7
+      - -3.2
+      - 2.8
+      - -4.3
+      - 4.4
+      - -5.3
+      - 5.5
+      - -6.9
+      - 7
+      - -6.9
+      - 10
+      - -8
+      - 10.1
+      - -7.4
+      - 10.2
+      - -7.2
+      - 10.9
+      - -7
+      - 11.3
+      - -6.4
+      - 11.9
+      - -6
+      - 11.4
+      - -6.1
+      - 9.6
+      - -5.5
+      - 7.9
+      - -4
+      - 6.5
+      - -2.2
+      - 6.1
+      - 2
+      - 5.7
+      - 2.3
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 11.9
+      y: -6
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -11.9
+      y: 0.9
+      angle: 164
+      auto: 1

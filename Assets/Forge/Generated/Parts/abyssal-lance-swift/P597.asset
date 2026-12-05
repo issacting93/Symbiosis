@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P597
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/abyssal-lance-swift.json
+  dataVersion: 1
+  data:
+    id: P597
+    sheet: abyssal-lance-swift
+    side: center
+    name: Abyssal lance swift lantern 03
+    feature: lantern
+    n: 3
+    hidden: 
+    drawing: P022
+    same: 
+    w: 41.1
+    h: 41.2
+    ox: 200
+    oy: 54.1
+    tw: 29.1
+    bw: 28.8
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 20.7
+      - 0.1
+      - 18.9
+      - 8.2
+      - 13.3
+      - 15.7
+      - 7
+      - 19.3
+      - -0.3
+      - 20.6
+      - -7.5
+      - 19.2
+      - -13.8
+      - 15.3
+      - -18.3
+      - 9.6
+      - -20.4
+      - 0.4
+      - -19
+      - -7.8
+      - -15
+      - -14.1
+      - -8.1
+      - -18.9
+      - -1
+      - -20.6
+      - 6.3
+      - -19.6
+      - 14.3
+      - -14.8
+      - 18.7
+      - -8.7
+      - 20.7
+      - -0.7
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -20.6
+      angle: -90
+      auto: 1

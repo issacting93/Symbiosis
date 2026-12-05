@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P229
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-koi-winged-dragon.json
+  dataVersion: 1
+  data:
+    id: P229
+    sheet: sheet-koi-winged-dragon
+    side: center
+    name: Fin dragon segment 04
+    feature: segment
+    n: 4
+    hidden: 
+    drawing: P146
+    same: 
+    w: 24.8
+    h: 71.3
+    ox: 200
+    oy: 336.5
+    tw: 19.6
+    bw: 9.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    - lamp
+    - spire
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -2.5
+      - -35.7
+      - 1.4
+      - -33.6
+      - 5.2
+      - -35.5
+      - 9.8
+      - -30.2
+      - 4.7
+      - -26
+      - 3.8
+      - -22.3
+      - 5
+      - -18.2
+      - 6.7
+      - -15.5
+      - 10.8
+      - -25
+      - 11.5
+      - -24.7
+      - 11.2
+      - -21.4
+      - 12.6
+      - -21.8
+      - 13.1
+      - -21.3
+      - 13.6
+      - -12.6
+      - 13
+      - -12.2
+      - 10.6
+      - -12.7
+      - 4.8
+      - 27.6
+      - 2.3
+      - 35.6
+      - 1.3
+      - 35.5
+      - -1.6
+      - 24.8
+      - -7.1
+      - -3.3
+      - -8.1
+      - -12.7
+      - -10.5
+      - -12.2
+      - -11.2
+      - -12.9
+      - -10.7
+      - -21.3
+      - -10.1
+      - -21.8
+      - -8.7
+      - -21.4
+      - -8.6
+      - -25.1
+      - -7.8
+      - -24.4
+      - -5.3
+      - -17.4
+      - -3.8
+      - -15.9
+      - -2.1
+      - -18.2
+      - -1.1
+      - -22.6
+      - -1.6
+      - -25.8
+      - -7.3
+      - -30.3
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 1.2
+      - 9
+      - 1.2
+      - 9
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -35.7
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 35.6
+      angle: 90
+      auto: 1

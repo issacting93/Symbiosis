@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P506
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/halo-eyed-seraph.json
+  dataVersion: 1
+  data:
+    id: P506
+    sheet: halo-eyed-seraph
+    side: left
+    name: Halo-eyed seraph blade 09
+    feature: blade
+    n: 9
+    hidden: 
+    drawing: P506
+    same: 
+    w: 22.8
+    h: 21.2
+    ox: 152.8
+    oy: 104.5
+    tw: 22
+    bw: 15.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -10.8
+      - -5.8
+      - -10.2
+      - -3.8
+      - -10.7
+      - -1
+      - -11.3
+      - -0.4
+      - -11.4
+      - 2
+      - -10.6
+      - 4.6
+      - -7.5
+      - 8.4
+      - -3.3
+      - 10.6
+      - 2.5
+      - 7.6
+      - 3.1
+      - 7.7
+      - 3.5
+      - 8.7
+      - 7.1
+      - 7.3
+      - 7.2
+      - 5.4
+      - 8.5
+      - 3.9
+      - 10.7
+      - -0.6
+      - 9.6
+      - -1.5
+      - 9
+      - -3
+      - 9.8
+      - -3.2
+      - 8.5
+      - -4.5
+      - 9
+      - -5
+      - 9.7
+      - -4.9
+      - 11.4
+      - -8.8
+      - 7.5
+      - -10
+      - 5.5
+      - -7.8
+      - -2.4
+      - -10.6
+      - -5
+      - -9.1
+      - -5.8
+      - -9
+      - -7.4
+      - -9.9
+      - -10.4
+      - -8.7
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -7.8
+      - 2
+      - -5.2
+      - -2
+      - -3.4
+      - -3.2
+      - 0
+      - -3.6
+      - 4.3
+      - -0.8
+      - 5.2
+      - 1
+      - -1.6
+      - 7.6
+      - -5.2
+      - 5.8
+      - -8.3
+      - 2.7
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -9.9
+      - -6.6
+      - -8.7
+      - -8.3
+      - -6.9
+      - -8.2
+      - -8.4
+      - -5
+      - -9.3
+      - -5.4
+      - -9.9
+      - -6.4
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 11.4
+      y: -8.8
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -10.6
+      y: 4.6
+      angle: 149
+      auto: 1

@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P091
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-chain-colony.json
+  dataVersion: 1
+  data:
+    id: P091
+    sheet: sheet-chain-colony
+    side: left
+    name: Bramble wyrm fleck 02
+    feature: fleck
+    n: 2
+    hidden: 
+    drawing: P091
+    same: 
+    w: 11.9
+    h: 10.3
+    ox: 126
+    oy: 154.2
+    tw: 3.5
+    bw: 11.9
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: 
+      fill: '#5fd38d'
+      pts:
+      - -1.7
+      - -3.2
+      - 1.6
+      - -5.1
+      - 6
+      - -1.3
+      - 4.85
+      - -0.69
+      - 3.73
+      - 0
+      - 2.63
+      - 0.73
+      - 1.54
+      - 1.49
+      - 0.45
+      - 2.25
+      - -0.65
+      - 2.98
+      - -1.78
+      - 3.67
+      - -2.94
+      - 4.28
+      - -4.14
+      - 4.8
+      - -5.4
+      - 5.2
+      - -5.4
+      - 5.2
+      - -5.9
+      - 4.6
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 6
+      y: -1.3
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -5.9
+      y: 4.6
+      angle: 154
+      auto: 1

@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P191
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-glass-star.json
+  dataVersion: 1
+  data:
+    id: P191
+    sheet: sheet-glass-star
+    side: left
+    name: Glass star blade 07
+    feature: blade
+    n: 7
+    hidden: 
+    drawing: P191
+    same: 
+    w: 9.1
+    h: 32
+    ox: 184.1
+    oy: 67.3
+    tw: 9.1
+    bw: 9.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -4.6
+      - -4.8
+      - -4.47
+      - -7.34
+      - -4.1
+      - -9.42
+      - -3.52
+      - -11.03
+      - -2.78
+      - -12.13
+      - -1.91
+      - -12.71
+      - -0.95
+      - -12.74
+      - 0.07
+      - -12.2
+      - 1.11
+      - -11.06
+      - 2.13
+      - -9.3
+      - 3.1
+      - -6.9
+      - 3.21
+      - -6.16
+      - 3.36
+      - -4.6
+      - 3.53
+      - -2.43
+      - 3.72
+      - 0.16
+      - 3.9
+      - 2.97
+      - 4.07
+      - 5.82
+      - 4.22
+      - 8.5
+      - 4.33
+      - 10.82
+      - 4.4
+      - 12.59
+      - 4.4
+      - 13.6
+      - 4.39
+      - 13.82
+      - 4.36
+      - 14.05
+      - 4.31
+      - 14.29
+      - 4.25
+      - 14.55
+      - 4.18
+      - 14.8
+      - 4.1
+      - 15.05
+      - 4.02
+      - 15.31
+      - 3.94
+      - 15.55
+      - 3.87
+      - 15.78
+      - 3.8
+      - 16
+      - 1.9
+      - 14.75
+      - 0.42
+      - 13.14
+      - -0.7
+      - 11.23
+      - -1.52
+      - 9.09
+      - -2.1
+      - 6.79
+      - -2.5
+      - 4.39
+      - -2.78
+      - 1.95
+      - -3
+      - -0.45
+      - -3.22
+      - -2.76
+      - -3.5
+      - -4.9
+      - -3.62
+      - -4.9
+      - -3.73
+      - -4.89
+      - -3.84
+      - -4.88
+      - -3.94
+      - -4.86
+      - -4.05
+      - -4.85
+      - -4.16
+      - -4.84
+      - -4.26
+      - -4.82
+      - -4.37
+      - -4.81
+      - -4.48
+      - -4.8
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 4.4
+      y: 13.6
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -1.9
+      y: -12.7
+      angle: -103
+      auto: 1

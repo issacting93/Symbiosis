@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P530
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ringed-lance-monarch.json
+  dataVersion: 1
+  data:
+    id: P530
+    sheet: ringed-lance-monarch
+    side: left
+    name: Lance monarch fin 04
+    feature: fin
+    n: 4
+    hidden: 
+    drawing: P530
+    same: 
+    w: 14.2
+    h: 10.8
+    ox: 188.9
+    oy: 296.8
+    tw: 9.4
+    bw: 2.3
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -7.1
+      - -5.4
+      - 0.2
+      - -4.4
+      - 7.1
+      - -2.4
+      - 0.5
+      - 0.6
+      - -5
+      - 5.4
+      - -6.6
+      - 0.1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 7.1
+      y: -2.4
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -7.1
+      y: -5.4
+      angle: -168
+      auto: 1

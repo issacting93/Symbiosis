@@ -1,0 +1,28 @@
+{
+    "name": "Forge.Combat.Editor",
+    "rootNamespace": "Forge.Combat.EditorTools",
+    "references": [
+        "Forge.Core",
+        "Forge.Sim",
+        "Forge.Kit",
+        "Forge.Render",
+        "Forge.Specimen",
+        "Forge.Specimen.Editor",
+        "Forge.Tank",
+        "Forge.Flora.Logic",
+        "Forge.Flora",
+        "Forge.Combat",
+        "Forge.Combat.Logic"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

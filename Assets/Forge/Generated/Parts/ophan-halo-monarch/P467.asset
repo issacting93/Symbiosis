@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P467
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ophan-halo-monarch.json
+  dataVersion: 1
+  data:
+    id: P467
+    sheet: ophan-halo-monarch
+    side: left
+    name: Ophan monarch blade 05
+    feature: blade
+    n: 5
+    hidden: 
+    drawing: P467
+    same: 
+    w: 29.7
+    h: 33
+    ox: 135.6
+    oy: 245.2
+    tw: 24.3
+    bw: 5.3
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 14.8
+      - -7.6
+      - -0.9
+      - 3.5
+      - -14.9
+      - 16.5
+      - -14
+      - -3.4
+      - -11.9
+      - -5.2
+      - -9.5
+      - -13.2
+      - 1.8
+      - -16.5
+      - 13.6
+      - -16.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 14.8
+      y: -7.6
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -14.9
+      y: 16.5
+      angle: 141
+      auto: 1

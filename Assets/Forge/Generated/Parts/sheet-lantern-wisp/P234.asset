@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P234
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-lantern-wisp.json
+  dataVersion: 1
+  data:
+    id: P234
+    sheet: sheet-lantern-wisp
+    side: center
+    name: Lantern wisp lantern 01
+    feature: lantern
+    n: 1
+    hidden: 
+    drawing: P234
+    same: 
+    w: 46.6
+    h: 52
+    ox: 200
+    oy: 164.8
+    tw: 23.6
+    bw: 23.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 3.8
+      - 25.4
+      - 7.7
+      - 23.8
+      - 11.1
+      - 21.3
+      - 19.9
+      - 12.4
+      - 21.9
+      - 8.7
+      - 23.1
+      - 4.6
+      - 23.3
+      - -1.3
+      - 22
+      - -7.7
+      - 19.3
+      - -12.9
+      - 11.8
+      - -19.7
+      - 7.1
+      - -23.2
+      - 3.5
+      - -25.4
+      - 0.3
+      - -26
+      - -4.7
+      - -25.1
+      - -9.2
+      - -22.9
+      - -15
+      - -18
+      - -19.4
+      - -13.1
+      - -21.9
+      - -8.7
+      - -23.1
+      - -4.7
+      - -23.3
+      - 1.2
+      - -22.6
+      - 6.2
+      - -20.2
+      - 11.5
+      - -16.1
+      - 15.8
+      - -11.8
+      - 19.7
+      - -4.3
+      - 25.1
+      - -0.3
+      - 26
+      - 3.1
+      - 25.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -26
+      angle: -90
+      auto: 1

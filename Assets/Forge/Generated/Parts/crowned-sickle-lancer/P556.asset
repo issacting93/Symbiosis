@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P556
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/crowned-sickle-lancer.json
+  dataVersion: 1
+  data:
+    id: P556
+    sheet: crowned-sickle-lancer
+    side: left
+    name: Crowned lancer blade 03
+    feature: blade
+    n: 3
+    hidden: 
+    drawing: P017
+    same: 
+    w: 66.9
+    h: 45.3
+    ox: 144.4
+    oy: 145.2
+    tw: 8
+    bw: 22.2
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 32.1
+      - 22.6
+      - 24.9
+      - 22.6
+      - 18.6
+      - 19.4
+      - 13.5
+      - 18.6
+      - 7.6
+      - 11.5
+      - 11.8
+      - 9.8
+      - 10
+      - 6.2
+      - 5.1
+      - 8.2
+      - 2.2
+      - 6.8
+      - 2.3
+      - 4
+      - -5.1
+      - -0.9
+      - -23.1
+      - -7.5
+      - -30.1
+      - -12.5
+      - -33.5
+      - -20.9
+      - -33.3
+      - -22.7
+      - -23.7
+      - -14.3
+      - -12.2
+      - -11.2
+      - -0.2
+      - -9.5
+      - 2.6
+      - -8.2
+      - 7.6
+      - -8.1
+      - 10.7
+      - -6.4
+      - 15.5
+      - -6
+      - 22.4
+      - -3.8
+      - 24.7
+      - -1.9
+      - 24.8
+      - 3.1
+      - 23.4
+      - 7.8
+      - 21.4
+      - 9
+      - 18.5
+      - 7.7
+      - 18.5
+      - 11.1
+      - 21.2
+      - 13.8
+      - 25.7
+      - 15.5
+      - 32.6
+      - 19.7
+      - 33.4
+      - 22.6
+      - 32.7
+      - 22.6
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -30.1
+      y: -12.5
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 24.8
+      y: 3.1
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 33.4
+      y: 22.6
+      angle: 0
+      auto: 1

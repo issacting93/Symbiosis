@@ -1,0 +1,217 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P268
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-puffer-plated-angler.json
+  dataVersion: 1
+  data:
+    id: P268
+    sheet: sheet-puffer-plated-angler
+    side: left
+    name: Halo angler wing 01
+    feature: wing
+    n: 1
+    hidden: 
+    drawing: P004
+    same: 
+    w: 44.5
+    h: 100.5
+    ox: 175.7
+    oy: 263.9
+    tw: 29.7
+    bw: 44.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - rib
+    - blade
+    - buttress
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 22.2
+      - -28.1
+      - 20.4
+      - -32.2
+      - 17.6
+      - -34.3
+      - 14.8
+      - -30.8
+      - 13.2
+      - -30
+      - 11.4
+      - -29.9
+      - 10.4
+      - -28.8
+      - 10.6
+      - -30
+      - 9.1
+      - -31.6
+      - 8.4
+      - -33.8
+      - 8.5
+      - -36.9
+      - 9.6
+      - -39.4
+      - 13.6
+      - -43.8
+      - 14.8
+      - -46.7
+      - 12.4
+      - -49.4
+      - 11.8
+      - -48.7
+      - 7
+      - -47.7
+      - 6.2
+      - -48
+      - 5.7
+      - -49.5
+      - 3.9
+      - -50.2
+      - 3.1
+      - -45.7
+      - 3.3
+      - -40.3
+      - 0.3
+      - -35.2
+      - -2.6
+      - -33.2
+      - -6.4
+      - -26.5
+      - -1.1
+      - -20.4
+      - -1.3
+      - -19.6
+      - -2.9
+      - -19
+      - -2.8
+      - -18.1
+      - -0.3
+      - -18.5
+      - 0.6
+      - -17.7
+      - 0.3
+      - -16.8
+      - -2.4
+      - -15.4
+      - -1.7
+      - -13.8
+      - 0.4
+      - -13.6
+      - 0.9
+      - -12.3
+      - -0.3
+      - -11.2
+      - -0.1
+      - -5.8
+      - -1.5
+      - 0.9
+      - -6.4
+      - 16.5
+      - -7.8
+      - 18.1
+      - -12.5
+      - 28
+      - -20.7
+      - 38.3
+      - -21.8
+      - 41.3
+      - -22.3
+      - 46.7
+      - -22.1
+      - 50.3
+      - -21.7
+      - 50.3
+      - -20.6
+      - 46.3
+      - -18.8
+      - 42.7
+      - -14.4
+      - 38.2
+      - -3.8
+      - 23.9
+      - -4.3
+      - 21.9
+      - -3.8
+      - 20.6
+      - -2.7
+      - 19.8
+      - -1.8
+      - 21.6
+      - -1.5
+      - 21.4
+      - 7.9
+      - 10.2
+      - 9.5
+      - 6.5
+      - 8.5
+      - 2.6
+      - 8.4
+      - -1.1
+      - 10
+      - -8.6
+      - 15.9
+      - -21.4
+      - 20.1
+      - -24
+      - 22.2
+      - -27.9
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.2
+      - -44.9
+      - 5.6
+      - -45.4
+      - 5.9
+      - -46.1
+      - 7.6
+      - -46.5
+      - 8.2
+      - -45.6
+      - 6.5
+      - -44.9
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 19
+      - -29.5
+      - 17.2
+      - -29
+      - 17.1
+      - -30
+      - 18.8
+      - -30.2
+    outer: 00000000i
+    inner: 0100000002000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 22.2
+      y: -28.1
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -22.1
+      y: 50.3
+      angle: 119
+      auto: 1

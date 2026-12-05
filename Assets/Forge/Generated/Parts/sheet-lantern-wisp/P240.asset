@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P240
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-lantern-wisp.json
+  dataVersion: 1
+  data:
+    id: P240
+    sheet: sheet-lantern-wisp
+    side: left
+    name: Lantern wisp wing 01
+    feature: wing
+    n: 1
+    hidden: 
+    drawing: P240
+    same: 
+    w: 79.6
+    h: 173.9
+    ox: 146.7
+    oy: 301.8
+    tw: 74
+    bw: 79.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - buttress
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.5
+      - 73
+      - 11.5
+      - 63.3
+      - 11.7
+      - 50.7
+      - 14.6
+      - 44.8
+      - 15.4
+      - 17.1
+      - 11.1
+      - 4.4
+      - 12.8
+      - -12.3
+      - 16.3
+      - -19.9
+      - 24.8
+      - -31.3
+      - 39.8
+      - -39
+      - 36.1
+      - -47.9
+      - 37
+      - -68.1
+      - 34.2
+      - -85.4
+      - 33.5
+      - -87
+      - 32.8
+      - -86.6
+      - 29.2
+      - -82.1
+      - 24.7
+      - -60.8
+      - 21.6
+      - -53.8
+      - 9.2
+      - -33.9
+      - -3.6
+      - -24.4
+      - -5.3
+      - -21.6
+      - -4.7
+      - -17.6
+      - -0.7
+      - -16.6
+      - 1.2
+      - -13.8
+      - -0.3
+      - 1.1
+      - 3.5
+      - 17.5
+      - 2.6
+      - 51.7
+      - -1.4
+      - 54.7
+      - -9.6
+      - 56.5
+      - -15.5
+      - 56.2
+      - -19.5
+      - 53.3
+      - -21.2
+      - 45.2
+      - -15.9
+      - 39.7
+      - -9
+      - 36.8
+      - -0.1
+      - 38.9
+      - -2.6
+      - 35.3
+      - -9.6
+      - 32.7
+      - -15.5
+      - 33.4
+      - -23
+      - 38.8
+      - -31.4
+      - 35.5
+      - -38.2
+      - 45
+      - -38.5
+      - 53.4
+      - -32.7
+      - 54.2
+      - -28
+      - 64.1
+      - -14.5
+      - 68.3
+      - -12.5
+      - 72.7
+      - -14.9
+      - 77
+      - -15.5
+      - 77.2
+      - -24.6
+      - 72.8
+      - -28.8
+      - 72.8
+      - -37.3
+      - 78.1
+      - -39.8
+      - 82.4
+      - -38.5
+      - 86.9
+      - -30.1
+      - 86.9
+      - -22
+      - 84.5
+      - -6.1
+      - 85
+      - 6
+      - 73.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 39.8
+      y: -39
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -38.5
+      y: 86.9
+      angle: 122
+      auto: 1

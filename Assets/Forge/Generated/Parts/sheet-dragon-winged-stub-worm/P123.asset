@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P123
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-dragon-winged-stub-worm.json
+  dataVersion: 1
+  data:
+    id: P123
+    sheet: sheet-dragon-winged-stub-worm
+    side: center
+    name: Stub drake ring 01
+    feature: ring
+    n: 1
+    hidden: 
+    drawing: P123
+    same: 
+    w: 21.3
+    h: 25.4
+    ox: 200
+    oy: 173.4
+    tw: 20
+    bw: 5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 9.7
+      - -2.3
+      - 8.6
+      - -1.2
+      - 8.6
+      - 0
+      - 7.7
+      - 0
+      - 7.5
+      - 0.8
+      - 0.1
+      - 5.7
+      - 0.5
+      - 10.3
+      - -0.5
+      - 11.4
+      - -0.5
+      - 12.6
+      - -1.5
+      - 12.7
+      - -2.5
+      - 9.4
+      - -2
+      - 5.8
+      - -7.3
+      - 3
+      - -11.6
+      - -2.3
+      - -10.6
+      - -3.9
+      - -10
+      - -10.6
+      - -7.9
+      - -12.7
+      - -6.8
+      - -11.2
+      - -8.6
+      - -7.3
+      - -8.6
+      - -3.9
+      - -7.6
+      - -1.3
+      - -4.3
+      - 2
+      - -2.3
+      - 3
+      - 0.4
+      - 2.9
+      - 5.6
+      - -1.3
+      - 6.6
+      - -3.9
+      - 6.6
+      - -7.9
+      - 4.6
+      - -11.4
+      - 5.8
+      - -12.2
+      - 6.9
+      - -11.2
+      - 8.1
+      - -11.2
+      - 8.1
+      - -6.8
+      - 9.6
+      - -2.4
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 1.5
+      - -5.9
+      - 1.5
+      - -4.4
+      - 0.2
+      - -2.6
+      - -1.3
+      - -2.1
+      - -3
+      - -3.3
+      - -3.5
+      - -5.9
+      - -2.3
+      - -7.6
+      - -0.2
+      - -8.2
+      - 1.4
+      - -6
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -1
+      - -3.3
+      - 0.3
+      - -3.8
+      - 0.8
+      - -5
+      - 0.3
+      - -6.3
+      - -1
+      - -6.8
+      - -2.2
+      - -6.3
+      - -2.8
+      - -5
+      - -2.2
+      - -3.8
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 0.2
+      - -0.2
+      - -0.9
+      - 1
+      - -2.2
+      - 0
+      - -1.1
+      - -1.4
+      - 0.2
+      - -0.3
+    outer: 000000000100000003000000i
+    inner: 02000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -8.2
+      angle: -90
+      auto: 1

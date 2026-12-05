@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P221
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-koi-winged-dragon.json
+  dataVersion: 1
+  data:
+    id: P221
+    sheet: sheet-koi-winged-dragon
+    side: left
+    name: Fin dragon claw 03
+    feature: claw
+    n: 3
+    hidden: 
+    drawing: P221
+    same: 
+    w: 19.7
+    h: 21.3
+    ox: 187.2
+    oy: 200.7
+    tw: 19.7
+    bw: 19.7
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.2
+      - -9.5
+      - 5.1
+      - -2.1
+      - 0.4
+      - -0.4
+      - -1.8
+      - 6.5
+      - -5.8
+      - 10.6
+      - -9.9
+      - 8.8
+      - -7.6
+      - 6.5
+      - -7.6
+      - -5.5
+      - -9.9
+      - -6.1
+      - -7
+      - -9
+      - -4.7
+      - -9
+      - -3.6
+      - -7.9
+      - 2.2
+      - -7.9
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 7.6
+      - -6.3
+      - 9.2
+      - -7
+      - 9.8
+      - -8.5
+      - 9.2
+      - -10.1
+      - 7.6
+      - -10.7
+      - 6.1
+      - -10.1
+      - 5.4
+      - -8.5
+      - 6.1
+      - -7
+    outer: 0000000001000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 9.8
+      y: -8.5
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -9.9
+      y: 8.8
+      angle: 139
+      auto: 1

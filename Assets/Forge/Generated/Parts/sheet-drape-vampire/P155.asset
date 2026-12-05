@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P155
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-drape-vampire.json
+  dataVersion: 1
+  data:
+    id: P155
+    sheet: sheet-drape-vampire
+    side: left
+    name: Drape vampire wing 04
+    feature: wing
+    n: 4
+    hidden: 
+    drawing: P153
+    same: 
+    w: 104
+    h: 44.2
+    ox: 121.3
+    oy: 311
+    tw: 104
+    bw: 18.8
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - blade
+    - buttress
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 51.1
+      - -0.5
+      - 48.7
+      - 2.3
+      - 41.5
+      - 6.8
+      - 34.5
+      - 8.5
+      - 27.1
+      - 12.1
+      - 25
+      - 11
+      - 21.3
+      - 11.6
+      - 17.8
+      - 11
+      - 14.6
+      - 8.9
+      - 13.9
+      - 6.4
+      - 12.1
+      - 4.4
+      - 10.4
+      - 3.7
+      - 6.7
+      - 4.4
+      - 4.3
+      - 8.2
+      - 4.3
+      - 11.8
+      - 6.7
+      - 15.8
+      - 9.4
+      - 16.3
+      - 5.2
+      - 21.1
+      - 2.8
+      - 22.1
+      - -2
+      - 21.4
+      - -5.3
+      - 20.1
+      - -4.9
+      - 13.9
+      - -8.8
+      - 8.9
+      - -11.2
+      - 7.6
+      - -19.4
+      - 5.2
+      - -25.7
+      - 4.8
+      - -34.4
+      - -1.9
+      - -43.1
+      - -9.8
+      - -50.5
+      - -19.3
+      - -52
+      - -21.8
+      - -51.5
+      - -22.1
+      - -33.8
+      - -12.4
+      - -23.8
+      - -10
+      - -16.4
+      - -10
+      - -8.3
+      - -11.3
+      - -5.6
+      - -12.4
+      - 1
+      - -17.2
+      - 13.9
+      - -16.4
+      - 14.6
+      - -15.5
+      - 13.9
+      - -14
+      - 13.9
+      - -11.3
+      - 15.4
+      - -7.7
+      - 21.2
+      - -5.3
+      - 22.3
+      - -3.9
+      - 22.9
+      - -0.2
+      - 26.8
+      - 2.3
+      - 29.6
+      - 1.9
+      - 31.3
+      - 0.2
+      - 31.6
+      - -2.6
+      - 30.4
+      - -7.1
+      - 31
+      - -9.8
+      - 32.5
+      - -12.2
+      - 34.5
+      - -13.7
+      - 37.3
+      - -13
+      - 41.8
+      - -14
+      - 42.8
+      - -13.7
+      - 46
+      - -8.2
+      - 52
+      - -1.1
+      - 51.3
+      - -0.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 52
+      y: -1.1
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -52
+      y: -21.8
+      angle: -169
+      auto: 1

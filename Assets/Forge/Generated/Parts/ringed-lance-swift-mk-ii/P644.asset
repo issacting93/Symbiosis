@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P644
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/ringed-lance-swift-mk-ii.json
+  dataVersion: 1
+  data:
+    id: P644
+    sheet: ringed-lance-swift-mk-ii
+    side: center
+    name: Twin-ring lance swift ring 01
+    feature: ring
+    n: 1
+    hidden: 
+    drawing: P051
+    same: 
+    w: 23.7
+    h: 28.4
+    ox: 200
+    oy: 116.4
+    tw: 20.8
+    bw: 3.2
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 12
+      - -2.7
+      - 9.8
+      - 0.7
+      - 1.3
+      - 6.4
+      - 1.6
+      - 11.6
+      - 0.6
+      - 12.8
+      - 0.5
+      - 14.2
+      - -0.6
+      - 14
+      - -1.6
+      - 10.5
+      - -1.2
+      - 9.6
+      - -1.3
+      - 6.5
+      - -7
+      - 3.5
+      - -11.7
+      - -2.3
+      - -11
+      - -4.6
+      - -10.4
+      - -11.6
+      - -7.9
+      - -14.2
+      - -6.5
+      - -12.2
+      - -8.6
+      - -8.6
+      - -8.6
+      - -4.3
+      - -7.6
+      - -1.8
+      - -3.4
+      - 2.3
+      - -1.6
+      - 3.3
+      - 1.1
+      - 3.3
+      - 7.4
+      - -1.6
+      - 8.5
+      - -4.5
+      - 8.6
+      - -8.8
+      - 6.5
+      - -13
+      - 7.8
+      - -13.9
+      - 10.3
+      - -12.4
+      - 10.3
+      - -8.2
+      - 12
+      - -3.1
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: 3.3
+      angle: -90
+      auto: 1

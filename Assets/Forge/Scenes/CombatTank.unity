@@ -1,0 +1,480 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 2
+    m_PVRDenoiserTypeIndirect: 2
+    m_PVRDenoiserTypeAO: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &807325576
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 807325581}
+  - component: {fileID: 807325579}
+  - component: {fileID: 807325578}
+  - component: {fileID: 807325577}
+  - component: {fileID: 807325580}
+  m_Layer: 0
+  m_Name: Combat Tank
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &807325577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 807325576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01ca26ef5e29a48819a8961ae752085b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Forge.Tank::Forge.Tank.TankPlayer
+  view: {fileID: 807325579}
+  controlCamera: {fileID: 0}
+  speciesKey: dragon
+  keepsHunting: 0
+  freeWhenIdle: 0
+  ring: 1
+  marks: {fileID: 807325578}
+--- !u!114 &807325578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 807325576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b931303a4ac584e00aea7d79c9650656, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Forge.Tank::Forge.Tank.TankMarks
+  view: {fileID: 807325579}
+  lift: 0
+  material: {fileID: 0}
+  demo: 0
+  demoArena: 500
+--- !u!114 &807325579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 807325576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cd36bd33c5c540b4af0d4072aab5bce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Forge.Tank::Forge.Tank.TankView
+  database: {fileID: 11400000, guid: e6b5e21d603c94abf9ad381443ae798e, type: 2}
+  foodweb: {fileID: 4900000, guid: c72bb813d50d242e1bfa158265fc028d, type: 3}
+  speciesJson:
+  - {fileID: 4900000, guid: 4f66289ee7728402cb53f0802423f730, type: 3}
+  - {fileID: 4900000, guid: 8ecb8747a4c824d9ba765ae4d1dac870, type: 3}
+  - {fileID: 4900000, guid: 23340e1369e814b79b65dbd14d0f6a6c, type: 3}
+  - {fileID: 4900000, guid: ea1d727167f6a470e97ec3a904097358, type: 3}
+  - {fileID: 4900000, guid: 14bf33f2dcf5243bab15c7dc3ae0bd7b, type: 3}
+  - {fileID: 4900000, guid: 09995bef104c24535b8a1f43130238be, type: 3}
+  - {fileID: 4900000, guid: 7ada706b7503d46df80a2d5889732a40, type: 3}
+  - {fileID: 4900000, guid: f634d5e8dae314356851ce736484ba42, type: 3}
+  - {fileID: 4900000, guid: 45c31ef049deb4bbcb84ba589a061f07, type: 3}
+  - {fileID: 4900000, guid: 6ad8112f0622244408f21a1eb0a03b91, type: 3}
+  - {fileID: 4900000, guid: 920fdda6a538c48d98d097c5e69ba81d, type: 3}
+  - {fileID: 4900000, guid: a14765f4054464704968ca338e6cdb8d, type: 3}
+  - {fileID: 4900000, guid: 81480d711bb8e4eeca8dcf7fddb635fa, type: 3}
+  - {fileID: 4900000, guid: 67467ba07985b458d8741d97bfca1232, type: 3}
+  - {fileID: 4900000, guid: c057135820b7f4f95b08afd6ef4e37f9, type: 3}
+  - {fileID: 4900000, guid: 225eac87baac74ffeaadbceb209142b1, type: 3}
+  - {fileID: 4900000, guid: 47d70432a4ac0435da7189f868f6cf2d, type: 3}
+  - {fileID: 4900000, guid: f15e6cfe309fd47648260cd32787c18a, type: 3}
+  - {fileID: 4900000, guid: 971457727b8b942f782c808184c4d639, type: 3}
+  - {fileID: 4900000, guid: 863156414716749929781496858edf77, type: 3}
+  - {fileID: 4900000, guid: 25ee204f9f02847b1b34f4fc053f52b4, type: 3}
+  - {fileID: 4900000, guid: 5cdedee3789144391a61cfc163a52b47, type: 3}
+  - {fileID: 4900000, guid: 9e2fe57b444a94d94a04257d44759ba8, type: 3}
+  - {fileID: 4900000, guid: 0a1c9d8f1592d4a008337b8b480291bd, type: 3}
+  - {fileID: 4900000, guid: c35c5f3adf58f4e21a20feaa38e5a3c0, type: 3}
+  - {fileID: 4900000, guid: 034f0bd52b28c44b29afc86830fa3a24, type: 3}
+  - {fileID: 4900000, guid: 544ce72d8735d4b82a90a7bb006e8045, type: 3}
+  - {fileID: 4900000, guid: d9e7a19099ff5489ca25258aeeb23fac, type: 3}
+  - {fileID: 4900000, guid: 69a57fd85bd3b4b74bcc8a2ea5333ad6, type: 3}
+  - {fileID: 4900000, guid: 17d53b18131b5483690a16aa0b65a32b, type: 3}
+  - {fileID: 4900000, guid: d6891ff3bbac046ff97de2e6a29510df, type: 3}
+  - {fileID: 4900000, guid: 3c8d33888fa104f8a931fbd8cd47b290, type: 3}
+  - {fileID: 4900000, guid: 7c0e241de407d4fe6b19a05e583ea599, type: 3}
+  - {fileID: 4900000, guid: 17797824b4d3e47e093309d760463670, type: 3}
+  - {fileID: 4900000, guid: 3ac0ec352a09448afbec11073ea179f3, type: 3}
+  - {fileID: 4900000, guid: 9d6e3a9dec3ca43bbbc2bbc2aba9b988, type: 3}
+  - {fileID: 4900000, guid: 60066d40fe41f4c478e04ddc416ae933, type: 3}
+  - {fileID: 4900000, guid: 26935278b5efe44ea9c47aee679394c5, type: 3}
+  - {fileID: 4900000, guid: 4914f837172ef497584c3bda1479e3cc, type: 3}
+  - {fileID: 4900000, guid: 8dcf54347e442408caa7afbfda5150e5, type: 3}
+  - {fileID: 4900000, guid: ee6f55510ff6f4762a4f6e568e650a7c, type: 3}
+  - {fileID: 4900000, guid: 0798f36b7dd444ca0a72ade6fcfba486, type: 3}
+  - {fileID: 4900000, guid: f6c045e95a2e94e9ba8865be13ce88fa, type: 3}
+  count: 0
+  seed: 7
+  onlySpecies: []
+  view: 560
+  depth: 0.143
+  unitsPerTankUnit: 0.01
+  warmUpSteps: 0
+  maxCreatures: 512
+  stepMode: 0
+  pace: 1
+  paused: 0
+  cores: 1
+  lines: 1
+  lightDetail: 1
+  wingsSolid: 1
+  buildBudgetMs: 12
+  lineWidthCss: 1
+  screenScale: 0
+  glow: 0
+  coreBrightness: 1
+  wiggle: 0.03
+  depthGloom: 0
+  dark: 0
+  blink: 1
+  lineMaterial: {fileID: 2100000, guid: 0d2b2a09414db409d8663d41ed4e2e45, type: 2}
+  coreMaterial: {fileID: 2100000, guid: c91341b8ea82b4760b093b18f3a14a00, type: 2}
+--- !u!114 &807325580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 807325576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d4e7fca716cc451cb574fc2cfd81b30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Forge.Combat::Forge.Combat.CombatArena
+  view: {fileID: 807325579}
+  player: {fileID: 807325577}
+  marks: {fileID: 807325578}
+  cameraRig: {fileID: 2095675537}
+  combatCamera: {fileID: 2095675536}
+  pattern: 0
+  stack: 
+  chase: 0
+  size: 0
+  pace: 0
+  autopilot: 1
+  farView: 0
+  playerLength: 181.63
+  health: 5
+  seed: 1
+  noBitesOfItsOwn: 1
+  reducedMotion: 0
+  leanToAttacker: 1
+  hud: 1
+  hudScale: 1
+--- !u!4 &807325581
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 807325576}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2095675535
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2095675540}
+  - component: {fileID: 2095675539}
+  - component: {fileID: 2095675538}
+  - component: {fileID: 2095675537}
+  - component: {fileID: 2095675536}
+  m_Layer: 0
+  m_Name: Combat Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2095675536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095675535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed9ba07e7f9284c6f80a6ba63bd7bbb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Forge.Combat::Forge.Combat.CombatCamera
+  stillWidth: 1920
+  stillHeight: 1080
+--- !u!114 &2095675537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095675535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70f3ac42b3b9b43b4808193a0306706d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Forge.Tank::Forge.Tank.TankCamera
+  view: {fileID: 807325579}
+  player: {fileID: 807325577}
+  mode: 2
+  tilt: 38
+  yaw: 0
+  zoom: 1
+  orbit: 0
+  combatTilt: 34
+  arena: 544.89
+  far: 0
+--- !u!114 &2095675538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095675535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 0
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!20 &2095675539
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095675535}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 1.3473657
+  far clip plane: 59.66039
+  field of view: 40
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &2095675540
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095675535}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.8829476, z: -0.46947157, w: 0}
+  m_LocalPosition: {x: 0, y: 11.256654, z: 7.5343733}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 807325581}
+  - {fileID: 2095675540}

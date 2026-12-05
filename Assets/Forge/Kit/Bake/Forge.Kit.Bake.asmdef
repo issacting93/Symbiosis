@@ -1,0 +1,14 @@
+{
+    "name": "Forge.Kit.Bake",
+    "rootNamespace": "Forge.Kit.Bake",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

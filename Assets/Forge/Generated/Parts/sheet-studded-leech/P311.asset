@@ -1,0 +1,724 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P311
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-studded-leech.json
+  dataVersion: 1
+  data:
+    id: P311
+    sheet: sheet-studded-leech
+    side: center
+    name: Studded leech segment 06
+    feature: segment
+    n: 6
+    hidden: 
+    drawing: P311
+    same: 
+    w: 25.6
+    h: 38.3
+    ox: 200
+    oy: 291.1
+    tw: 26.2
+    bw: 25
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -4.9
+      - -15.5
+      - 1.5
+      - -19.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -4.7
+      - -14
+      - -4.9
+      - -15.5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -4.6
+      - -12.4
+      - -4.7
+      - -14
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -4.3
+      - -9.3
+      - -4.6
+      - -12.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -4.9
+      - -15.5
+      - 1.5
+      - -19.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -3.8
+      - -7.8
+      - -4.3
+      - -9.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -4.9
+      - -15.5
+      - -1
+      - -19
+      - 0.2
+      - -18.5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -1.6
+      - 2
+      - -3
+      - -0.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -3
+      - -0.8
+      - -3.7
+      - -2.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -3.7
+      - -2.2
+      - -4.4
+      - -3.6
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -7.7
+      - -9.9
+      - -12.7
+      - -15
+      - -11.8
+      - -16.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - 0.5
+      - 2.6
+      - 2.7
+      - 5.1
+      - 6.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 5.1
+      - 6.7
+      - 2
+      - 6.3
+      - 0
+      - 0.5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -7.7
+      - -9.9
+      - -11.8
+      - -16.3
+      - -10.5
+      - -17
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 12.1
+      - -10.7
+      - 5
+      - -13.4
+      - 5.6
+      - -14.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -4.4
+      - -3.6
+      - -4.6
+      - -5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -7.7
+      - -9.9
+      - -13.1
+      - -13.6
+      - -12.7
+      - -15
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 12.1
+      - -10.7
+      - 9
+      - -17.3
+      - 10.5
+      - -17
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -7.4
+      - 0.2
+      - -6.5
+      - -1.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 2.5
+      - -1.1
+      - 3.8
+      - -2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -4.6
+      - -5
+      - -3.9
+      - -6.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -6.5
+      - -1.2
+      - -5.2
+      - -1.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 1.9
+      - 0.3
+      - 2.5
+      - -1.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - 0
+      - -1.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - 0.5
+      - -1.8
+      - 6.4
+      - 0
+      - -1.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 3.8
+      - -2
+      - 5.3
+      - -1.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -7
+      - 1.7
+      - -7.4
+      - 0.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2
+      - 6.3
+      - 0.1
+      - 2.1
+      - 0
+      - 0.5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -2.1
+      - 7.8
+      - -6.5
+      - 8.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -6.5
+      - 8.7
+      - -5.6
+      - 7.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - 0.5
+      - -1.8
+      - 6.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - -3.9
+      - -6.4
+      - -3.8
+      - -7.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -5.2
+      - -1.9
+      - -3.7
+      - -2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2.6
+      - 2.7
+      - 5.1
+      - 6.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -0.4
+      - -0.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2
+      - 6.3
+      - 0.1
+      - 2.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 2.2
+      - 1.8
+      - 1.9
+      - 0.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -4.8
+      - 13
+      - -6.5
+      - 8.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 4.6
+      - 3.5
+      - 3.1
+      - 2.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -4
+      - 4.7
+      - -3.1
+      - 3.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 5.3
+      - -1.9
+      - 6.5
+      - -1.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -2.2
+      - 2.1
+      - -1.1
+      - 1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -3.7
+      - -2
+      - -2.5
+      - -1.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 3.1
+      - 2.9
+      - 2.2
+      - 1.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 11.7
+      - 17.7
+      - 10.7
+      - 12.1
+      - 11.6
+      - 13.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -3.1
+      - 3.3
+      - -2.2
+      - 2.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 11.7
+      - 17.7
+      - 7.2
+      - 18.6
+      - 5.8
+      - 18
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -4.8
+      - 6
+      - -4
+      - 4.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - 0.5
+      - -1.1
+      - 5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -1.8
+      - 6.4
+      - -5.6
+      - 7.3
+      - -4.8
+      - 6
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 5.1
+      - 6.7
+      - 6.3
+      - 9.3
+      - 5.7
+      - 10.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -2.5
+      - -1.1
+      - -1.9
+      - 0.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -6.1
+      - 2.8
+      - -7
+      - 1.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 11.7
+      - 17.7
+      - 8.6
+      - 19.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - 4.7
+      - -4.2
+      - 4
+      - -2.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2.6
+      - 2.7
+      - 4.3
+      - 5.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 4.6
+      - 3.5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2
+      - 6.3
+      - 0.5
+      - 3.5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -7.2
+      - 18.6
+      - -5.2
+      - 16.5
+      - -5.8
+      - 18
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -7.2
+      - 18.6
+      - -10.3
+      - 18.5
+      - -11.7
+      - 17.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 11.7
+      - 17.7
+      - 11.6
+      - 13.3
+      - 12.5
+      - 14.7
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -4.8
+      - 13
+      - -6
+      - 10.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 5.1
+      - 6.7
+      - 5.7
+      - 10.8
+      - 5.1
+      - 12.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 5.1
+      - 6.7
+      - 6.3
+      - 9.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -1.9
+      - 0.3
+      - -2.2
+      - 1.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 3.6
+      - -7
+      - 4.7
+      - -4.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 7
+      - 1.7
+      - 6.5
+      - -1.2
+      - 7.4
+      - 0.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -7.2
+      - 18.6
+      - -8.6
+      - 19.2
+      - -10.3
+      - 18.5
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - -3.1
+      - 2.9
+      - -4.6
+      - 3.5
+      - -6.1
+      - 2.8
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 11.7
+      - 17.7
+      - 12.1
+      - 16.2
+    outer: 0000000001000000020000000300000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f0000001000000011000000120000001300000014000000150000001600000018000000190000001a0000001b0000001c0000001d0000001f0000002000000024000000260000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f00000031000000320000003300000034000000360000003a0000003b0000003c0000003e00000040000000420000004300000044000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -19.1
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 7.8
+      angle: 90
+      auto: 1

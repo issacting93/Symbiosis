@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P070
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-butterfly-worm.json
+  dataVersion: 1
+  data:
+    id: P070
+    sheet: sheet-butterfly-worm
+    side: left
+    name: Butterfly worm blade (empty)
+    feature: blade
+    n: 0
+    hidden: empty
+    drawing: P069
+    same: 
+    w: 13.8
+    h: 24.5
+    ox: 189.1
+    oy: 180.7
+    tw: 13.8
+    bw: 13.8
+    swap: 
+    from: 
+    added: 0
+    masked: 1
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.9
+      - -10.1
+      - 6.9
+      - -6.1
+      - 3.7
+      - -2.3
+      - 2.4
+      - 1.2
+      - 2.4
+      - 3.8
+      - -2.1
+      - 7.1
+      - -2.1
+      - 7.8
+      - -6.4
+      - 12.2
+      - -6.9
+      - 12.2
+      - -6.6
+      - 9.8
+      - -1.4
+      - 4.1
+      - 0.1
+      - 1.2
+      - 0.5
+      - -2.9
+      - -0.5
+      - -5.2
+      - 0.8
+      - -6.8
+      - 2.4
+      - -10.8
+      - 0.8
+      - -10.8
+      - 1.9
+      - -12.3
+      - 2.5
+      - -11.7
+      - 4
+      - -12.3
+      - 3
+      - -9.3
+      - 3.8
+      - -9.8
+      - 5.4
+      - -9.5
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 5.6
+      - -8.2
+      - 3.7
+      - -8.5
+      - 3.3
+      - -7.9
+      - 4.3
+      - -7.9
+      - 4.3
+      - -6.9
+      - 3.3
+      - -6.3
+      - 2.4
+      - -6.6
+      - 2.7
+      - -4.7
+      - 5.3
+      - -5.6
+    outer: 00000000i
+    inner: 01000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 6.9
+      y: -10.1
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -6.9
+      y: 12.2
+      angle: 122
+      auto: 1

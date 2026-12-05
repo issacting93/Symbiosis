@@ -1,0 +1,246 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P308
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-studded-leech.json
+  dataVersion: 1
+  data:
+    id: P308
+    sheet: sheet-studded-leech
+    side: center
+    name: Studded leech ring 01
+    feature: ring
+    n: 1
+    hidden: 
+    drawing: P308
+    same: 
+    w: 24.6
+    h: 24.5
+    ox: 200
+    oy: 101.3
+    tw: 6.8
+    bw: 28.4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    strokes:
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - 7.4
+      - 2.9
+      - 6.7
+      - 4.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2.7
+      - -4.2
+      - 0
+      - -12.2
+      - 6.7
+      - 4.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - 6
+      - -5.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - 3.4
+      - -9.3
+      - 5.1
+      - -6.6
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2.7
+      - -4.2
+      - 0
+      - -12.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2
+      - -5.6
+      - 0.1
+      - -9.9
+      - 0
+      - -12.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2
+      - -5.6
+      - 0.1
+      - -9.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 2
+      - -5.6
+      - 0.5
+      - -8.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - -0.2
+      - -9.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - -2.8
+      - -3.3
+      - -7.6
+      - -3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 7.6
+      - 5.4
+      - 8.3
+      - 4.1
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - -6.8
+      - -4.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 8.3
+      - 4.1
+      - 9.7
+      - 3.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 6.9
+      - 6.9
+      - 7.6
+      - 5.4
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 9.7
+      - 3.4
+      - 11.2
+      - 2.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 6.6
+      - 8.3
+      - 6.9
+      - 6.9
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - -5.9
+      - -5.6
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0
+      - -12.2
+      - -5.9
+      - -5.6
+      - -4.3
+      - -8.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 7.2
+      - 9.8
+      - 6.6
+      - 8.3
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 11.2
+      - 2.9
+      - 12.7
+      - 3.2
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 14.2
+      - 12.3
+      - 16.2
+      - 5.8
+      - 17
+      - 7.2
+    outer: 00000000010000000300000005000000090000000a0000000c0000000d0000000e0000000f00000011000000120000001300000014000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -12.2
+      angle: -90
+      auto: 1

@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P515
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/halo-eyed-seraph.json
+  dataVersion: 1
+  data:
+    id: P515
+    sheet: halo-eyed-seraph
+    side: center
+    name: Halo-eyed seraph segment 03
+    feature: segment
+    n: 3
+    hidden: 
+    drawing: P479
+    same: 
+    w: 22.3
+    h: 35
+    ox: 200
+    oy: 50.3
+    tw: 8.6
+    bw: 20.8
+    swap: 
+    from: new-shapes.svg#N08
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -4.03
+      - -16.41
+      - -0.94
+      - -17.5
+      - 0
+      - -17.21
+      - 0.94
+      - -17.5
+      - 4.03
+      - -16.41
+      - 4.28
+      - -15.96
+      - 6.15
+      - -10.36
+      - 5.63
+      - -8.24
+      - 7.43
+      - -7.28
+      - 7.39
+      - -6.35
+      - 7.24
+      - -6.23
+      - 6.86
+      - -4.3
+      - 4.66
+      - -0.79
+      - 2.28
+      - 0.75
+      - 1.07
+      - -3.35
+      - 1.2
+      - -6.05
+      - 2.48
+      - -9.01
+      - 2.03
+      - -11.65
+      - 1.77
+      - -12.16
+      - 0.67
+      - -12.16
+      - -0.67
+      - -12.16
+      - -1.77
+      - -12.16
+      - -2.03
+      - -11.65
+      - -2.48
+      - -9.01
+      - -1.2
+      - -6.05
+      - -1.07
+      - -3.35
+      - -2.29
+      - 0.76
+      - -2.24
+      - 1.6
+      - -3.57
+      - -0.08
+      - -4.66
+      - -0.79
+      - -6.86
+      - -4.3
+      - -7.06
+      - -5.3
+      - -7.46
+      - -5.63
+      - -7.37
+      - -5.99
+      - -7.43
+      - -7.28
+      - -5.63
+      - -8.24
+      - -6.15
+      - -10.36
+      - -4.28
+      - -15.96
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -9.92
+      - 5.76
+      - -8.98
+      - 4.69
+      - -6.91
+      - 4.92
+      - -6.53
+      - 6.27
+      - -7.52
+      - 7.66
+      - -6.61
+      - 11.03
+      - -4.37
+      - 13.28
+      - -3.96
+      - 16.53
+      - -3.92
+      - 17.5
+      - -8.01
+      - 12.98
+      - -8.98
+      - 12.47
+      - -10.39
+      - 12.72
+      - -11.16
+      - 10.22
+      - -11.04
+      - 9.12
+      - -10.26
+      - 8.54
+      - -10.65
+      - 7.13
+      - -10.53
+      - 6.64
+      - -9.91
+      - 6.84
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 6.91
+      - 4.92
+      - 8.98
+      - 4.69
+      - 9.92
+      - 5.76
+      - 9.91
+      - 6.84
+      - 10.53
+      - 6.64
+      - 10.65
+      - 7.13
+      - 10.26
+      - 8.54
+      - 11.04
+      - 9.12
+      - 11.16
+      - 10.22
+      - 10.39
+      - 12.72
+      - 8.98
+      - 12.47
+      - 8.01
+      - 12.98
+      - 3.92
+      - 17.5
+      - 3.96
+      - 16.53
+      - 4.37
+      - 13.28
+      - 6.61
+      - 11.03
+      - 7.52
+      - 7.66
+      - 6.53
+      - 6.27
+    outer: 000000000100000002000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -17.5
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 1.6
+      angle: 90
+      auto: 1

@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P190
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-glass-star.json
+  dataVersion: 1
+  data:
+    id: P190
+    sheet: sheet-glass-star
+    side: left
+    name: Glass star blade 06
+    feature: blade
+    n: 6
+    hidden: 
+    drawing: P190
+    same: 
+    w: 34.1
+    h: 14
+    ox: 78.5
+    oy: 235.5
+    tw: 34.1
+    bw: 24.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 14.4
+      - -6.9
+      - 14.65
+      - -6.92
+      - 14.91
+      - -6.93
+      - 15.18
+      - -6.92
+      - 15.47
+      - -6.91
+      - 15.75
+      - -6.89
+      - 16.03
+      - -6.86
+      - 16.32
+      - -6.84
+      - 16.59
+      - -6.82
+      - 16.85
+      - -6.81
+      - 17.1
+      - -6.8
+      - 17.04
+      - -6.58
+      - 16.99
+      - -6.34
+      - 16.94
+      - -6.09
+      - 16.89
+      - -5.83
+      - 16.84
+      - -5.57
+      - 16.78
+      - -5.32
+      - 16.72
+      - -5.09
+      - 16.66
+      - -4.86
+      - 16.58
+      - -4.67
+      - 16.5
+      - -4.5
+      - 15.37
+      - -3.04
+      - 13.74
+      - -1.72
+      - 11.71
+      - -0.52
+      - 9.4
+      - 0.56
+      - 6.9
+      - 1.54
+      - 4.33
+      - 2.41
+      - 1.8
+      - 3.2
+      - -0.59
+      - 3.9
+      - -2.72
+      - 4.53
+      - -4.5
+      - 5.1
+      - -4.5
+      - 5.1
+      - -4.3
+      - 6.2
+      - -5.04
+      - 6.22
+      - -5.8
+      - 6.28
+      - -6.59
+      - 6.35
+      - -7.38
+      - 6.42
+      - -8.19
+      - 6.49
+      - -8.99
+      - 6.52
+      - -9.78
+      - 6.52
+      - -10.55
+      - 6.46
+      - -11.29
+      - 6.32
+      - -12
+      - 6.1
+      - -13.13
+      - 5.4
+      - -13.58
+      - 4.53
+      - -13.48
+      - 3.55
+      - -12.93
+      - 2.5
+      - -12.06
+      - 1.44
+      - -10.98
+      - 0.4
+      - -9.79
+      - -0.55
+      - -8.63
+      - -1.36
+      - -7.59
+      - -2
+      - -6.8
+      - -2.4
+      - -6.04
+      - -2.65
+      - -5.2
+      - -2.85
+      - -4.31
+      - -3.03
+      - -3.37
+      - -3.18
+      - -2.4
+      - -3.31
+      - -1.42
+      - -3.44
+      - -0.45
+      - -3.56
+      - 0.51
+      - -3.69
+      - 1.43
+      - -3.83
+      - 2.3
+      - -4
+      - 3.44
+      - -4.26
+      - 4.63
+      - -4.57
+      - 5.86
+      - -4.9
+      - 7.12
+      - -5.25
+      - 8.39
+      - -5.6
+      - 9.65
+      - -5.94
+      - 10.9
+      - -6.25
+      - 12.11
+      - -6.52
+      - 13.29
+      - -6.74
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -13.1
+      y: 2.8
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 16.5
+      y: -4.5
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 17.1
+      y: -6.8
+      angle: 0
+      auto: 1

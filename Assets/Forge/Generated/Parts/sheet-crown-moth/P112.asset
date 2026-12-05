@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P112
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-crown-moth.json
+  dataVersion: 1
+  data:
+    id: P112
+    sheet: sheet-crown-moth
+    side: center
+    name: Crown moth segment 02
+    feature: segment
+    n: 2
+    hidden: 
+    drawing: P110
+    same: 
+    w: 23.5
+    h: 59.7
+    ox: 200
+    oy: 222.2
+    tw: 10.4
+    bw: 4.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - segment
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -0.1
+      - -29.8
+      - 0.9
+      - -28.8
+      - 1.6
+      - -26.1
+      - 5.1
+      - -22.5
+      - 11.8
+      - -11.6
+      - 8.2
+      - -3
+      - 7.2
+      - 8.4
+      - 6
+      - 10.9
+      - 8.2
+      - 15.3
+      - 0.7
+      - 29.9
+      - -1.1
+      - 29.5
+      - -2.3
+      - 26.1
+      - -8.3
+      - 15.5
+      - -6
+      - 10.5
+      - -7.2
+      - 8.6
+      - -8.2
+      - -2.8
+      - -11.7
+      - -11.4
+      - -5.2
+      - -22.3
+      - -1.8
+      - -25.9
+      - -0.5
+      - -29.2
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -29.8
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 29.9
+      angle: 90
+      auto: 1

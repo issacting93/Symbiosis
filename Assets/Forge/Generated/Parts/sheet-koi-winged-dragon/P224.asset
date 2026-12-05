@@ -1,0 +1,166 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P224
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-koi-winged-dragon.json
+  dataVersion: 1
+  data:
+    id: P224
+    sheet: sheet-koi-winged-dragon
+    side: left
+    name: Fin dragon blade 03
+    feature: blade
+    n: 3
+    hidden: 
+    drawing: P215
+    same: 
+    w: 25.8
+    h: 41
+    ox: 185.4
+    oy: 48.1
+    tw: 25.8
+    bw: 25.8
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -12.8
+      - -20.5
+      - -9.1
+      - -18.6
+      - -5.9
+      - -15.9
+      - -3.9
+      - -15.4
+      - -3.6
+      - -14.6
+      - -4.2
+      - -11.6
+      - -2.2
+      - -6.6
+      - 1
+      - -3.9
+      - 3.1
+      - -3.6
+      - 10.7
+      - 3.3
+      - 11.8
+      - 6.3
+      - 12.1
+      - 9.4
+      - 10.1
+      - 11.8
+      - 8.9
+      - 14.7
+      - 8.1
+      - 15.3
+      - 6.9
+      - 13.9
+      - 7.2
+      - 11.8
+      - 9.6
+      - 9.9
+      - 9.4
+      - 9
+      - 8.6
+      - 8.5
+      - 6.2
+      - 10.3
+      - 3.2
+      - 10.1
+      - 2.4
+      - 10.9
+      - 0.9
+      - 9.6
+      - 0.2
+      - 7.6
+      - 1.8
+      - 6.4
+      - 2
+      - 4.2
+      - 3.2
+      - 2.5
+      - 4.9
+      - 2.2
+      - 3.2
+      - 3.6
+      - 3
+      - 5.6
+      - 3.2
+      - 6.6
+      - 5
+      - 7.5
+      - 7.2
+      - 5.5
+      - 7.5
+      - 3.4
+      - -4.2
+      - -5
+      - -6
+      - -4.6
+      - -6.6
+      - -5.5
+      - -6.6
+      - -8.6
+      - -7.5
+      - -11.6
+      - -8.8
+      - -14.5
+      - -12.3
+      - -18.5
+      - -12.9
+      - -20.4
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 10.2
+      - 20.5
+      - 12.1
+      - 19.7
+      - 12.9
+      - 17.8
+      - 12.1
+      - 15.9
+      - 10.2
+      - 15.1
+      - 8.3
+      - 15.9
+      - 7.5
+      - 17.8
+      - 8.3
+      - 19.7
+    outer: 0000000001000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 12.9
+      y: 17.8
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -12.8
+      y: -20.5
+      angle: -124
+      auto: 1

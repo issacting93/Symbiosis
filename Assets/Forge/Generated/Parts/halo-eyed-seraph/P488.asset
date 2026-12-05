@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P488
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/halo-eyed-seraph.json
+  dataVersion: 1
+  data:
+    id: P488
+    sheet: halo-eyed-seraph
+    side: left
+    name: Halo-eyed seraph blade 01
+    feature: blade
+    n: 1
+    hidden: 
+    drawing: P462
+    same: 
+    w: 64.3
+    h: 43.6
+    ox: 107.9
+    oy: 148.5
+    tw: 21.4
+    bw: 7.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -30.9
+      - -21.8
+      - -24
+      - -21.8
+      - -17.9
+      - -18.7
+      - -12.9
+      - -18
+      - -7.3
+      - -11.1
+      - -11.3
+      - -9.5
+      - -9.6
+      - -6.1
+      - -4.9
+      - -8
+      - -2.1
+      - -6.6
+      - -2.2
+      - -3.9
+      - 4.9
+      - 0.8
+      - 22.3
+      - 7.2
+      - 29
+      - 12
+      - 32.2
+      - 20.1
+      - 32.1
+      - 21.8
+      - 22.8
+      - 13.7
+      - 11.8
+      - 10.7
+      - 0.2
+      - 9.1
+      - -2.4
+      - 7.9
+      - -7.3
+      - 7.7
+      - -10.3
+      - 6.1
+      - -14.9
+      - 5.7
+      - -21.5
+      - 3.6
+      - -23.8
+      - 1.7
+      - -23.9
+      - -3.1
+      - -22.5
+      - -7.6
+      - -20.5
+      - -8.7
+      - -17.8
+      - -7.5
+      - -17.8
+      - -10.8
+      - -20.4
+      - -13.4
+      - -24.7
+      - -15
+      - -31.4
+      - -19
+      - -32.1
+      - -21.8
+      - -31.5
+      - -21.8
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -23.8
+      y: 1.7
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 29
+      y: 12
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 32.2
+      y: 20.1
+      angle: 0
+      auto: 1

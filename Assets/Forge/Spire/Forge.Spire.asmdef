@@ -1,0 +1,22 @@
+{
+    "name": "Forge.Spire",
+    "rootNamespace": "Forge.Spire",
+    "references": [
+        "Forge.Core",
+        "Forge.Spire.Logic",
+        "Forge.Kit.Bake",
+        "Forge.Motion",
+        "Forge.Render",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

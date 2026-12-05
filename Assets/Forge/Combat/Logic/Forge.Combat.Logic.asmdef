@@ -1,0 +1,17 @@
+{
+    "name": "Forge.Combat.Logic",
+    "rootNamespace": "Forge.Combat",
+    "references": [
+        "Forge.Core",
+        "Forge.Sim"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

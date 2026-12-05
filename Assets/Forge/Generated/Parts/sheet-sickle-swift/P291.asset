@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P291
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-sickle-swift.json
+  dataVersion: 1
+  data:
+    id: P291
+    sheet: sheet-sickle-swift
+    side: left
+    name: Sickle swift wing 02
+    feature: wing
+    n: 2
+    hidden: 
+    drawing: P291
+    same: 
+    w: 124.1
+    h: 114.9
+    ox: 123.5
+    oy: 298.4
+    tw: 124.1
+    bw: 124.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - blade
+    - buttress
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 59.8
+      - -57.3
+      - 45.9
+      - -55.2
+      - 42.6
+      - -51.4
+      - 37.8
+      - -47.9
+      - 26.6
+      - -44.9
+      - 23
+      - -42.6
+      - 19.2
+      - -38.1
+      - 14
+      - -27.6
+      - 14.3
+      - -26.8
+      - 16
+      - -28.3
+      - 18.4
+      - -28.5
+      - 20.9
+      - -26.3
+      - 22.1
+      - -24.1
+      - 22.9
+      - -20.8
+      - 21.9
+      - -17.7
+      - 20.6
+      - -16.6
+      - 18.2
+      - -16.1
+      - 16.6
+      - -16.6
+      - 15.1
+      - -18.7
+      - 13.7
+      - -19.4
+      - 9.5
+      - -19.4
+      - 6.4
+      - -18.1
+      - 4.1
+      - -15.8
+      - 3.7
+      - -8.5
+      - -4.7
+      - -0.2
+      - -12.9
+      - 5.5
+      - -38.6
+      - 19.5
+      - -47.6
+      - 25.8
+      - -55
+      - 33.6
+      - -59.4
+      - 41.7
+      - -61.1
+      - 48.2
+      - -62.1
+      - 55.7
+      - -61.4
+      - 57.2
+      - -60.7
+      - 57.4
+      - -55.3
+      - 48.2
+      - -51.5
+      - 43.7
+      - -47.3
+      - 39.7
+      - -38.1
+      - 33.7
+      - -24.4
+      - 27.8
+      - 1.4
+      - 20.1
+      - 4
+      - 17.1
+      - 19.6
+      - 13.8
+      - 20.8
+      - 12.7
+      - 21.2
+      - 10.4
+      - 27.7
+      - 9.7
+      - 35.9
+      - 5.5
+      - 40
+      - 4.4
+      - 42
+      - 2.9
+      - 47.3
+      - -3.5
+      - 47
+      - -15.2
+      - 46.2
+      - -19.3
+      - 44.5
+      - -23.1
+      - 41.1
+      - -25.4
+      - 38.6
+      - -25.1
+      - 35.1
+      - -21.7
+      - 33.6
+      - -23.6
+      - 33.9
+      - -27
+      - 35.9
+      - -31.6
+      - 39.2
+      - -35.3
+      - 44.5
+      - -37.9
+      - 59.6
+      - -49.7
+      - 61.6
+      - -53.3
+      - 62
+      - -56.7
+      - 60.8
+      - -57.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 62
+      y: -56.7
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -61.4
+      y: 57.2
+      angle: 137
+      auto: 1

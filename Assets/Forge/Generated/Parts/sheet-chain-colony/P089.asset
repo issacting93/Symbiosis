@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P089
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-chain-colony.json
+  dataVersion: 1
+  data:
+    id: P089
+    sheet: sheet-chain-colony
+    side: left
+    name: Bramble wyrm fin 02
+    feature: fin
+    n: 2
+    hidden: 
+    drawing: P089
+    same: 
+    w: 12.7
+    h: 14.4
+    ox: 165.9
+    oy: 105.5
+    tw: 12.7
+    bw: 11.7
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: 
+      fill: '#5fd38d'
+      pts:
+      - -6.3
+      - 3.1
+      - -4.69
+      - 2.13
+      - -3.24
+      - 1.18
+      - -1.93
+      - 0.25
+      - -0.72
+      - -0.68
+      - 0.42
+      - -1.64
+      - 1.54
+      - -2.62
+      - 2.66
+      - -3.66
+      - 3.82
+      - -4.76
+      - 5.06
+      - -5.93
+      - 6.4
+      - -7.2
+      - 6.4
+      - -7.2
+      - 6
+      - 1.3
+      - 5.1
+      - 2.1
+      - 4.1
+      - 5.5
+      - 3.16
+      - 5.94
+      - 2.21
+      - 6.29
+      - 1.24
+      - 6.56
+      - 0.26
+      - 6.77
+      - -0.74
+      - 6.91
+      - -1.74
+      - 7
+      - -2.75
+      - 7.03
+      - -3.76
+      - 7.02
+      - -4.78
+      - 6.98
+      - -5.8
+      - 6.9
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 6.4
+      y: -7.2
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -5.8
+      y: 6.9
+      angle: 131
+      auto: 1

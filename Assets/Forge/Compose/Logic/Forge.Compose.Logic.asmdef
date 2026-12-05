@@ -1,0 +1,16 @@
+{
+    "name": "Forge.Compose.Logic",
+    "rootNamespace": "Forge.Compose",
+    "references": [
+        "Forge.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

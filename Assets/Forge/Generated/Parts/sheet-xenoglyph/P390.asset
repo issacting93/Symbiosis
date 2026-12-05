@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P390
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-xenoglyph.json
+  dataVersion: 1
+  data:
+    id: P390
+    sheet: sheet-xenoglyph
+    side: center
+    name: Xenoglyph alphabet glyph 32
+    feature: glyph
+    n: 32
+    hidden: 
+    drawing: P390
+    same: 
+    w: 40
+    h: 40
+    ox: 200
+    oy: 200
+    tw: 40
+    bw: 40
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - glyph
+    strokes:
+    - closed: 0
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -11.88
+      - -5.94
+      - -11.88
+      - 5.94
+      - 0
+      - 5.94
+      - 0
+      - -5.94
+      - 11.88
+      - -5.94
+    - closed: 1
+      stroke: 
+      fill: '#5fd38d'
+      pts:
+      - 14.97
+      - 5.94
+      - 14.91
+      - 6.54
+      - 14.73
+      - 7.12
+      - 14.45
+      - 7.66
+      - 14.06
+      - 8.12
+      - 13.6
+      - 8.51
+      - 13.06
+      - 8.79
+      - 12.48
+      - 8.97
+      - 11.88
+      - 9.03
+      - 11.34
+      - 8.98
+      - 10.82
+      - 8.84
+      - 10.34
+      - 8.62
+      - 9.89
+      - 8.31
+      - 9.51
+      - 7.93
+      - 9.2
+      - 7.49
+      - 8.98
+      - 7
+      - 8.84
+      - 6.48
+      - 8.79
+      - 5.94
+      - 8.84
+      - 5.4
+      - 8.98
+      - 4.88
+      - 9.2
+      - 4.39
+      - 9.51
+      - 3.95
+      - 9.89
+      - 3.57
+      - 10.34
+      - 3.26
+      - 10.82
+      - 3.04
+      - 11.34
+      - 2.9
+      - 11.88
+      - 2.85
+      - 12.42
+      - 2.9
+      - 12.94
+      - 3.04
+      - 13.43
+      - 3.26
+      - 13.87
+      - 3.57
+      - 14.25
+      - 3.95
+      - 14.56
+      - 4.39
+      - 14.78
+      - 4.88
+      - 14.92
+      - 5.4
+    outer: 01000000i
+    inner: 
+    lines: 00000000i
+    joined: []
+    sockets:
+    - kind: joint
+      x: 0
+      y: -5.9
+      angle: -90
+      auto: 1
+    - kind: mount
+      x: 0
+      y: 11.9
+      angle: 90
+      auto: 1

@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P025
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-blade-puffer.json
+  dataVersion: 1
+  data:
+    id: P025
+    sheet: sheet-blade-puffer
+    side: center
+    name: Blade puffer lantern 02
+    feature: lantern
+    n: 2
+    hidden: 
+    drawing: P024
+    same: 
+    w: 39.3
+    h: 39.3
+    ox: 200
+    oy: 179.6
+    tw: 27.4
+    bw: 27
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - bead
+    - lamp
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -20.1
+      - -0.1
+      - -18.4
+      - 8
+      - -13.5
+      - 14.6
+      - -7.3
+      - 18.3
+      - -0.4
+      - 19.6
+      - 6.6
+      - 18.2
+      - 12.6
+      - 14.6
+      - 17
+      - 9
+      - 19.2
+      - 0.9
+      - 17.9
+      - -7.2
+      - 14.2
+      - -13.3
+      - 7.4
+      - -18.1
+      - 0.5
+      - -19.7
+      - -6.6
+      - -18.8
+      - -13.7
+      - -14.5
+      - -18
+      - -8.9
+      - -20.1
+      - -0.9
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -14.6
+      - 0.1
+      - -13.3
+      - 5.8
+      - -10.7
+      - 9.8
+      - -6.9
+      - 12.7
+      - -1.2
+      - 14.2
+      - 4.7
+      - 13.3
+      - 9.6
+      - 10.1
+      - 12.8
+      - 5.1
+      - 13.6
+      - 0.5
+      - 13.1
+      - -4.2
+      - 10
+      - -9.3
+      - 5.4
+      - -12.9
+      - -0.5
+      - -14.1
+      - -5.1
+      - -13.3
+      - -10.2
+      - -10.1
+      - -13.6
+      - -5.3
+      - -14.6
+      - -0.6
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -5.1
+      - 14.2
+      - -3.7
+      - 17.5
+      - -0.5
+      - 18.9
+      - 2.7
+      - 17.7
+      - 4.1
+      - 14.5
+      - 3
+      - 11.2
+      - -0.1
+      - 9.7
+      - -3.4
+      - 10.8
+      - -5.1
+      - 13.8
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -3.8
+      - 14.2
+      - -3.2
+      - 16.4
+      - 0.1
+      - 17.7
+      - 3
+      - 14.4
+      - 0.4
+      - 10.9
+      - -1.9
+      - 11.2
+      - -3.8
+      - 13.9
+    outer: 00000000i
+    inner: 010000000200000003000000i
+    lines: 
+    joined: []
+    sockets:
+    - kind: hang
+      x: 0
+      y: -19.7
+      angle: -90
+      auto: 1

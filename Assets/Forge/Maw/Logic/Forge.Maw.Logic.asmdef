@@ -1,0 +1,18 @@
+{
+    "name": "Forge.Maw.Logic",
+    "rootNamespace": "Forge.Maw",
+    "references": [
+        "Forge.Core",
+        "Forge.Motion",
+        "Forge.Sim"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

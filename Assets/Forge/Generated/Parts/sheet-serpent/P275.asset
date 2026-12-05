@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P275
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-serpent.json
+  dataVersion: 1
+  data:
+    id: P275
+    sheet: sheet-serpent
+    side: left
+    name: Finned serpent fin 01
+    feature: fin
+    n: 1
+    hidden: 
+    drawing: P053
+    same: 
+    w: 13.9
+    h: 17.2
+    ox: 190.6
+    oy: 83.3
+    tw: 13.9
+    bw: 10.1
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - -6.9
+      - -8.6
+      - -2
+      - -6.3
+      - -2.2
+      - -4.4
+      - -1
+      - -2
+      - 3
+      - 0.1
+      - 6
+      - 2.6
+      - 7
+      - 5.3
+      - 5.1
+      - 8.6
+      - 4.4
+      - 7.9
+      - 4.5
+      - 6.8
+      - 5.5
+      - 5.4
+      - 4.9
+      - 5.2
+      - 3.9
+      - 6.2
+      - 2
+      - 6.6
+      - 0.8
+      - 5
+      - 2.3
+      - 2.2
+      - 2.9
+      - 2.1
+      - 2.1
+      - 3.2
+      - 2.8
+      - 4.7
+      - 3.9
+      - 4.3
+      - 4.3
+      - 2.6
+      - -1.9
+      - -1.2
+      - -3
+      - -1
+      - -3.9
+      - -4.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 7
+      y: 5.3
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -6.9
+      y: -8.6
+      angle: -135
+      auto: 1

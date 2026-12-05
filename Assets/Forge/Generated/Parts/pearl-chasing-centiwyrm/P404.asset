@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P404
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/pearl-chasing-centiwyrm.json
+  dataVersion: 1
+  data:
+    id: P404
+    sheet: pearl-chasing-centiwyrm
+    side: left
+    name: Pearl centiwyrm blade 09
+    feature: blade
+    n: 9
+    hidden: 
+    drawing: P054
+    same: 
+    w: 40.8
+    h: 17.2
+    ox: 170.7
+    oy: 264.1
+    tw: 5.9
+    bw: 25.9
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 20.1
+      - 0.2
+      - 15.7
+      - -2.9
+      - 10.8
+      - -4.7
+      - 6.1
+      - -3.9
+      - 4.9
+      - -1.8
+      - 3
+      - -1.5
+      - 1.5
+      - -4
+      - 2.3
+      - -5.8
+      - 3.6
+      - -6.5
+      - 1.6
+      - -8.6
+      - -0.8
+      - -8.4
+      - -2.3
+      - -7.9
+      - -2
+      - -5.3
+      - -3.6
+      - -3.4
+      - -10.4
+      - -1.7
+      - -16.4
+      - 3.4
+      - -20.4
+      - 8.6
+      - -13.5
+      - 5
+      - -8.7
+      - 3.9
+      - -2.9
+      - 4.6
+      - 0.5
+      - 6.8
+      - 5.4
+      - 6.4
+      - 5.9
+      - 3.1
+      - 7.8
+      - 2.3
+      - 9.7
+      - -0.5
+      - 11.5
+      - -0.8
+      - 12.3
+      - 0.3
+      - 12
+      - 3.4
+      - 12.7
+      - 4.8
+      - 16.4
+      - 5.6
+      - 20.4
+      - 0.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -20.4
+      y: 8.6
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 20.4
+      y: 0.5
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 20.4
+      y: 0.5
+      angle: 0
+      auto: 1

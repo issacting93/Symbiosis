@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P161
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-eye-wing.json
+  dataVersion: 1
+  data:
+    id: P161
+    sheet: sheet-eye-wing
+    side: left
+    name: Eye-wing blade 02
+    feature: blade
+    n: 2
+    hidden: 
+    drawing: P161
+    same: 
+    w: 28.8
+    h: 21.9
+    ox: 146.3
+    oy: 243.4
+    tw: 23.4
+    bw: 14.4
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles:
+    - frieze
+    - hook
+    - blade
+    strokes:
+    - closed: 1
+      stroke: '#000000'
+      fill: '#61e56a'
+      pts:
+      - 2.7
+      - -10.5
+      - 6.2
+      - -10.9
+      - 8.9
+      - -8.7
+      - 10.9
+      - -8.5
+      - 11.7
+      - -9.2
+      - 14.4
+      - -6.4
+      - 7.7
+      - -8
+      - 2.1
+      - -5.5
+      - 0
+      - -5.7
+      - -2.7
+      - -4.2
+      - -2.7
+      - 0.3
+      - -0.9
+      - 1.4
+      - -0.4
+      - 3.9
+      - -1.8
+      - 3.7
+      - -3.8
+      - 5.3
+      - -3.8
+      - 8.1
+      - -6.7
+      - 9.3
+      - -7.2
+      - 11
+      - -10.2
+      - 5
+      - -14.4
+      - 4.4
+      - -14.1
+      - -1.9
+      - -9
+      - -9
+      - -7.4
+      - -8.4
+      - -9.2
+      - -7.5
+      - -7.9
+      - -5.9
+      - -6.4
+      - -5.8
+      - -4.6
+      - -7.2
+      - -3
+      - -6.5
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: rim
+      x: -14.1
+      y: -1.9
+      angle: 180
+      auto: 1
+    - kind: rim
+      x: 14.4
+      y: -6.4
+      angle: 0
+      auto: 1
+    - kind: joint
+      x: 14.4
+      y: -6.4
+      angle: 0
+      auto: 1

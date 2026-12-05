@@ -1,0 +1,19 @@
+{
+    "name": "Forge.Editor",
+    "rootNamespace": "Forge.Editor",
+    "references": [
+        "Forge.Core",
+        "Forge.Kit"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

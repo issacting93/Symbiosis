@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P323
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/sheet-studded-leech.json
+  dataVersion: 1
+  data:
+    id: P323
+    sheet: sheet-studded-leech
+    side: left
+    name: Studded leech fleck 09
+    feature: fleck
+    n: 9
+    hidden: 
+    drawing: P323
+    same: 
+    w: 1.5
+    h: 10.7
+    ox: 201.9
+    oy: 382.2
+    tw: 1.5
+    bw: 1.5
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: 
+      fill: '#2b4a3e'
+      pts:
+      - 0.8
+      - 5.4
+      - -0.7
+      - -3.8
+      - -0.1
+      - -5.3
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: -0.7
+      y: -3.8
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: 0.8
+      y: 5.4
+      angle: 81
+      auto: 1

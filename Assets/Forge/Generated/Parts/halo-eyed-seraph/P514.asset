@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4b8a8699f074b8abad925d7ebf20ca, type: 3}
+  m_Name: P514
+  m_EditorClassIdentifier: Forge.Kit::Forge.Kit.KitPart
+  by: import
+  importedFrom: Assets/Forge/Data/kit/parts/halo-eyed-seraph.json
+  dataVersion: 1
+  data:
+    id: P514
+    sheet: halo-eyed-seraph
+    side: left
+    name: Halo-eyed seraph fin 01
+    feature: fin
+    n: 1
+    hidden: 
+    drawing: P071
+    same: 
+    w: 15.8
+    h: 15.6
+    ox: 188.3
+    oy: 215.8
+    tw: 4.8
+    bw: 6.6
+    swap: 
+    from: 
+    added: 0
+    masked: 0
+    roles: []
+    strokes:
+    - closed: 1
+      stroke: '#5fd38d'
+      fill: 
+      pts:
+      - 7.9
+      - -6.8
+      - 7.6
+      - -4.1
+      - 6.3
+      - -2.6
+      - 4.2
+      - -2.6
+      - 3.5
+      - -0.3
+      - 0.8
+      - 1.1
+      - 0.8
+      - 2.3
+      - 1.9
+      - 2.1
+      - 1.9
+      - 4.1
+      - -0.2
+      - 5.3
+      - -5.9
+      - 6.1
+      - -7.9
+      - 7.8
+      - -5.9
+      - 4.8
+      - -4
+      - 4.3
+      - -1.6
+      - 2.3
+      - -0.8
+      - 2.6
+      - -0.9
+      - 1.1
+      - 2.9
+      - -2.2
+      - 3.5
+      - -3.8
+      - 2.9
+      - -5.2
+      - 4.5
+      - -6.9
+      - 6.1
+      - -7.5
+      - 6
+      - -5.6
+      - 4.3
+      - -5.2
+      - 4.7
+      - -4.2
+      - 6.7
+      - -5.4
+      - 6.5
+      - -7.6
+      - 7.2
+      - -7.8
+    outer: 00000000i
+    inner: 
+    lines: 
+    joined: []
+    sockets:
+    - kind: joint
+      x: 7.9
+      y: -6.8
+      angle: 0
+      auto: 1
+    - kind: mount
+      x: -7.9
+      y: 7.8
+      angle: 137
+      auto: 1
